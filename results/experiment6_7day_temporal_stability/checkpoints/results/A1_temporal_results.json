@@ -1,0 +1,1871 @@
+{
+  "participant": "A1",
+  "archive": "A1_A4.zip",
+  "n_days": 7,
+  "n_transitions": 6,
+  "n_total_valid_trials": 1600,
+  "skipped_truncated_trials": 0,
+  "skipped_truncated_details": [],
+  "stream_time_sec": 102.27,
+  "session_names": [
+    "A1_20190613",
+    "A1_20190615",
+    "A1_20190616",
+    "A1_20190617",
+    "A1_20190618",
+    "A1_20190619",
+    "A1_20190620"
+  ],
+  "session_dates": [
+    "2019-06-13",
+    "2019-06-15",
+    "2019-06-16",
+    "2019-06-17",
+    "2019-06-18",
+    "2019-06-19",
+    "2019-06-20"
+  ],
+  "days_since_prev": [
+    0,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1
+  ],
+  "expanding_transitions": [
+    {
+      "transition_label": "Day 1->2",
+      "train_days": [
+        1
+      ],
+      "test_day": 2,
+      "test_session_name": "A1_20190615",
+      "test_date": "2019-06-15",
+      "calendar_gap_from_prev_day": 2,
+      "n_train_trials": 240,
+      "n_test_trials": 240,
+      "n_good_channels": 27,
+      "bad_channels": [
+        22,
+        28
+      ],
+      "riemannian_drift_past_to_test": 2.387,
+      "pipelines": {
+        "FBCSP_LDA": {
+          "accuracy": 0.2916666666666667,
+          "balanced_accuracy": 0.29166666666666663,
+          "precision_macro": 0.4572344554886454,
+          "recall_macro": 0.29166666666666663,
+          "f1_macro": 0.21870563894622472,
+          "cohen_kappa": 0.05555555555555558,
+          "per_class": {
+            "Left Hand": {
+              "precision": 0.21428571428571427,
+              "recall": 0.05,
+              "f1_score": 0.08108108108108109,
+              "support": 60
+            },
+            "Right Hand": {
+              "precision": 1.0,
+              "recall": 0.05,
+              "f1_score": 0.09523809523809523,
+              "support": 60
+            },
+            "Both Feet": {
+              "precision": 0.2737430167597765,
+              "recall": 0.8166666666666667,
+              "f1_score": 0.4100418410041841,
+              "support": 60
+            },
+            "Rest": {
+              "precision": 0.3409090909090909,
+              "recall": 0.25,
+              "f1_score": 0.28846153846153844,
+              "support": 60
+            }
+          },
+          "confusion_matrix": [
+            [
+              3,
+              0,
+              45,
+              12
+            ],
+            [
+              6,
+              3,
+              41,
+              10
+            ],
+            [
+              4,
+              0,
+              49,
+              7
+            ],
+            [
+              1,
+              0,
+              44,
+              15
+            ]
+          ]
+        },
+        "TraceNorm_FBCSP_LDA": {
+          "accuracy": 0.32083333333333336,
+          "balanced_accuracy": 0.3208333333333333,
+          "precision_macro": 0.33673733293060487,
+          "recall_macro": 0.3208333333333333,
+          "f1_macro": 0.2892215384415854,
+          "cohen_kappa": 0.09444444444444444,
+          "per_class": {
+            "Left Hand": {
+              "precision": 0.3,
+              "recall": 0.15,
+              "f1_score": 0.2,
+              "support": 60
+            },
+            "Right Hand": {
+              "precision": 0.42105263157894735,
+              "recall": 0.13333333333333333,
+              "f1_score": 0.20253164556962025,
+              "support": 60
+            },
+            "Both Feet": {
+              "precision": 0.3088235294117647,
+              "recall": 0.35,
+              "f1_score": 0.328125,
+              "support": 60
+            },
+            "Rest": {
+              "precision": 0.3170731707317073,
+              "recall": 0.65,
+              "f1_score": 0.4262295081967213,
+              "support": 60
+            }
+          },
+          "confusion_matrix": [
+            [
+              9,
+              5,
+              16,
+              30
+            ],
+            [
+              11,
+              8,
+              18,
+              23
+            ],
+            [
+              4,
+              4,
+              21,
+              31
+            ],
+            [
+              6,
+              2,
+              13,
+              39
+            ]
+          ]
+        },
+        "Riemannian_TS_LDA": {
+          "accuracy": 0.325,
+          "balanced_accuracy": 0.325,
+          "precision_macro": 0.30497906064461405,
+          "recall_macro": 0.325,
+          "f1_macro": 0.2756500750216009,
+          "cohen_kappa": 0.09999999999999998,
+          "per_class": {
+            "Left Hand": {
+              "precision": 0.32061068702290074,
+              "recall": 0.7,
+              "f1_score": 0.4397905759162304,
+              "support": 60
+            },
+            "Right Hand": {
+              "precision": 0.2222222222222222,
+              "recall": 0.03333333333333333,
+              "f1_score": 0.057971014492753624,
+              "support": 60
+            },
+            "Both Feet": {
+              "precision": 0.3333333333333333,
+              "recall": 0.2,
+              "f1_score": 0.25,
+              "support": 60
+            },
+            "Rest": {
+              "precision": 0.34375,
+              "recall": 0.36666666666666664,
+              "f1_score": 0.3548387096774194,
+              "support": 60
+            }
+          },
+          "confusion_matrix": [
+            [
+              42,
+              0,
+              9,
+              9
+            ],
+            [
+              36,
+              2,
+              10,
+              12
+            ],
+            [
+              21,
+              6,
+              12,
+              21
+            ],
+            [
+              32,
+              1,
+              5,
+              22
+            ]
+          ]
+        },
+        "RA_Riemannian_TS_LDA_DayRecentered": {
+          "accuracy": 0.32916666666666666,
+          "balanced_accuracy": 0.32916666666666666,
+          "precision_macro": 0.3298529508792374,
+          "recall_macro": 0.32916666666666666,
+          "f1_macro": 0.32935523458297394,
+          "cohen_kappa": 0.10555555555555551,
+          "per_class": {
+            "Left Hand": {
+              "precision": 0.27586206896551724,
+              "recall": 0.26666666666666666,
+              "f1_score": 0.2711864406779661,
+              "support": 60
+            },
+            "Right Hand": {
+              "precision": 0.31746031746031744,
+              "recall": 0.3333333333333333,
+              "f1_score": 0.3252032520325203,
+              "support": 60
+            },
+            "Both Feet": {
+              "precision": 0.3225806451612903,
+              "recall": 0.3333333333333333,
+              "f1_score": 0.32786885245901637,
+              "support": 60
+            },
+            "Rest": {
+              "precision": 0.40350877192982454,
+              "recall": 0.38333333333333336,
+              "f1_score": 0.39316239316239315,
+              "support": 60
+            }
+          },
+          "confusion_matrix": [
+            [
+              16,
+              15,
+              19,
+              10
+            ],
+            [
+              13,
+              20,
+              17,
+              10
+            ],
+            [
+              12,
+              14,
+              20,
+              14
+            ],
+            [
+              17,
+              14,
+              6,
+              23
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "transition_label": "Days 1-2->Day 3",
+      "train_days": [
+        1,
+        2
+      ],
+      "test_day": 3,
+      "test_session_name": "A1_20190616",
+      "test_date": "2019-06-16",
+      "calendar_gap_from_prev_day": 1,
+      "n_train_trials": 480,
+      "n_test_trials": 200,
+      "n_good_channels": 27,
+      "bad_channels": [
+        22,
+        28
+      ],
+      "riemannian_drift_past_to_test": 3.3023,
+      "pipelines": {
+        "FBCSP_LDA": {
+          "accuracy": 0.395,
+          "balanced_accuracy": 0.395,
+          "precision_macro": 0.4762278214743003,
+          "recall_macro": 0.395,
+          "f1_macro": 0.3549275219729765,
+          "cohen_kappa": 0.19333333333333336,
+          "per_class": {
+            "Left Hand": {
+              "precision": 0.75,
+              "recall": 0.06,
+              "f1_score": 0.1111111111111111,
+              "support": 50
+            },
+            "Right Hand": {
+              "precision": 0.34545454545454546,
+              "recall": 0.38,
+              "f1_score": 0.3619047619047619,
+              "support": 50
+            },
+            "Both Feet": {
+              "precision": 0.3380281690140845,
+              "recall": 0.48,
+              "f1_score": 0.39669421487603307,
+              "support": 50
+            },
+            "Rest": {
+              "precision": 0.4714285714285714,
+              "recall": 0.66,
+              "f1_score": 0.55,
+              "support": 50
+            }
+          },
+          "confusion_matrix": [
+            [
+              3,
+              17,
+              20,
+              10
+            ],
+            [
+              0,
+              19,
+              19,
+              12
+            ],
+            [
+              1,
+              10,
+              24,
+              15
+            ],
+            [
+              0,
+              9,
+              8,
+              33
+            ]
+          ]
+        },
+        "TraceNorm_FBCSP_LDA": {
+          "accuracy": 0.395,
+          "balanced_accuracy": 0.395,
+          "precision_macro": 0.4287798536209553,
+          "recall_macro": 0.395,
+          "f1_macro": 0.3935497190989707,
+          "cohen_kappa": 0.19333333333333336,
+          "per_class": {
+            "Left Hand": {
+              "precision": 0.5909090909090909,
+              "recall": 0.26,
+              "f1_score": 0.3611111111111111,
+              "support": 50
+            },
+            "Right Hand": {
+              "precision": 0.3389830508474576,
+              "recall": 0.4,
+              "f1_score": 0.3669724770642202,
+              "support": 50
+            },
+            "Both Feet": {
+              "precision": 0.3125,
+              "recall": 0.4,
+              "f1_score": 0.3508771929824561,
+              "support": 50
+            },
+            "Rest": {
+              "precision": 0.4727272727272727,
+              "recall": 0.52,
+              "f1_score": 0.49523809523809526,
+              "support": 50
+            }
+          },
+          "confusion_matrix": [
+            [
+              13,
+              14,
+              19,
+              4
+            ],
+            [
+              3,
+              20,
+              17,
+              10
+            ],
+            [
+              4,
+              11,
+              20,
+              15
+            ],
+            [
+              2,
+              14,
+              8,
+              26
+            ]
+          ]
+        },
+        "Riemannian_TS_LDA": {
+          "accuracy": 0.37,
+          "balanced_accuracy": 0.37,
+          "precision_macro": 0.3721651690201112,
+          "recall_macro": 0.37,
+          "f1_macro": 0.3607668080982688,
+          "cohen_kappa": 0.16000000000000003,
+          "per_class": {
+            "Left Hand": {
+              "precision": 0.5121951219512195,
+              "recall": 0.42,
+              "f1_score": 0.46153846153846156,
+              "support": 50
+            },
+            "Right Hand": {
+              "precision": 0.3333333333333333,
+              "recall": 0.26,
+              "f1_score": 0.29213483146067415,
+              "support": 50
+            },
+            "Both Feet": {
+              "precision": 0.2894736842105263,
+              "recall": 0.22,
+              "f1_score": 0.25,
+              "support": 50
+            },
+            "Rest": {
+              "precision": 0.35365853658536583,
+              "recall": 0.58,
+              "f1_score": 0.4393939393939394,
+              "support": 50
+            }
+          },
+          "confusion_matrix": [
+            [
+              21,
+              9,
+              7,
+              13
+            ],
+            [
+              7,
+              13,
+              13,
+              17
+            ],
+            [
+              7,
+              9,
+              11,
+              23
+            ],
+            [
+              6,
+              8,
+              7,
+              29
+            ]
+          ]
+        },
+        "RA_Riemannian_TS_LDA_DayRecentered": {
+          "accuracy": 0.34,
+          "balanced_accuracy": 0.34,
+          "precision_macro": 0.3445559038662487,
+          "recall_macro": 0.34,
+          "f1_macro": 0.3413489651179621,
+          "cohen_kappa": 0.12,
+          "per_class": {
+            "Left Hand": {
+              "precision": 0.45454545454545453,
+              "recall": 0.4,
+              "f1_score": 0.425531914893617,
+              "support": 50
+            },
+            "Right Hand": {
+              "precision": 0.3103448275862069,
+              "recall": 0.36,
+              "f1_score": 0.3333333333333333,
+              "support": 50
+            },
+            "Both Feet": {
+              "precision": 0.28,
+              "recall": 0.28,
+              "f1_score": 0.28,
+              "support": 50
+            },
+            "Rest": {
+              "precision": 0.3333333333333333,
+              "recall": 0.32,
+              "f1_score": 0.32653061224489793,
+              "support": 50
+            }
+          },
+          "confusion_matrix": [
+            [
+              20,
+              11,
+              12,
+              7
+            ],
+            [
+              9,
+              18,
+              13,
+              10
+            ],
+            [
+              7,
+              14,
+              14,
+              15
+            ],
+            [
+              8,
+              15,
+              11,
+              16
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "transition_label": "Days 1-3->Day 4",
+      "train_days": [
+        1,
+        2,
+        3
+      ],
+      "test_day": 4,
+      "test_session_name": "A1_20190617",
+      "test_date": "2019-06-17",
+      "calendar_gap_from_prev_day": 1,
+      "n_train_trials": 680,
+      "n_test_trials": 240,
+      "n_good_channels": 27,
+      "bad_channels": [
+        22,
+        28
+      ],
+      "riemannian_drift_past_to_test": 12.1338,
+      "pipelines": {
+        "FBCSP_LDA": {
+          "accuracy": 0.29583333333333334,
+          "balanced_accuracy": 0.29583333333333334,
+          "precision_macro": 0.14944045608108109,
+          "recall_macro": 0.29583333333333334,
+          "f1_macro": 0.19834826427771557,
+          "cohen_kappa": 0.061111111111111116,
+          "per_class": {
+            "Left Hand": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1_score": 0.0,
+              "support": 60
+            },
+            "Right Hand": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1_score": 0.0,
+              "support": 60
+            },
+            "Both Feet": {
+              "precision": 0.2734375,
+              "recall": 0.5833333333333334,
+              "f1_score": 0.3723404255319149,
+              "support": 60
+            },
+            "Rest": {
+              "precision": 0.32432432432432434,
+              "recall": 0.6,
+              "f1_score": 0.42105263157894735,
+              "support": 60
+            }
+          },
+          "confusion_matrix": [
+            [
+              0,
+              1,
+              33,
+              26
+            ],
+            [
+              0,
+              0,
+              36,
+              24
+            ],
+            [
+              0,
+              0,
+              35,
+              25
+            ],
+            [
+              0,
+              0,
+              24,
+              36
+            ]
+          ]
+        },
+        "TraceNorm_FBCSP_LDA": {
+          "accuracy": 0.2791666666666667,
+          "balanced_accuracy": 0.2791666666666667,
+          "precision_macro": 0.340260989010989,
+          "recall_macro": 0.2791666666666667,
+          "f1_macro": 0.21457491403398302,
+          "cohen_kappa": 0.03888888888888886,
+          "per_class": {
+            "Left Hand": {
+              "precision": 0.28,
+              "recall": 0.5833333333333334,
+              "f1_score": 0.3783783783783784,
+              "support": 60
+            },
+            "Right Hand": {
+              "precision": 0.25961538461538464,
+              "recall": 0.45,
+              "f1_score": 0.32926829268292684,
+              "support": 60
+            },
+            "Both Feet": {
+              "precision": 0.25,
+              "recall": 0.016666666666666666,
+              "f1_score": 0.03125,
+              "support": 60
+            },
+            "Rest": {
+              "precision": 0.5714285714285714,
+              "recall": 0.06666666666666667,
+              "f1_score": 0.11940298507462686,
+              "support": 60
+            }
+          },
+          "confusion_matrix": [
+            [
+              35,
+              25,
+              0,
+              0
+            ],
+            [
+              30,
+              27,
+              2,
+              1
+            ],
+            [
+              28,
+              29,
+              1,
+              2
+            ],
+            [
+              32,
+              23,
+              1,
+              4
+            ]
+          ]
+        },
+        "Riemannian_TS_LDA": {
+          "accuracy": 0.2791666666666667,
+          "balanced_accuracy": 0.2791666666666667,
+          "precision_macro": 0.32703196194049855,
+          "recall_macro": 0.2791666666666667,
+          "f1_macro": 0.18701345249282852,
+          "cohen_kappa": 0.03888888888888886,
+          "per_class": {
+            "Left Hand": {
+              "precision": 0.35714285714285715,
+              "recall": 0.08333333333333333,
+              "f1_score": 0.13513513513513514,
+              "support": 60
+            },
+            "Right Hand": {
+              "precision": 0.3076923076923077,
+              "recall": 0.06666666666666667,
+              "f1_score": 0.1095890410958904,
+              "support": 60
+            },
+            "Both Feet": {
+              "precision": 0.375,
+              "recall": 0.05,
+              "f1_score": 0.08823529411764706,
+              "support": 60
+            },
+            "Rest": {
+              "precision": 0.2682926829268293,
+              "recall": 0.9166666666666666,
+              "f1_score": 0.41509433962264153,
+              "support": 60
+            }
+          },
+          "confusion_matrix": [
+            [
+              5,
+              4,
+              4,
+              47
+            ],
+            [
+              7,
+              4,
+              1,
+              48
+            ],
+            [
+              1,
+              1,
+              3,
+              55
+            ],
+            [
+              1,
+              4,
+              0,
+              55
+            ]
+          ]
+        },
+        "RA_Riemannian_TS_LDA_DayRecentered": {
+          "accuracy": 0.30833333333333335,
+          "balanced_accuracy": 0.30833333333333335,
+          "precision_macro": 0.3081161122252908,
+          "recall_macro": 0.30833333333333335,
+          "f1_macro": 0.30705717540428246,
+          "cohen_kappa": 0.07777777777777772,
+          "per_class": {
+            "Left Hand": {
+              "precision": 0.2653061224489796,
+              "recall": 0.21666666666666667,
+              "f1_score": 0.23853211009174313,
+              "support": 60
+            },
+            "Right Hand": {
+              "precision": 0.28169014084507044,
+              "recall": 0.3333333333333333,
+              "f1_score": 0.3053435114503817,
+              "support": 60
+            },
+            "Both Feet": {
+              "precision": 0.2786885245901639,
+              "recall": 0.2833333333333333,
+              "f1_score": 0.2809917355371901,
+              "support": 60
+            },
+            "Rest": {
+              "precision": 0.4067796610169492,
+              "recall": 0.4,
+              "f1_score": 0.40336134453781514,
+              "support": 60
+            }
+          },
+          "confusion_matrix": [
+            [
+              13,
+              16,
+              24,
+              7
+            ],
+            [
+              18,
+              20,
+              8,
+              14
+            ],
+            [
+              11,
+              18,
+              17,
+              14
+            ],
+            [
+              7,
+              17,
+              12,
+              24
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "transition_label": "Days 1-4->Day 5",
+      "train_days": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "test_day": 5,
+      "test_session_name": "A1_20190618",
+      "test_date": "2019-06-18",
+      "calendar_gap_from_prev_day": 1,
+      "n_train_trials": 920,
+      "n_test_trials": 200,
+      "n_good_channels": 27,
+      "bad_channels": [
+        22,
+        28
+      ],
+      "riemannian_drift_past_to_test": 3.3571,
+      "pipelines": {
+        "FBCSP_LDA": {
+          "accuracy": 0.47,
+          "balanced_accuracy": 0.47,
+          "precision_macro": 0.45769994327850255,
+          "recall_macro": 0.47,
+          "f1_macro": 0.4476414184287698,
+          "cohen_kappa": 0.29333333333333333,
+          "per_class": {
+            "Left Hand": {
+              "precision": 0.4666666666666667,
+              "recall": 0.42,
+              "f1_score": 0.4421052631578947,
+              "support": 50
+            },
+            "Right Hand": {
+              "precision": 0.4186046511627907,
+              "recall": 0.36,
+              "f1_score": 0.3870967741935484,
+              "support": 50
+            },
+            "Both Feet": {
+              "precision": 0.43333333333333335,
+              "recall": 0.26,
+              "f1_score": 0.325,
+              "support": 50
+            },
+            "Rest": {
+              "precision": 0.5121951219512195,
+              "recall": 0.84,
+              "f1_score": 0.6363636363636364,
+              "support": 50
+            }
+          },
+          "confusion_matrix": [
+            [
+              21,
+              9,
+              6,
+              14
+            ],
+            [
+              13,
+              18,
+              6,
+              13
+            ],
+            [
+              9,
+              15,
+              13,
+              13
+            ],
+            [
+              2,
+              1,
+              5,
+              42
+            ]
+          ]
+        },
+        "TraceNorm_FBCSP_LDA": {
+          "accuracy": 0.425,
+          "balanced_accuracy": 0.42500000000000004,
+          "precision_macro": 0.4241586434209385,
+          "recall_macro": 0.42500000000000004,
+          "f1_macro": 0.40859948875145313,
+          "cohen_kappa": 0.23333333333333328,
+          "per_class": {
+            "Left Hand": {
+              "precision": 0.4074074074074074,
+              "recall": 0.44,
+              "f1_score": 0.4230769230769231,
+              "support": 50
+            },
+            "Right Hand": {
+              "precision": 0.36065573770491804,
+              "recall": 0.44,
+              "f1_score": 0.3963963963963964,
+              "support": 50
+            },
+            "Both Feet": {
+              "precision": 0.42857142857142855,
+              "recall": 0.18,
+              "f1_score": 0.2535211267605634,
+              "support": 50
+            },
+            "Rest": {
+              "precision": 0.5,
+              "recall": 0.64,
+              "f1_score": 0.5614035087719298,
+              "support": 50
+            }
+          },
+          "confusion_matrix": [
+            [
+              22,
+              13,
+              5,
+              10
+            ],
+            [
+              17,
+              22,
+              3,
+              8
+            ],
+            [
+              11,
+              16,
+              9,
+              14
+            ],
+            [
+              4,
+              10,
+              4,
+              32
+            ]
+          ]
+        },
+        "Riemannian_TS_LDA": {
+          "accuracy": 0.375,
+          "balanced_accuracy": 0.375,
+          "precision_macro": 0.3810448638789041,
+          "recall_macro": 0.375,
+          "f1_macro": 0.3698291661719834,
+          "cohen_kappa": 0.16666666666666663,
+          "per_class": {
+            "Left Hand": {
+              "precision": 0.3055555555555556,
+              "recall": 0.22,
+              "f1_score": 0.2558139534883721,
+              "support": 50
+            },
+            "Right Hand": {
+              "precision": 0.2826086956521739,
+              "recall": 0.26,
+              "f1_score": 0.2708333333333333,
+              "support": 50
+            },
+            "Both Feet": {
+              "precision": 0.35064935064935066,
+              "recall": 0.54,
+              "f1_score": 0.4251968503937008,
+              "support": 50
+            },
+            "Rest": {
+              "precision": 0.5853658536585366,
+              "recall": 0.48,
+              "f1_score": 0.5274725274725275,
+              "support": 50
+            }
+          },
+          "confusion_matrix": [
+            [
+              11,
+              15,
+              15,
+              9
+            ],
+            [
+              12,
+              13,
+              19,
+              6
+            ],
+            [
+              8,
+              13,
+              27,
+              2
+            ],
+            [
+              5,
+              5,
+              16,
+              24
+            ]
+          ]
+        },
+        "RA_Riemannian_TS_LDA_DayRecentered": {
+          "accuracy": 0.38,
+          "balanced_accuracy": 0.38,
+          "precision_macro": 0.37579169598874035,
+          "recall_macro": 0.38,
+          "f1_macro": 0.37650214296791995,
+          "cohen_kappa": 0.17333333333333334,
+          "per_class": {
+            "Left Hand": {
+              "precision": 0.3333333333333333,
+              "recall": 0.34,
+              "f1_score": 0.33663366336633666,
+              "support": 50
+            },
+            "Right Hand": {
+              "precision": 0.30612244897959184,
+              "recall": 0.3,
+              "f1_score": 0.30303030303030304,
+              "support": 50
+            },
+            "Both Feet": {
+              "precision": 0.38095238095238093,
+              "recall": 0.32,
+              "f1_score": 0.34782608695652173,
+              "support": 50
+            },
+            "Rest": {
+              "precision": 0.4827586206896552,
+              "recall": 0.56,
+              "f1_score": 0.5185185185185185,
+              "support": 50
+            }
+          },
+          "confusion_matrix": [
+            [
+              17,
+              14,
+              6,
+              13
+            ],
+            [
+              16,
+              15,
+              7,
+              12
+            ],
+            [
+              13,
+              16,
+              16,
+              5
+            ],
+            [
+              5,
+              4,
+              13,
+              28
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "transition_label": "Days 1-5->Day 6",
+      "train_days": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "test_day": 6,
+      "test_session_name": "A1_20190619",
+      "test_date": "2019-06-19",
+      "calendar_gap_from_prev_day": 1,
+      "n_train_trials": 1120,
+      "n_test_trials": 240,
+      "n_good_channels": 27,
+      "bad_channels": [
+        22,
+        28
+      ],
+      "riemannian_drift_past_to_test": 3.3102,
+      "pipelines": {
+        "FBCSP_LDA": {
+          "accuracy": 0.3416666666666667,
+          "balanced_accuracy": 0.3416666666666667,
+          "precision_macro": 0.40424524133543066,
+          "recall_macro": 0.3416666666666667,
+          "f1_macro": 0.3113533189376725,
+          "cohen_kappa": 0.12222222222222223,
+          "per_class": {
+            "Left Hand": {
+              "precision": 0.5714285714285714,
+              "recall": 0.13333333333333333,
+              "f1_score": 0.21621621621621623,
+              "support": 60
+            },
+            "Right Hand": {
+              "precision": 0.4,
+              "recall": 0.2,
+              "f1_score": 0.26666666666666666,
+              "support": 60
+            },
+            "Both Feet": {
+              "precision": 0.3389830508474576,
+              "recall": 0.3333333333333333,
+              "f1_score": 0.33613445378151263,
+              "support": 60
+            },
+            "Rest": {
+              "precision": 0.30656934306569344,
+              "recall": 0.7,
+              "f1_score": 0.4263959390862944,
+              "support": 60
+            }
+          },
+          "confusion_matrix": [
+            [
+              8,
+              6,
+              14,
+              32
+            ],
+            [
+              4,
+              12,
+              11,
+              33
+            ],
+            [
+              0,
+              10,
+              20,
+              30
+            ],
+            [
+              2,
+              2,
+              14,
+              42
+            ]
+          ]
+        },
+        "TraceNorm_FBCSP_LDA": {
+          "accuracy": 0.3,
+          "balanced_accuracy": 0.3,
+          "precision_macro": 0.40760188087774296,
+          "recall_macro": 0.3,
+          "f1_macro": 0.21440241865990273,
+          "cohen_kappa": 0.06666666666666665,
+          "per_class": {
+            "Left Hand": {
+              "precision": 0.5,
+              "recall": 0.05,
+              "f1_score": 0.09090909090909091,
+              "support": 60
+            },
+            "Right Hand": {
+              "precision": 0.45454545454545453,
+              "recall": 0.08333333333333333,
+              "f1_score": 0.14084507042253522,
+              "support": 60
+            },
+            "Both Feet": {
+              "precision": 0.4,
+              "recall": 0.13333333333333333,
+              "f1_score": 0.2,
+              "support": 60
+            },
+            "Rest": {
+              "precision": 0.27586206896551724,
+              "recall": 0.9333333333333333,
+              "f1_score": 0.42585551330798477,
+              "support": 60
+            }
+          },
+          "confusion_matrix": [
+            [
+              3,
+              2,
+              4,
+              51
+            ],
+            [
+              0,
+              5,
+              5,
+              50
+            ],
+            [
+              3,
+              3,
+              8,
+              46
+            ],
+            [
+              0,
+              1,
+              3,
+              56
+            ]
+          ]
+        },
+        "Riemannian_TS_LDA": {
+          "accuracy": 0.29583333333333334,
+          "balanced_accuracy": 0.29583333333333334,
+          "precision_macro": 0.289648033126294,
+          "recall_macro": 0.29583333333333334,
+          "f1_macro": 0.2271869719547738,
+          "cohen_kappa": 0.061111111111111116,
+          "per_class": {
+            "Left Hand": {
+              "precision": 0.3333333333333333,
+              "recall": 0.3,
+              "f1_score": 0.3157894736842105,
+              "support": 60
+            },
+            "Right Hand": {
+              "precision": 0.13333333333333333,
+              "recall": 0.03333333333333333,
+              "f1_score": 0.05333333333333334,
+              "support": 60
+            },
+            "Both Feet": {
+              "precision": 0.4,
+              "recall": 0.06666666666666667,
+              "f1_score": 0.11428571428571428,
+              "support": 60
+            },
+            "Rest": {
+              "precision": 0.2919254658385093,
+              "recall": 0.7833333333333333,
+              "f1_score": 0.4253393665158371,
+              "support": 60
+            }
+          },
+          "confusion_matrix": [
+            [
+              18,
+              8,
+              5,
+              29
+            ],
+            [
+              14,
+              2,
+              1,
+              43
+            ],
+            [
+              11,
+              3,
+              4,
+              42
+            ],
+            [
+              11,
+              2,
+              0,
+              47
+            ]
+          ]
+        },
+        "RA_Riemannian_TS_LDA_DayRecentered": {
+          "accuracy": 0.32083333333333336,
+          "balanced_accuracy": 0.3208333333333333,
+          "precision_macro": 0.3179571403255613,
+          "recall_macro": 0.3208333333333333,
+          "f1_macro": 0.318865879520565,
+          "cohen_kappa": 0.09444444444444444,
+          "per_class": {
+            "Left Hand": {
+              "precision": 0.3148148148148148,
+              "recall": 0.2833333333333333,
+              "f1_score": 0.2982456140350877,
+              "support": 60
+            },
+            "Right Hand": {
+              "precision": 0.24561403508771928,
+              "recall": 0.23333333333333334,
+              "f1_score": 0.23931623931623933,
+              "support": 60
+            },
+            "Both Feet": {
+              "precision": 0.31746031746031744,
+              "recall": 0.3333333333333333,
+              "f1_score": 0.3252032520325203,
+              "support": 60
+            },
+            "Rest": {
+              "precision": 0.3939393939393939,
+              "recall": 0.43333333333333335,
+              "f1_score": 0.4126984126984127,
+              "support": 60
+            }
+          },
+          "confusion_matrix": [
+            [
+              17,
+              18,
+              13,
+              12
+            ],
+            [
+              13,
+              14,
+              18,
+              15
+            ],
+            [
+              13,
+              14,
+              20,
+              13
+            ],
+            [
+              11,
+              11,
+              12,
+              26
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "transition_label": "Days 1-6->Day 7",
+      "train_days": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "test_day": 7,
+      "test_session_name": "A1_20190620",
+      "test_date": "2019-06-20",
+      "calendar_gap_from_prev_day": 1,
+      "n_train_trials": 1360,
+      "n_test_trials": 240,
+      "n_good_channels": 27,
+      "bad_channels": [
+        22,
+        28
+      ],
+      "riemannian_drift_past_to_test": 4.5143,
+      "pipelines": {
+        "FBCSP_LDA": {
+          "accuracy": 0.3375,
+          "balanced_accuracy": 0.3375,
+          "precision_macro": 0.4188602818621615,
+          "recall_macro": 0.3375,
+          "f1_macro": 0.28819334440437916,
+          "cohen_kappa": 0.1166666666666667,
+          "per_class": {
+            "Left Hand": {
+              "precision": 0.6470588235294118,
+              "recall": 0.18333333333333332,
+              "f1_score": 0.2857142857142857,
+              "support": 60
+            },
+            "Right Hand": {
+              "precision": 0.3695652173913043,
+              "recall": 0.2833333333333333,
+              "f1_score": 0.32075471698113206,
+              "support": 60
+            },
+            "Both Feet": {
+              "precision": 0.36363636363636365,
+              "recall": 0.06666666666666667,
+              "f1_score": 0.11267605633802817,
+              "support": 60
+            },
+            "Rest": {
+              "precision": 0.29518072289156627,
+              "recall": 0.8166666666666667,
+              "f1_score": 0.4336283185840708,
+              "support": 60
+            }
+          },
+          "confusion_matrix": [
+            [
+              11,
+              11,
+              3,
+              35
+            ],
+            [
+              2,
+              17,
+              3,
+              38
+            ],
+            [
+              2,
+              10,
+              4,
+              44
+            ],
+            [
+              2,
+              8,
+              1,
+              49
+            ]
+          ]
+        },
+        "TraceNorm_FBCSP_LDA": {
+          "accuracy": 0.2625,
+          "balanced_accuracy": 0.2625,
+          "precision_macro": 0.23135964912280702,
+          "recall_macro": 0.2625,
+          "f1_macro": 0.13210619392684608,
+          "cohen_kappa": 0.01666666666666672,
+          "per_class": {
+            "Left Hand": {
+              "precision": 0.3333333333333333,
+              "recall": 0.016666666666666666,
+              "f1_score": 0.031746031746031744,
+              "support": 60
+            },
+            "Right Hand": {
+              "precision": 0.3333333333333333,
+              "recall": 0.05,
+              "f1_score": 0.08695652173913043,
+              "support": 60
+            },
+            "Both Feet": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1_score": 0.0,
+              "support": 60
+            },
+            "Rest": {
+              "precision": 0.25877192982456143,
+              "recall": 0.9833333333333333,
+              "f1_score": 0.4097222222222222,
+              "support": 60
+            }
+          },
+          "confusion_matrix": [
+            [
+              1,
+              3,
+              0,
+              56
+            ],
+            [
+              1,
+              3,
+              0,
+              56
+            ],
+            [
+              0,
+              3,
+              0,
+              57
+            ],
+            [
+              1,
+              0,
+              0,
+              59
+            ]
+          ]
+        },
+        "Riemannian_TS_LDA": {
+          "accuracy": 0.29583333333333334,
+          "balanced_accuracy": 0.29583333333333334,
+          "precision_macro": 0.23770995264897704,
+          "recall_macro": 0.29583333333333334,
+          "f1_macro": 0.22094037874087158,
+          "cohen_kappa": 0.061111111111111116,
+          "per_class": {
+            "Left Hand": {
+              "precision": 0.38095238095238093,
+              "recall": 0.4,
+              "f1_score": 0.3902439024390244,
+              "support": 60
+            },
+            "Right Hand": {
+              "precision": 0.3076923076923077,
+              "recall": 0.06666666666666667,
+              "f1_score": 0.1095890410958904,
+              "support": 60
+            },
+            "Both Feet": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1_score": 0.0,
+              "support": 60
+            },
+            "Rest": {
+              "precision": 0.2621951219512195,
+              "recall": 0.7166666666666667,
+              "f1_score": 0.38392857142857145,
+              "support": 60
+            }
+          },
+          "confusion_matrix": [
+            [
+              24,
+              6,
+              0,
+              30
+            ],
+            [
+              10,
+              4,
+              0,
+              46
+            ],
+            [
+              13,
+              2,
+              0,
+              45
+            ],
+            [
+              16,
+              1,
+              0,
+              43
+            ]
+          ]
+        },
+        "RA_Riemannian_TS_LDA_DayRecentered": {
+          "accuracy": 0.30833333333333335,
+          "balanced_accuracy": 0.30833333333333335,
+          "precision_macro": 0.30603491347593886,
+          "recall_macro": 0.30833333333333335,
+          "f1_macro": 0.30661569735505734,
+          "cohen_kappa": 0.07777777777777772,
+          "per_class": {
+            "Left Hand": {
+              "precision": 0.3582089552238806,
+              "recall": 0.4,
+              "f1_score": 0.3779527559055118,
+              "support": 60
+            },
+            "Right Hand": {
+              "precision": 0.2641509433962264,
+              "recall": 0.23333333333333334,
+              "f1_score": 0.24778761061946902,
+              "support": 60
+            },
+            "Both Feet": {
+              "precision": 0.27419354838709675,
+              "recall": 0.2833333333333333,
+              "f1_score": 0.2786885245901639,
+              "support": 60
+            },
+            "Rest": {
+              "precision": 0.3275862068965517,
+              "recall": 0.31666666666666665,
+              "f1_score": 0.3220338983050847,
+              "support": 60
+            }
+          },
+          "confusion_matrix": [
+            [
+              24,
+              10,
+              15,
+              11
+            ],
+            [
+              18,
+              14,
+              17,
+              11
+            ],
+            [
+              9,
+              17,
+              17,
+              17
+            ],
+            [
+              16,
+              12,
+              13,
+              19
+            ]
+          ]
+        }
+      }
+    }
+  ],
+  "fixed_day1_transitions": [
+    {
+      "transition_label": "Day 1->Day 2",
+      "test_day": 2,
+      "riemannian_drift_day1_to_test": 2.387,
+      "pipelines": {
+        "FBCSP_LDA": {
+          "accuracy": 0.2916666666666667,
+          "balanced_accuracy": 0.29166666666666663,
+          "f1_macro": 0.21870563894622472,
+          "cohen_kappa": 0.05555555555555558
+        },
+        "TraceNorm_FBCSP_LDA": {
+          "accuracy": 0.32083333333333336,
+          "balanced_accuracy": 0.3208333333333333,
+          "f1_macro": 0.2892215384415854,
+          "cohen_kappa": 0.09444444444444444
+        },
+        "Riemannian_TS_LDA": {
+          "accuracy": 0.325,
+          "balanced_accuracy": 0.325,
+          "f1_macro": 0.2756500750216009,
+          "cohen_kappa": 0.09999999999999998
+        },
+        "RA_Riemannian_TS_LDA_DayRecentered": {
+          "accuracy": 0.32916666666666666,
+          "balanced_accuracy": 0.32916666666666666,
+          "f1_macro": 0.32935523458297394,
+          "cohen_kappa": 0.10555555555555551
+        }
+      }
+    },
+    {
+      "transition_label": "Day 1->Day 3",
+      "test_day": 3,
+      "riemannian_drift_day1_to_test": 3.8817,
+      "pipelines": {
+        "FBCSP_LDA": {
+          "accuracy": 0.3,
+          "balanced_accuracy": 0.30000000000000004,
+          "f1_macro": 0.20634920634920634,
+          "cohen_kappa": 0.06666666666666665
+        },
+        "TraceNorm_FBCSP_LDA": {
+          "accuracy": 0.36,
+          "balanced_accuracy": 0.36,
+          "f1_macro": 0.27696360153256705,
+          "cohen_kappa": 0.1466666666666666
+        },
+        "Riemannian_TS_LDA": {
+          "accuracy": 0.335,
+          "balanced_accuracy": 0.335,
+          "f1_macro": 0.3238253470027052,
+          "cohen_kappa": 0.11333333333333329
+        },
+        "RA_Riemannian_TS_LDA_DayRecentered": {
+          "accuracy": 0.33,
+          "balanced_accuracy": 0.33,
+          "f1_macro": 0.33143136481645796,
+          "cohen_kappa": 0.10666666666666669
+        }
+      }
+    },
+    {
+      "transition_label": "Day 1->Day 4",
+      "test_day": 4,
+      "riemannian_drift_day1_to_test": 13.3245,
+      "pipelines": {
+        "FBCSP_LDA": {
+          "accuracy": 0.2708333333333333,
+          "balanced_accuracy": 0.2708333333333333,
+          "f1_macro": 0.14088883011279923,
+          "cohen_kappa": 0.02777777777777779
+        },
+        "TraceNorm_FBCSP_LDA": {
+          "accuracy": 0.30416666666666664,
+          "balanced_accuracy": 0.3041666666666667,
+          "f1_macro": 0.21924925903744114,
+          "cohen_kappa": 0.07222222222222219
+        },
+        "Riemannian_TS_LDA": {
+          "accuracy": 0.2833333333333333,
+          "balanced_accuracy": 0.2833333333333333,
+          "f1_macro": 0.17679757126243978,
+          "cohen_kappa": 0.0444444444444444
+        },
+        "RA_Riemannian_TS_LDA_DayRecentered": {
+          "accuracy": 0.37916666666666665,
+          "balanced_accuracy": 0.3791666666666667,
+          "f1_macro": 0.38060900372125844,
+          "cohen_kappa": 0.17222222222222228
+        }
+      }
+    },
+    {
+      "transition_label": "Day 1->Day 5",
+      "test_day": 5,
+      "riemannian_drift_day1_to_test": 3.2343,
+      "pipelines": {
+        "FBCSP_LDA": {
+          "accuracy": 0.36,
+          "balanced_accuracy": 0.36,
+          "f1_macro": 0.31048875938026577,
+          "cohen_kappa": 0.1466666666666666
+        },
+        "TraceNorm_FBCSP_LDA": {
+          "accuracy": 0.415,
+          "balanced_accuracy": 0.415,
+          "f1_macro": 0.39564943480452164,
+          "cohen_kappa": 0.21999999999999997
+        },
+        "Riemannian_TS_LDA": {
+          "accuracy": 0.33,
+          "balanced_accuracy": 0.33,
+          "f1_macro": 0.30052390650917676,
+          "cohen_kappa": 0.10666666666666669
+        },
+        "RA_Riemannian_TS_LDA_DayRecentered": {
+          "accuracy": 0.335,
+          "balanced_accuracy": 0.335,
+          "f1_macro": 0.3335655230098602,
+          "cohen_kappa": 0.11333333333333329
+        }
+      }
+    },
+    {
+      "transition_label": "Day 1->Day 6",
+      "test_day": 6,
+      "riemannian_drift_day1_to_test": 4.7627,
+      "pipelines": {
+        "FBCSP_LDA": {
+          "accuracy": 0.2875,
+          "balanced_accuracy": 0.2875,
+          "f1_macro": 0.20311432461216944,
+          "cohen_kappa": 0.050000000000000044
+        },
+        "TraceNorm_FBCSP_LDA": {
+          "accuracy": 0.24583333333333332,
+          "balanced_accuracy": 0.24583333333333335,
+          "f1_macro": 0.10704062534404932,
+          "cohen_kappa": -0.005555555555555536
+        },
+        "Riemannian_TS_LDA": {
+          "accuracy": 0.2875,
+          "balanced_accuracy": 0.2875,
+          "f1_macro": 0.20437924126750423,
+          "cohen_kappa": 0.050000000000000044
+        },
+        "RA_Riemannian_TS_LDA_DayRecentered": {
+          "accuracy": 0.30416666666666664,
+          "balanced_accuracy": 0.3041666666666667,
+          "f1_macro": 0.30077018633540376,
+          "cohen_kappa": 0.07222222222222219
+        }
+      }
+    },
+    {
+      "transition_label": "Day 1->Day 7",
+      "test_day": 7,
+      "riemannian_drift_day1_to_test": 7.0979,
+      "pipelines": {
+        "FBCSP_LDA": {
+          "accuracy": 0.2875,
+          "balanced_accuracy": 0.2875,
+          "f1_macro": 0.17089520395972008,
+          "cohen_kappa": 0.050000000000000044
+        },
+        "TraceNorm_FBCSP_LDA": {
+          "accuracy": 0.26666666666666666,
+          "balanced_accuracy": 0.26666666666666666,
+          "f1_macro": 0.13421750663129972,
+          "cohen_kappa": 0.022222222222222254
+        },
+        "Riemannian_TS_LDA": {
+          "accuracy": 0.25416666666666665,
+          "balanced_accuracy": 0.25416666666666665,
+          "f1_macro": 0.10886786225107271,
+          "cohen_kappa": 0.005555555555555536
+        },
+        "RA_Riemannian_TS_LDA_DayRecentered": {
+          "accuracy": 0.3125,
+          "balanced_accuracy": 0.3125,
+          "f1_macro": 0.3118494461473589,
+          "cohen_kappa": 0.08333333333333337
+        }
+      }
+    }
+  ],
+  "summary": {
+    "FBCSP_LDA": {
+      "expanding_mean_accuracy": 0.3552777777777778,
+      "expanding_std_accuracy": 0.06755793124477742,
+      "expanding_min_accuracy": 0.2916666666666667,
+      "expanding_max_accuracy": 0.47,
+      "expanding_mean_balanced_accuracy": 0.35527777777777775,
+      "expanding_mean_f1": 0.3031949178279564,
+      "expanding_mean_kappa": 0.1403703703703704,
+      "expanding_day2_accuracy": 0.2916666666666667,
+      "expanding_final_day_accuracy": 0.3375,
+      "expanding_slope_pct_per_day": 0.695,
+      "fixed_day1_mean_accuracy": 0.29958333333333337,
+      "fixed_day1_slope_pct_per_day": 0.088,
+      "expanding_vs_fixed_day1_gain_pct": 5.569
+    },
+    "TraceNorm_FBCSP_LDA": {
+      "expanding_mean_accuracy": 0.33041666666666664,
+      "expanding_std_accuracy": 0.06538082882449395,
+      "expanding_min_accuracy": 0.2625,
+      "expanding_max_accuracy": 0.425,
+      "expanding_mean_balanced_accuracy": 0.33041666666666664,
+      "expanding_mean_f1": 0.2754090454854568,
+      "expanding_mean_kappa": 0.10722222222222222,
+      "expanding_day2_accuracy": 0.32083333333333336,
+      "expanding_final_day_accuracy": 0.2625,
+      "expanding_slope_pct_per_day": -1.231,
+      "fixed_day1_mean_accuracy": 0.31875000000000003,
+      "fixed_day1_slope_pct_per_day": -1.436,
+      "expanding_vs_fixed_day1_gain_pct": 1.167
+    },
+    "Riemannian_TS_LDA": {
+      "expanding_mean_accuracy": 0.3234722222222222,
+      "expanding_std_accuracy": 0.04077518535507522,
+      "expanding_min_accuracy": 0.2791666666666667,
+      "expanding_max_accuracy": 0.375,
+      "expanding_mean_balanced_accuracy": 0.3234722222222222,
+      "expanding_mean_f1": 0.27356447541338785,
+      "expanding_mean_kappa": 0.09796296296296296,
+      "expanding_day2_accuracy": 0.325,
+      "expanding_final_day_accuracy": 0.29583333333333334,
+      "expanding_slope_pct_per_day": -0.779,
+      "fixed_day1_mean_accuracy": 0.30250000000000005,
+      "fixed_day1_slope_pct_per_day": -1.286,
+      "expanding_vs_fixed_day1_gain_pct": 2.097
+    },
+    "RA_Riemannian_TS_LDA_DayRecentered": {
+      "expanding_mean_accuracy": 0.3311111111111111,
+      "expanding_std_accuracy": 0.02689313556915111,
+      "expanding_min_accuracy": 0.30833333333333335,
+      "expanding_max_accuracy": 0.38,
+      "expanding_mean_balanced_accuracy": 0.3311111111111111,
+      "expanding_mean_f1": 0.32995751582479343,
+      "expanding_mean_kappa": 0.10814814814814812,
+      "expanding_day2_accuracy": 0.32916666666666666,
+      "expanding_final_day_accuracy": 0.30833333333333335,
+      "expanding_slope_pct_per_day": -0.257,
+      "fixed_day1_mean_accuracy": 0.33166666666666667,
+      "fixed_day1_slope_pct_per_day": -0.586,
+      "expanding_vs_fixed_day1_gain_pct": -0.056
+    }
+  },
+  "saved_models": {
+    "FBCSP_LDA": "A1_days1to6_test_day7_fbcsp_lda.joblib",
+    "Riemannian_TS_LDA": "A1_days1to6_test_day7_riemannian_ts_lda.joblib",
+    "RA_Riemannian_TS_LDA_DayRecentered": "A1_days1to6_test_day7_ra_riemannian_ts_lda_dayrecentered.joblib"
+  },
+  "eval_time_sec": 20.29,
+  "total_participant_time_sec": 125.74
+}

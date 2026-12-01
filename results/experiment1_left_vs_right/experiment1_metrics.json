@@ -1,0 +1,6551 @@
+{
+  "experiment": "Experiment 1: Left-Hand vs Right-Hand Motor Imagery Classification",
+  "dataset_zip": "C:\\Users\\pshar\\Downloads\\TANISHA MITSar itie\\EEG_Motor_Imagery_Model\\data\\A1_A4.zip",
+  "subjects": [
+    "A1",
+    "A2",
+    "A3",
+    "A4"
+  ],
+  "parameters": {
+    "sampling_rate_hz": 500,
+    "mu_band_hz": [
+      8.0,
+      14.0
+    ],
+    "beta_band_hz": [
+      14.0,
+      30.0
+    ],
+    "filter_order": 4,
+    "epoch_window_sec": [
+      0.5,
+      3.5
+    ],
+    "csp_n_components": 4,
+    "csp_reg": "ledoit_wolf",
+    "cv_folds": 5,
+    "random_state": 42,
+    "cross_session_train_sessions": 5,
+    "pipelines": {
+      "CSP_LDA": "CSP (Mu 8-14 Hz) + LDA (Shrinkage)",
+      "CSP_Ridge": "CSP (Mu 8-14 Hz) + Ridge (L2)",
+      "CSP_LogReg": "CSP (Mu 8-14 Hz) + Logistic Regression",
+      "CSP_SVM": "CSP (Mu 8-14 Hz) + Linear SVM",
+      "FBCSP_LDA": "FBCSP (Mu+Beta 8-30 Hz) + LDA (Shrinkage)"
+    }
+  },
+  "per_subject": {
+    "A1": {
+      "n_trials": 800,
+      "n_left": 400,
+      "n_right": 400,
+      "n_sessions": 7,
+      "n_runs": 40,
+      "session_names": [
+        "A1_20190613",
+        "A1_20190615",
+        "A1_20190616",
+        "A1_20190617",
+        "A1_20190618",
+        "A1_20190619",
+        "A1_20190620"
+      ],
+      "aux_median_uv": [
+        1953.1
+      ],
+      "channel_quality": {
+        "n_good_channels": 27,
+        "good_channels": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          23,
+          24,
+          25,
+          26,
+          27
+        ],
+        "bad_channels": [
+          22,
+          28
+        ],
+        "bad_channel_reasons": {
+          "22": "flat/dead (med_raw=0.59 uV, med_mu=0.16 uV)",
+          "28": "auxiliary sync channel (non-EEG, always excluded)"
+        },
+        "slow_drift_recovered_by_bandpass": [
+          27
+        ],
+        "channel_medians": {
+          "0": {
+            "cont_raw_std_uv": 17.45,
+            "trial_raw_std_uv": 10.55,
+            "trial_mu_std_uv": 2.75,
+            "trial_beta_std_uv": 1.9
+          },
+          "1": {
+            "cont_raw_std_uv": 16.78,
+            "trial_raw_std_uv": 9.86,
+            "trial_mu_std_uv": 2.54,
+            "trial_beta_std_uv": 1.7
+          },
+          "2": {
+            "cont_raw_std_uv": 15.15,
+            "trial_raw_std_uv": 8.82,
+            "trial_mu_std_uv": 2.42,
+            "trial_beta_std_uv": 1.53
+          },
+          "3": {
+            "cont_raw_std_uv": 17.47,
+            "trial_raw_std_uv": 9.94,
+            "trial_mu_std_uv": 2.49,
+            "trial_beta_std_uv": 1.63
+          },
+          "4": {
+            "cont_raw_std_uv": 17.52,
+            "trial_raw_std_uv": 8.25,
+            "trial_mu_std_uv": 2.42,
+            "trial_beta_std_uv": 1.71
+          },
+          "5": {
+            "cont_raw_std_uv": 12.66,
+            "trial_raw_std_uv": 8.98,
+            "trial_mu_std_uv": 2.84,
+            "trial_beta_std_uv": 1.92
+          },
+          "6": {
+            "cont_raw_std_uv": 12.16,
+            "trial_raw_std_uv": 7.59,
+            "trial_mu_std_uv": 2.22,
+            "trial_beta_std_uv": 1.6
+          },
+          "7": {
+            "cont_raw_std_uv": 10.48,
+            "trial_raw_std_uv": 6.43,
+            "trial_mu_std_uv": 1.85,
+            "trial_beta_std_uv": 1.32
+          },
+          "8": {
+            "cont_raw_std_uv": 8.72,
+            "trial_raw_std_uv": 5.95,
+            "trial_mu_std_uv": 1.77,
+            "trial_beta_std_uv": 1.12
+          },
+          "9": {
+            "cont_raw_std_uv": 9.5,
+            "trial_raw_std_uv": 6.31,
+            "trial_mu_std_uv": 1.86,
+            "trial_beta_std_uv": 1.28
+          },
+          "10": {
+            "cont_raw_std_uv": 12.75,
+            "trial_raw_std_uv": 8.28,
+            "trial_mu_std_uv": 2.1,
+            "trial_beta_std_uv": 1.58
+          },
+          "11": {
+            "cont_raw_std_uv": 16.88,
+            "trial_raw_std_uv": 9.82,
+            "trial_mu_std_uv": 2.69,
+            "trial_beta_std_uv": 1.95
+          },
+          "12": {
+            "cont_raw_std_uv": 14.84,
+            "trial_raw_std_uv": 7.99,
+            "trial_mu_std_uv": 2.87,
+            "trial_beta_std_uv": 1.93
+          },
+          "13": {
+            "cont_raw_std_uv": 10.99,
+            "trial_raw_std_uv": 5.91,
+            "trial_mu_std_uv": 1.99,
+            "trial_beta_std_uv": 1.45
+          },
+          "14": {
+            "cont_raw_std_uv": 4.95,
+            "trial_raw_std_uv": 3.39,
+            "trial_mu_std_uv": 1.21,
+            "trial_beta_std_uv": 0.92
+          },
+          "15": {
+            "cont_raw_std_uv": 3.68,
+            "trial_raw_std_uv": 2.33,
+            "trial_mu_std_uv": 0.84,
+            "trial_beta_std_uv": 0.58
+          },
+          "16": {
+            "cont_raw_std_uv": 5.4,
+            "trial_raw_std_uv": 3.84,
+            "trial_mu_std_uv": 1.29,
+            "trial_beta_std_uv": 1.02
+          },
+          "17": {
+            "cont_raw_std_uv": 13.3,
+            "trial_raw_std_uv": 6.4,
+            "trial_mu_std_uv": 1.98,
+            "trial_beta_std_uv": 1.52
+          },
+          "18": {
+            "cont_raw_std_uv": 12.99,
+            "trial_raw_std_uv": 7.46,
+            "trial_mu_std_uv": 2.76,
+            "trial_beta_std_uv": 1.88
+          },
+          "19": {
+            "cont_raw_std_uv": 10.58,
+            "trial_raw_std_uv": 7.76,
+            "trial_mu_std_uv": 3.13,
+            "trial_beta_std_uv": 2.01
+          },
+          "20": {
+            "cont_raw_std_uv": 10.77,
+            "trial_raw_std_uv": 5.68,
+            "trial_mu_std_uv": 2.09,
+            "trial_beta_std_uv": 1.42
+          },
+          "21": {
+            "cont_raw_std_uv": 7.3,
+            "trial_raw_std_uv": 3.81,
+            "trial_mu_std_uv": 1.41,
+            "trial_beta_std_uv": 1.0
+          },
+          "22": {
+            "cont_raw_std_uv": 0.72,
+            "trial_raw_std_uv": 0.59,
+            "trial_mu_std_uv": 0.16,
+            "trial_beta_std_uv": 0.2
+          },
+          "23": {
+            "cont_raw_std_uv": 6.54,
+            "trial_raw_std_uv": 3.59,
+            "trial_mu_std_uv": 1.25,
+            "trial_beta_std_uv": 0.98
+          },
+          "24": {
+            "cont_raw_std_uv": 8.94,
+            "trial_raw_std_uv": 5.1,
+            "trial_mu_std_uv": 1.97,
+            "trial_beta_std_uv": 1.39
+          },
+          "25": {
+            "cont_raw_std_uv": 16.89,
+            "trial_raw_std_uv": 7.06,
+            "trial_mu_std_uv": 2.91,
+            "trial_beta_std_uv": 1.8
+          },
+          "26": {
+            "cont_raw_std_uv": 55.72,
+            "trial_raw_std_uv": 19.6,
+            "trial_mu_std_uv": 3.28,
+            "trial_beta_std_uv": 2.03
+          },
+          "27": {
+            "cont_raw_std_uv": 178.81,
+            "trial_raw_std_uv": 54.04,
+            "trial_mu_std_uv": 1.96,
+            "trial_beta_std_uv": 1.32
+          }
+        }
+      },
+      "cv_5fold": {
+        "CSP_LDA": {
+          "accuracy": 0.5525,
+          "precision_macro": 0.5526315789473684,
+          "recall_macro": 0.5525,
+          "f1_macro": 0.5522201375859912,
+          "per_class": {
+            "Left Hand": {
+              "precision": 0.55,
+              "recall": 0.5775,
+              "f1_score": 0.5634146341463414,
+              "support": 400
+            },
+            "Right Hand": {
+              "precision": 0.5552631578947368,
+              "recall": 0.5275,
+              "f1_score": 0.541025641025641,
+              "support": 400
+            }
+          },
+          "confusion_matrix": [
+            [
+              231,
+              169
+            ],
+            [
+              189,
+              211
+            ]
+          ],
+          "classification_report": {
+            "Left Hand": {
+              "precision": 0.55,
+              "recall": 0.5775,
+              "f1-score": 0.5634146341463414,
+              "support": 400.0
+            },
+            "Right Hand": {
+              "precision": 0.5552631578947368,
+              "recall": 0.5275,
+              "f1-score": 0.541025641025641,
+              "support": 400.0
+            },
+            "accuracy": 0.5525,
+            "macro avg": {
+              "precision": 0.5526315789473684,
+              "recall": 0.5525,
+              "f1-score": 0.5522201375859912,
+              "support": 800.0
+            },
+            "weighted avg": {
+              "precision": 0.5526315789473685,
+              "recall": 0.5525,
+              "f1-score": 0.5522201375859912,
+              "support": 800.0
+            }
+          },
+          "mean_fold_accuracy": 0.5525,
+          "std_fold_accuracy": 0.05405437077609912,
+          "fold_accuracies": [
+            0.6,
+            0.49375,
+            0.53125,
+            0.61875,
+            0.51875
+          ],
+          "n_channels_per_fold": [
+            27,
+            27,
+            27,
+            27,
+            27
+          ]
+        },
+        "CSP_Ridge": {
+          "accuracy": 0.55,
+          "precision_macro": 0.550125313283208,
+          "recall_macro": 0.55,
+          "f1_macro": 0.549718574108818,
+          "per_class": {
+            "Left Hand": {
+              "precision": 0.5476190476190477,
+              "recall": 0.575,
+              "f1_score": 0.5609756097560976,
+              "support": 400
+            },
+            "Right Hand": {
+              "precision": 0.5526315789473685,
+              "recall": 0.525,
+              "f1_score": 0.5384615384615384,
+              "support": 400
+            }
+          },
+          "confusion_matrix": [
+            [
+              230,
+              170
+            ],
+            [
+              190,
+              210
+            ]
+          ],
+          "classification_report": {
+            "Left Hand": {
+              "precision": 0.5476190476190477,
+              "recall": 0.575,
+              "f1-score": 0.5609756097560976,
+              "support": 400.0
+            },
+            "Right Hand": {
+              "precision": 0.5526315789473685,
+              "recall": 0.525,
+              "f1-score": 0.5384615384615384,
+              "support": 400.0
+            },
+            "accuracy": 0.55,
+            "macro avg": {
+              "precision": 0.550125313283208,
+              "recall": 0.55,
+              "f1-score": 0.549718574108818,
+              "support": 800.0
+            },
+            "weighted avg": {
+              "precision": 0.550125313283208,
+              "recall": 0.55,
+              "f1-score": 0.5497185741088181,
+              "support": 800.0
+            }
+          },
+          "mean_fold_accuracy": 0.55,
+          "std_fold_accuracy": 0.05284854539152425,
+          "fold_accuracies": [
+            0.6,
+            0.49375,
+            0.51875,
+            0.6125,
+            0.525
+          ],
+          "n_channels_per_fold": [
+            27,
+            27,
+            27,
+            27,
+            27
+          ]
+        },
+        "CSP_LogReg": {
+          "accuracy": 0.54875,
+          "precision_macro": 0.5488847385606579,
+          "recall_macro": 0.54875,
+          "f1_macro": 0.54843884614242,
+          "per_class": {
+            "Left Hand": {
+              "precision": 0.5463182897862233,
+              "recall": 0.575,
+              "f1_score": 0.5602923264311814,
+              "support": 400
+            },
+            "Right Hand": {
+              "precision": 0.5514511873350924,
+              "recall": 0.5225,
+              "f1_score": 0.5365853658536586,
+              "support": 400
+            }
+          },
+          "confusion_matrix": [
+            [
+              230,
+              170
+            ],
+            [
+              191,
+              209
+            ]
+          ],
+          "classification_report": {
+            "Left Hand": {
+              "precision": 0.5463182897862233,
+              "recall": 0.575,
+              "f1-score": 0.5602923264311814,
+              "support": 400.0
+            },
+            "Right Hand": {
+              "precision": 0.5514511873350924,
+              "recall": 0.5225,
+              "f1-score": 0.5365853658536586,
+              "support": 400.0
+            },
+            "accuracy": 0.54875,
+            "macro avg": {
+              "precision": 0.5488847385606579,
+              "recall": 0.54875,
+              "f1-score": 0.54843884614242,
+              "support": 800.0
+            },
+            "weighted avg": {
+              "precision": 0.5488847385606579,
+              "recall": 0.54875,
+              "f1-score": 0.54843884614242,
+              "support": 800.0
+            }
+          },
+          "mean_fold_accuracy": 0.54875,
+          "std_fold_accuracy": 0.05104379247273851,
+          "fold_accuracies": [
+            0.6,
+            0.49375,
+            0.51875,
+            0.60625,
+            0.525
+          ],
+          "n_channels_per_fold": [
+            27,
+            27,
+            27,
+            27,
+            27
+          ]
+        },
+        "CSP_SVM": {
+          "accuracy": 0.5475,
+          "precision_macro": 0.5478059581320451,
+          "recall_macro": 0.5475,
+          "f1_macro": 0.5467748397435898,
+          "per_class": {
+            "Left Hand": {
+              "precision": 0.5439814814814815,
+              "recall": 0.5875,
+              "f1_score": 0.5649038461538461,
+              "support": 400
+            },
+            "Right Hand": {
+              "precision": 0.5516304347826086,
+              "recall": 0.5075,
+              "f1_score": 0.5286458333333334,
+              "support": 400
+            }
+          },
+          "confusion_matrix": [
+            [
+              235,
+              165
+            ],
+            [
+              197,
+              203
+            ]
+          ],
+          "classification_report": {
+            "Left Hand": {
+              "precision": 0.5439814814814815,
+              "recall": 0.5875,
+              "f1-score": 0.5649038461538461,
+              "support": 400.0
+            },
+            "Right Hand": {
+              "precision": 0.5516304347826086,
+              "recall": 0.5075,
+              "f1-score": 0.5286458333333334,
+              "support": 400.0
+            },
+            "accuracy": 0.5475,
+            "macro avg": {
+              "precision": 0.5478059581320451,
+              "recall": 0.5475,
+              "f1-score": 0.5467748397435898,
+              "support": 800.0
+            },
+            "weighted avg": {
+              "precision": 0.5478059581320451,
+              "recall": 0.5475,
+              "f1-score": 0.5467748397435898,
+              "support": 800.0
+            }
+          },
+          "mean_fold_accuracy": 0.5475,
+          "std_fold_accuracy": 0.052029138470668514,
+          "fold_accuracies": [
+            0.6,
+            0.49375,
+            0.5125,
+            0.60625,
+            0.525
+          ],
+          "n_channels_per_fold": [
+            27,
+            27,
+            27,
+            27,
+            27
+          ]
+        },
+        "FBCSP_LDA": {
+          "accuracy": 0.5525,
+          "precision_macro": 0.5526896828582899,
+          "recall_macro": 0.5525,
+          "f1_macro": 0.5520968871984786,
+          "per_class": {
+            "Left Hand": {
+              "precision": 0.5495283018867925,
+              "recall": 0.5825,
+              "f1_score": 0.5655339805825242,
+              "support": 400
+            },
+            "Right Hand": {
+              "precision": 0.5558510638297872,
+              "recall": 0.5225,
+              "f1_score": 0.538659793814433,
+              "support": 400
+            }
+          },
+          "confusion_matrix": [
+            [
+              233,
+              167
+            ],
+            [
+              191,
+              209
+            ]
+          ],
+          "classification_report": {
+            "Left Hand": {
+              "precision": 0.5495283018867925,
+              "recall": 0.5825,
+              "f1-score": 0.5655339805825242,
+              "support": 400.0
+            },
+            "Right Hand": {
+              "precision": 0.5558510638297872,
+              "recall": 0.5225,
+              "f1-score": 0.538659793814433,
+              "support": 400.0
+            },
+            "accuracy": 0.5525,
+            "macro avg": {
+              "precision": 0.5526896828582899,
+              "recall": 0.5525,
+              "f1-score": 0.5520968871984786,
+              "support": 800.0
+            },
+            "weighted avg": {
+              "precision": 0.5526896828582898,
+              "recall": 0.5525,
+              "f1-score": 0.5520968871984786,
+              "support": 800.0
+            }
+          },
+          "mean_fold_accuracy": 0.5525,
+          "std_fold_accuracy": 0.056527095272975066,
+          "fold_accuracies": [
+            0.60625,
+            0.49375,
+            0.53125,
+            0.61875,
+            0.5125
+          ],
+          "n_channels_per_fold": [
+            27,
+            27,
+            27,
+            27,
+            27
+          ]
+        }
+      },
+      "loso_session_grouped": {
+        "CSP_LDA": {
+          "accuracy": 0.55375,
+          "precision_macro": 0.5564189698945752,
+          "recall_macro": 0.55375,
+          "f1_macro": 0.5484092335764692,
+          "per_class": {
+            "Left Hand": {
+              "precision": 0.5441478439425051,
+              "recall": 0.6625,
+              "f1_score": 0.5975197294250282,
+              "support": 400
+            },
+            "Right Hand": {
+              "precision": 0.5686900958466453,
+              "recall": 0.445,
+              "f1_score": 0.4992987377279102,
+              "support": 400
+            }
+          },
+          "confusion_matrix": [
+            [
+              265,
+              135
+            ],
+            [
+              222,
+              178
+            ]
+          ],
+          "classification_report": {
+            "Left Hand": {
+              "precision": 0.5441478439425051,
+              "recall": 0.6625,
+              "f1-score": 0.5975197294250282,
+              "support": 400.0
+            },
+            "Right Hand": {
+              "precision": 0.5686900958466453,
+              "recall": 0.445,
+              "f1-score": 0.4992987377279102,
+              "support": 400.0
+            },
+            "accuracy": 0.55375,
+            "macro avg": {
+              "precision": 0.5564189698945752,
+              "recall": 0.55375,
+              "f1-score": 0.5484092335764692,
+              "support": 800.0
+            },
+            "weighted avg": {
+              "precision": 0.5564189698945752,
+              "recall": 0.55375,
+              "f1-score": 0.5484092335764692,
+              "support": 800.0
+            }
+          },
+          "mean_fold_accuracy": 0.5521428571428572,
+          "std_fold_accuracy": 0.05335688963908666,
+          "fold_accuracies": [
+            0.6166666666666667,
+            0.5833333333333334,
+            0.5,
+            0.49166666666666664,
+            0.54,
+            0.5166666666666667,
+            0.6166666666666667
+          ],
+          "per_session_accuracy": {
+            "A1_20190613": 0.6166666666666667,
+            "A1_20190615": 0.5833333333333334,
+            "A1_20190616": 0.5,
+            "A1_20190617": 0.49166666666666664,
+            "A1_20190618": 0.54,
+            "A1_20190619": 0.5166666666666667,
+            "A1_20190620": 0.6166666666666667
+          },
+          "n_channels_per_fold": [
+            26,
+            26,
+            26,
+            27,
+            27,
+            27,
+            27
+          ]
+        },
+        "CSP_Ridge": {
+          "accuracy": 0.5675,
+          "precision_macro": 0.5704611289438659,
+          "recall_macro": 0.5675,
+          "f1_macro": 0.5629078000745331,
+          "per_class": {
+            "Left Hand": {
+              "precision": 0.5560165975103735,
+              "recall": 0.67,
+              "f1_score": 0.6077097505668935,
+              "support": 400
+            },
+            "Right Hand": {
+              "precision": 0.5849056603773585,
+              "recall": 0.465,
+              "f1_score": 0.5181058495821727,
+              "support": 400
+            }
+          },
+          "confusion_matrix": [
+            [
+              268,
+              132
+            ],
+            [
+              214,
+              186
+            ]
+          ],
+          "classification_report": {
+            "Left Hand": {
+              "precision": 0.5560165975103735,
+              "recall": 0.67,
+              "f1-score": 0.6077097505668935,
+              "support": 400.0
+            },
+            "Right Hand": {
+              "precision": 0.5849056603773585,
+              "recall": 0.465,
+              "f1-score": 0.5181058495821727,
+              "support": 400.0
+            },
+            "accuracy": 0.5675,
+            "macro avg": {
+              "precision": 0.5704611289438659,
+              "recall": 0.5675,
+              "f1-score": 0.5629078000745331,
+              "support": 800.0
+            },
+            "weighted avg": {
+              "precision": 0.5704611289438659,
+              "recall": 0.5675,
+              "f1-score": 0.5629078000745331,
+              "support": 800.0
+            }
+          },
+          "mean_fold_accuracy": 0.5654761904761905,
+          "std_fold_accuracy": 0.0658682346706236,
+          "fold_accuracies": [
+            0.6416666666666667,
+            0.6333333333333333,
+            0.5,
+            0.5,
+            0.55,
+            0.5083333333333333,
+            0.625
+          ],
+          "per_session_accuracy": {
+            "A1_20190613": 0.6416666666666667,
+            "A1_20190615": 0.6333333333333333,
+            "A1_20190616": 0.5,
+            "A1_20190617": 0.5,
+            "A1_20190618": 0.55,
+            "A1_20190619": 0.5083333333333333,
+            "A1_20190620": 0.625
+          },
+          "n_channels_per_fold": [
+            26,
+            26,
+            26,
+            27,
+            27,
+            27,
+            27
+          ]
+        },
+        "CSP_LogReg": {
+          "accuracy": 0.565,
+          "precision_macro": 0.5673034609510497,
+          "recall_macro": 0.565,
+          "f1_macro": 0.561245910320177,
+          "per_class": {
+            "Left Hand": {
+              "precision": 0.5548523206751055,
+              "recall": 0.6575,
+              "f1_score": 0.6018306636155606,
+              "support": 400
+            },
+            "Right Hand": {
+              "precision": 0.5797546012269938,
+              "recall": 0.4725,
+              "f1_score": 0.5206611570247934,
+              "support": 400
+            }
+          },
+          "confusion_matrix": [
+            [
+              263,
+              137
+            ],
+            [
+              211,
+              189
+            ]
+          ],
+          "classification_report": {
+            "Left Hand": {
+              "precision": 0.5548523206751055,
+              "recall": 0.6575,
+              "f1-score": 0.6018306636155606,
+              "support": 400.0
+            },
+            "Right Hand": {
+              "precision": 0.5797546012269938,
+              "recall": 0.4725,
+              "f1-score": 0.5206611570247934,
+              "support": 400.0
+            },
+            "accuracy": 0.565,
+            "macro avg": {
+              "precision": 0.5673034609510497,
+              "recall": 0.565,
+              "f1-score": 0.561245910320177,
+              "support": 800.0
+            },
+            "weighted avg": {
+              "precision": 0.5673034609510497,
+              "recall": 0.565,
+              "f1-score": 0.561245910320177,
+              "support": 800.0
+            }
+          },
+          "mean_fold_accuracy": 0.5628571428571428,
+          "std_fold_accuracy": 0.05514890856945508,
+          "fold_accuracies": [
+            0.6083333333333333,
+            0.6166666666666667,
+            0.5,
+            0.5083333333333333,
+            0.54,
+            0.5333333333333333,
+            0.6333333333333333
+          ],
+          "per_session_accuracy": {
+            "A1_20190613": 0.6083333333333333,
+            "A1_20190615": 0.6166666666666667,
+            "A1_20190616": 0.5,
+            "A1_20190617": 0.5083333333333333,
+            "A1_20190618": 0.54,
+            "A1_20190619": 0.5333333333333333,
+            "A1_20190620": 0.6333333333333333
+          },
+          "n_channels_per_fold": [
+            26,
+            26,
+            26,
+            27,
+            27,
+            27,
+            27
+          ]
+        },
+        "CSP_SVM": {
+          "accuracy": 0.55875,
+          "precision_macro": 0.5616672461638381,
+          "recall_macro": 0.55875,
+          "f1_macro": 0.5534690740966208,
+          "per_class": {
+            "Left Hand": {
+              "precision": 0.5482546201232033,
+              "recall": 0.6675,
+              "f1_score": 0.6020293122886133,
+              "support": 400
+            },
+            "Right Hand": {
+              "precision": 0.5750798722044729,
+              "recall": 0.45,
+              "f1_score": 0.5049088359046283,
+              "support": 400
+            }
+          },
+          "confusion_matrix": [
+            [
+              267,
+              133
+            ],
+            [
+              220,
+              180
+            ]
+          ],
+          "classification_report": {
+            "Left Hand": {
+              "precision": 0.5482546201232033,
+              "recall": 0.6675,
+              "f1-score": 0.6020293122886133,
+              "support": 400.0
+            },
+            "Right Hand": {
+              "precision": 0.5750798722044729,
+              "recall": 0.45,
+              "f1-score": 0.5049088359046283,
+              "support": 400.0
+            },
+            "accuracy": 0.55875,
+            "macro avg": {
+              "precision": 0.5616672461638381,
+              "recall": 0.55875,
+              "f1-score": 0.5534690740966208,
+              "support": 800.0
+            },
+            "weighted avg": {
+              "precision": 0.561667246163838,
+              "recall": 0.55875,
+              "f1-score": 0.5534690740966208,
+              "support": 800.0
+            }
+          },
+          "mean_fold_accuracy": 0.5566666666666666,
+          "std_fold_accuracy": 0.05766281297335398,
+          "fold_accuracies": [
+            0.6166666666666667,
+            0.6,
+            0.5,
+            0.5083333333333333,
+            0.53,
+            0.5083333333333333,
+            0.6333333333333333
+          ],
+          "per_session_accuracy": {
+            "A1_20190613": 0.6166666666666667,
+            "A1_20190615": 0.6,
+            "A1_20190616": 0.5,
+            "A1_20190617": 0.5083333333333333,
+            "A1_20190618": 0.53,
+            "A1_20190619": 0.5083333333333333,
+            "A1_20190620": 0.6333333333333333
+          },
+          "n_channels_per_fold": [
+            26,
+            26,
+            26,
+            27,
+            27,
+            27,
+            27
+          ]
+        },
+        "FBCSP_LDA": {
+          "accuracy": 0.55875,
+          "precision_macro": 0.5593138523085077,
+          "recall_macro": 0.5587500000000001,
+          "f1_macro": 0.5576988436581313,
+          "per_class": {
+            "Left Hand": {
+              "precision": 0.5535307517084282,
+              "recall": 0.6075,
+              "f1_score": 0.5792610250297974,
+              "support": 400
+            },
+            "Right Hand": {
+              "precision": 0.5650969529085873,
+              "recall": 0.51,
+              "f1_score": 0.5361366622864652,
+              "support": 400
+            }
+          },
+          "confusion_matrix": [
+            [
+              243,
+              157
+            ],
+            [
+              196,
+              204
+            ]
+          ],
+          "classification_report": {
+            "Left Hand": {
+              "precision": 0.5535307517084282,
+              "recall": 0.6075,
+              "f1-score": 0.5792610250297974,
+              "support": 400.0
+            },
+            "Right Hand": {
+              "precision": 0.5650969529085873,
+              "recall": 0.51,
+              "f1-score": 0.5361366622864652,
+              "support": 400.0
+            },
+            "accuracy": 0.55875,
+            "macro avg": {
+              "precision": 0.5593138523085077,
+              "recall": 0.5587500000000001,
+              "f1-score": 0.5576988436581313,
+              "support": 800.0
+            },
+            "weighted avg": {
+              "precision": 0.5593138523085078,
+              "recall": 0.55875,
+              "f1-score": 0.5576988436581313,
+              "support": 800.0
+            }
+          },
+          "mean_fold_accuracy": 0.5573809523809524,
+          "std_fold_accuracy": 0.03922698833401074,
+          "fold_accuracies": [
+            0.5916666666666667,
+            0.5583333333333333,
+            0.5,
+            0.5916666666666667,
+            0.56,
+            0.5083333333333333,
+            0.5916666666666667
+          ],
+          "per_session_accuracy": {
+            "A1_20190613": 0.5916666666666667,
+            "A1_20190615": 0.5583333333333333,
+            "A1_20190616": 0.5,
+            "A1_20190617": 0.5916666666666667,
+            "A1_20190618": 0.56,
+            "A1_20190619": 0.5083333333333333,
+            "A1_20190620": 0.5916666666666667
+          },
+          "n_channels_per_fold": [
+            26,
+            26,
+            26,
+            27,
+            27,
+            27,
+            27
+          ]
+        }
+      },
+      "cross_session": {
+        "CSP_LDA": {
+          "accuracy": 0.5375,
+          "precision_macro": 0.568886337543054,
+          "recall_macro": 0.5375,
+          "f1_macro": 0.47804619996473285,
+          "per_class": {
+            "Left Hand": {
+              "precision": 0.6153846153846154,
+              "recall": 0.2,
+              "f1_score": 0.3018867924528302,
+              "support": 120
+            },
+            "Right Hand": {
+              "precision": 0.5223880597014925,
+              "recall": 0.875,
+              "f1_score": 0.6542056074766355,
+              "support": 120
+            }
+          },
+          "confusion_matrix": [
+            [
+              24,
+              96
+            ],
+            [
+              15,
+              105
+            ]
+          ],
+          "classification_report": {
+            "Left Hand": {
+              "precision": 0.6153846153846154,
+              "recall": 0.2,
+              "f1-score": 0.3018867924528302,
+              "support": 120.0
+            },
+            "Right Hand": {
+              "precision": 0.5223880597014925,
+              "recall": 0.875,
+              "f1-score": 0.6542056074766355,
+              "support": 120.0
+            },
+            "accuracy": 0.5375,
+            "macro avg": {
+              "precision": 0.568886337543054,
+              "recall": 0.5375,
+              "f1-score": 0.47804619996473285,
+              "support": 240.0
+            },
+            "weighted avg": {
+              "precision": 0.568886337543054,
+              "recall": 0.5375,
+              "f1-score": 0.4780461999647328,
+              "support": 240.0
+            }
+          },
+          "train_sessions": [
+            "A1_20190613",
+            "A1_20190615",
+            "A1_20190616",
+            "A1_20190617",
+            "A1_20190618"
+          ],
+          "test_sessions": [
+            "A1_20190619",
+            "A1_20190620"
+          ],
+          "train_trials": 560,
+          "test_trials": 240,
+          "n_good_channels": 27,
+          "good_channels": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            23,
+            24,
+            25,
+            26,
+            27
+          ],
+          "bad_channels": [
+            22,
+            28
+          ]
+        },
+        "CSP_Ridge": {
+          "accuracy": 0.5375,
+          "precision_macro": 0.5718945546531753,
+          "recall_macro": 0.5375,
+          "f1_macro": 0.4746701898996273,
+          "per_class": {
+            "Left Hand": {
+              "precision": 0.6216216216216216,
+              "recall": 0.19166666666666668,
+              "f1_score": 0.2929936305732484,
+              "support": 120
+            },
+            "Right Hand": {
+              "precision": 0.5221674876847291,
+              "recall": 0.8833333333333333,
+              "f1_score": 0.6563467492260062,
+              "support": 120
+            }
+          },
+          "confusion_matrix": [
+            [
+              23,
+              97
+            ],
+            [
+              14,
+              106
+            ]
+          ],
+          "classification_report": {
+            "Left Hand": {
+              "precision": 0.6216216216216216,
+              "recall": 0.19166666666666668,
+              "f1-score": 0.2929936305732484,
+              "support": 120.0
+            },
+            "Right Hand": {
+              "precision": 0.5221674876847291,
+              "recall": 0.8833333333333333,
+              "f1-score": 0.6563467492260062,
+              "support": 120.0
+            },
+            "accuracy": 0.5375,
+            "macro avg": {
+              "precision": 0.5718945546531753,
+              "recall": 0.5375,
+              "f1-score": 0.4746701898996273,
+              "support": 240.0
+            },
+            "weighted avg": {
+              "precision": 0.5718945546531754,
+              "recall": 0.5375,
+              "f1-score": 0.4746701898996273,
+              "support": 240.0
+            }
+          },
+          "train_sessions": [
+            "A1_20190613",
+            "A1_20190615",
+            "A1_20190616",
+            "A1_20190617",
+            "A1_20190618"
+          ],
+          "test_sessions": [
+            "A1_20190619",
+            "A1_20190620"
+          ],
+          "train_trials": 560,
+          "test_trials": 240,
+          "n_good_channels": 27,
+          "good_channels": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            23,
+            24,
+            25,
+            26,
+            27
+          ],
+          "bad_channels": [
+            22,
+            28
+          ]
+        },
+        "CSP_LogReg": {
+          "accuracy": 0.5333333333333333,
+          "precision_macro": 0.5625325690463783,
+          "recall_macro": 0.5333333333333333,
+          "f1_macro": 0.4716565767749037,
+          "per_class": {
+            "Left Hand": {
+              "precision": 0.6052631578947368,
+              "recall": 0.19166666666666668,
+              "f1_score": 0.2911392405063291,
+              "support": 120
+            },
+            "Right Hand": {
+              "precision": 0.5198019801980198,
+              "recall": 0.875,
+              "f1_score": 0.6521739130434783,
+              "support": 120
+            }
+          },
+          "confusion_matrix": [
+            [
+              23,
+              97
+            ],
+            [
+              15,
+              105
+            ]
+          ],
+          "classification_report": {
+            "Left Hand": {
+              "precision": 0.6052631578947368,
+              "recall": 0.19166666666666668,
+              "f1-score": 0.2911392405063291,
+              "support": 120.0
+            },
+            "Right Hand": {
+              "precision": 0.5198019801980198,
+              "recall": 0.875,
+              "f1-score": 0.6521739130434783,
+              "support": 120.0
+            },
+            "accuracy": 0.5333333333333333,
+            "macro avg": {
+              "precision": 0.5625325690463783,
+              "recall": 0.5333333333333333,
+              "f1-score": 0.4716565767749037,
+              "support": 240.0
+            },
+            "weighted avg": {
+              "precision": 0.5625325690463784,
+              "recall": 0.5333333333333333,
+              "f1-score": 0.4716565767749037,
+              "support": 240.0
+            }
+          },
+          "train_sessions": [
+            "A1_20190613",
+            "A1_20190615",
+            "A1_20190616",
+            "A1_20190617",
+            "A1_20190618"
+          ],
+          "test_sessions": [
+            "A1_20190619",
+            "A1_20190620"
+          ],
+          "train_trials": 560,
+          "test_trials": 240,
+          "n_good_channels": 27,
+          "good_channels": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            23,
+            24,
+            25,
+            26,
+            27
+          ],
+          "bad_channels": [
+            22,
+            28
+          ]
+        },
+        "CSP_SVM": {
+          "accuracy": 0.5458333333333333,
+          "precision_macro": 0.5665926748057714,
+          "recall_macro": 0.5458333333333333,
+          "f1_macro": 0.5074466682984692,
+          "per_class": {
+            "Left Hand": {
+              "precision": 0.6037735849056604,
+              "recall": 0.26666666666666666,
+              "f1_score": 0.3699421965317919,
+              "support": 120
+            },
+            "Right Hand": {
+              "precision": 0.5294117647058824,
+              "recall": 0.825,
+              "f1_score": 0.6449511400651465,
+              "support": 120
+            }
+          },
+          "confusion_matrix": [
+            [
+              32,
+              88
+            ],
+            [
+              21,
+              99
+            ]
+          ],
+          "classification_report": {
+            "Left Hand": {
+              "precision": 0.6037735849056604,
+              "recall": 0.26666666666666666,
+              "f1-score": 0.3699421965317919,
+              "support": 120.0
+            },
+            "Right Hand": {
+              "precision": 0.5294117647058824,
+              "recall": 0.825,
+              "f1-score": 0.6449511400651465,
+              "support": 120.0
+            },
+            "accuracy": 0.5458333333333333,
+            "macro avg": {
+              "precision": 0.5665926748057714,
+              "recall": 0.5458333333333333,
+              "f1-score": 0.5074466682984692,
+              "support": 240.0
+            },
+            "weighted avg": {
+              "precision": 0.5665926748057715,
+              "recall": 0.5458333333333333,
+              "f1-score": 0.5074466682984692,
+              "support": 240.0
+            }
+          },
+          "train_sessions": [
+            "A1_20190613",
+            "A1_20190615",
+            "A1_20190616",
+            "A1_20190617",
+            "A1_20190618"
+          ],
+          "test_sessions": [
+            "A1_20190619",
+            "A1_20190620"
+          ],
+          "train_trials": 560,
+          "test_trials": 240,
+          "n_good_channels": 27,
+          "good_channels": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            23,
+            24,
+            25,
+            26,
+            27
+          ],
+          "bad_channels": [
+            22,
+            28
+          ]
+        },
+        "FBCSP_LDA": {
+          "accuracy": 0.5333333333333333,
+          "precision_macro": 0.5537875392200807,
+          "recall_macro": 0.5333333333333333,
+          "f1_macro": 0.4843066533650525,
+          "per_class": {
+            "Left Hand": {
+              "precision": 0.5869565217391305,
+              "recall": 0.225,
+              "f1_score": 0.3253012048192771,
+              "support": 120
+            },
+            "Right Hand": {
+              "precision": 0.520618556701031,
+              "recall": 0.8416666666666667,
+              "f1_score": 0.643312101910828,
+              "support": 120
+            }
+          },
+          "confusion_matrix": [
+            [
+              27,
+              93
+            ],
+            [
+              19,
+              101
+            ]
+          ],
+          "classification_report": {
+            "Left Hand": {
+              "precision": 0.5869565217391305,
+              "recall": 0.225,
+              "f1-score": 0.3253012048192771,
+              "support": 120.0
+            },
+            "Right Hand": {
+              "precision": 0.520618556701031,
+              "recall": 0.8416666666666667,
+              "f1-score": 0.643312101910828,
+              "support": 120.0
+            },
+            "accuracy": 0.5333333333333333,
+            "macro avg": {
+              "precision": 0.5537875392200807,
+              "recall": 0.5333333333333333,
+              "f1-score": 0.4843066533650525,
+              "support": 240.0
+            },
+            "weighted avg": {
+              "precision": 0.5537875392200807,
+              "recall": 0.5333333333333333,
+              "f1-score": 0.4843066533650526,
+              "support": 240.0
+            }
+          },
+          "train_sessions": [
+            "A1_20190613",
+            "A1_20190615",
+            "A1_20190616",
+            "A1_20190617",
+            "A1_20190618"
+          ],
+          "test_sessions": [
+            "A1_20190619",
+            "A1_20190620"
+          ],
+          "train_trials": 560,
+          "test_trials": 240,
+          "n_good_channels": 27,
+          "good_channels": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            23,
+            24,
+            25,
+            26,
+            27
+          ],
+          "bad_channels": [
+            22,
+            28
+          ]
+        }
+      },
+      "saved_models": {
+        "csp_lda_cross_session": "A1_csp_lda_cross_session.joblib",
+        "csp_lda_full": "A1_csp_lda_full.joblib",
+        "fbcsp_lda_full": "A1_fbcsp_lda_full.joblib"
+      }
+    },
+    "A2": {
+      "n_trials": 840,
+      "n_left": 420,
+      "n_right": 420,
+      "n_sessions": 7,
+      "n_runs": 42,
+      "session_names": [
+        "A2_20190610",
+        "A2_20190614",
+        "A2_20190615",
+        "A2_20190616",
+        "A2_20190621",
+        "A2_20190624",
+        "A2_20190625"
+      ],
+      "aux_median_uv": [
+        1953.1
+      ],
+      "channel_quality": {
+        "n_good_channels": 27,
+        "good_channels": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          23,
+          24,
+          25,
+          26,
+          27
+        ],
+        "bad_channels": [
+          22,
+          28
+        ],
+        "bad_channel_reasons": {
+          "22": "flat/dead (med_raw=0.58 uV, med_mu=0.16 uV)",
+          "28": "auxiliary sync channel (non-EEG, always excluded)"
+        },
+        "slow_drift_recovered_by_bandpass": [
+          27
+        ],
+        "channel_medians": {
+          "0": {
+            "cont_raw_std_uv": 11.69,
+            "trial_raw_std_uv": 7.75,
+            "trial_mu_std_uv": 1.69,
+            "trial_beta_std_uv": 1.84
+          },
+          "1": {
+            "cont_raw_std_uv": 10.31,
+            "trial_raw_std_uv": 7.35,
+            "trial_mu_std_uv": 1.64,
+            "trial_beta_std_uv": 1.68
+          },
+          "2": {
+            "cont_raw_std_uv": 10.1,
+            "trial_raw_std_uv": 7.1,
+            "trial_mu_std_uv": 1.63,
+            "trial_beta_std_uv": 1.59
+          },
+          "3": {
+            "cont_raw_std_uv": 10.5,
+            "trial_raw_std_uv": 7.39,
+            "trial_mu_std_uv": 1.68,
+            "trial_beta_std_uv": 1.66
+          },
+          "4": {
+            "cont_raw_std_uv": 12.09,
+            "trial_raw_std_uv": 7.03,
+            "trial_mu_std_uv": 1.57,
+            "trial_beta_std_uv": 1.61
+          },
+          "5": {
+            "cont_raw_std_uv": 11.62,
+            "trial_raw_std_uv": 7.16,
+            "trial_mu_std_uv": 1.67,
+            "trial_beta_std_uv": 2.01
+          },
+          "6": {
+            "cont_raw_std_uv": 8.89,
+            "trial_raw_std_uv": 5.52,
+            "trial_mu_std_uv": 1.35,
+            "trial_beta_std_uv": 1.46
+          },
+          "7": {
+            "cont_raw_std_uv": 7.56,
+            "trial_raw_std_uv": 5.04,
+            "trial_mu_std_uv": 1.21,
+            "trial_beta_std_uv": 1.26
+          },
+          "8": {
+            "cont_raw_std_uv": 6.96,
+            "trial_raw_std_uv": 4.71,
+            "trial_mu_std_uv": 1.2,
+            "trial_beta_std_uv": 1.18
+          },
+          "9": {
+            "cont_raw_std_uv": 7.14,
+            "trial_raw_std_uv": 4.77,
+            "trial_mu_std_uv": 1.21,
+            "trial_beta_std_uv": 1.2
+          },
+          "10": {
+            "cont_raw_std_uv": 8.64,
+            "trial_raw_std_uv": 5.32,
+            "trial_mu_std_uv": 1.33,
+            "trial_beta_std_uv": 1.35
+          },
+          "11": {
+            "cont_raw_std_uv": 11.07,
+            "trial_raw_std_uv": 6.84,
+            "trial_mu_std_uv": 1.67,
+            "trial_beta_std_uv": 1.74
+          },
+          "12": {
+            "cont_raw_std_uv": 10.43,
+            "trial_raw_std_uv": 6.41,
+            "trial_mu_std_uv": 1.64,
+            "trial_beta_std_uv": 1.94
+          },
+          "13": {
+            "cont_raw_std_uv": 7.71,
+            "trial_raw_std_uv": 4.43,
+            "trial_mu_std_uv": 1.17,
+            "trial_beta_std_uv": 1.29
+          },
+          "14": {
+            "cont_raw_std_uv": 4.94,
+            "trial_raw_std_uv": 3.14,
+            "trial_mu_std_uv": 0.79,
+            "trial_beta_std_uv": 0.85
+          },
+          "15": {
+            "cont_raw_std_uv": 4.69,
+            "trial_raw_std_uv": 2.46,
+            "trial_mu_std_uv": 0.6,
+            "trial_beta_std_uv": 0.62
+          },
+          "16": {
+            "cont_raw_std_uv": 5.13,
+            "trial_raw_std_uv": 3.12,
+            "trial_mu_std_uv": 0.74,
+            "trial_beta_std_uv": 0.76
+          },
+          "17": {
+            "cont_raw_std_uv": 7.04,
+            "trial_raw_std_uv": 4.38,
+            "trial_mu_std_uv": 1.13,
+            "trial_beta_std_uv": 1.16
+          },
+          "18": {
+            "cont_raw_std_uv": 9.75,
+            "trial_raw_std_uv": 6.14,
+            "trial_mu_std_uv": 1.56,
+            "trial_beta_std_uv": 1.62
+          },
+          "19": {
+            "cont_raw_std_uv": 9.11,
+            "trial_raw_std_uv": 5.88,
+            "trial_mu_std_uv": 1.57,
+            "trial_beta_std_uv": 1.69
+          },
+          "20": {
+            "cont_raw_std_uv": 6.96,
+            "trial_raw_std_uv": 4.36,
+            "trial_mu_std_uv": 1.11,
+            "trial_beta_std_uv": 1.17
+          },
+          "21": {
+            "cont_raw_std_uv": 4.78,
+            "trial_raw_std_uv": 2.62,
+            "trial_mu_std_uv": 0.67,
+            "trial_beta_std_uv": 0.76
+          },
+          "22": {
+            "cont_raw_std_uv": 0.97,
+            "trial_raw_std_uv": 0.58,
+            "trial_mu_std_uv": 0.16,
+            "trial_beta_std_uv": 0.2
+          },
+          "23": {
+            "cont_raw_std_uv": 4.29,
+            "trial_raw_std_uv": 2.52,
+            "trial_mu_std_uv": 0.64,
+            "trial_beta_std_uv": 0.69
+          },
+          "24": {
+            "cont_raw_std_uv": 6.48,
+            "trial_raw_std_uv": 3.9,
+            "trial_mu_std_uv": 1.1,
+            "trial_beta_std_uv": 1.16
+          },
+          "25": {
+            "cont_raw_std_uv": 7.87,
+            "trial_raw_std_uv": 5.04,
+            "trial_mu_std_uv": 1.47,
+            "trial_beta_std_uv": 1.49
+          },
+          "26": {
+            "cont_raw_std_uv": 71.66,
+            "trial_raw_std_uv": 22.28,
+            "trial_mu_std_uv": 2.21,
+            "trial_beta_std_uv": 2.48
+          },
+          "27": {
+            "cont_raw_std_uv": 101.81,
+            "trial_raw_std_uv": 69.78,
+            "trial_mu_std_uv": 2.22,
+            "trial_beta_std_uv": 3.05
+          }
+        }
+      },
+      "cv_5fold": {
+        "CSP_LDA": {
+          "accuracy": 0.719047619047619,
+          "precision_macro": 0.7196502876372814,
+          "recall_macro": 0.719047619047619,
+          "f1_macro": 0.7188547699952916,
+          "per_class": {
+            "Left Hand": {
+              "precision": 0.7081447963800905,
+              "recall": 0.7452380952380953,
+              "f1_score": 0.7262180974477959,
+              "support": 420
+            },
+            "Right Hand": {
+              "precision": 0.7311557788944724,
+              "recall": 0.6928571428571428,
+              "f1_score": 0.7114914425427873,
+              "support": 420
+            }
+          },
+          "confusion_matrix": [
+            [
+              313,
+              107
+            ],
+            [
+              129,
+              291
+            ]
+          ],
+          "classification_report": {
+            "Left Hand": {
+              "precision": 0.7081447963800905,
+              "recall": 0.7452380952380953,
+              "f1-score": 0.7262180974477959,
+              "support": 420.0
+            },
+            "Right Hand": {
+              "precision": 0.7311557788944724,
+              "recall": 0.6928571428571428,
+              "f1-score": 0.7114914425427873,
+              "support": 420.0
+            },
+            "accuracy": 0.719047619047619,
+            "macro avg": {
+              "precision": 0.7196502876372814,
+              "recall": 0.719047619047619,
+              "f1-score": 0.7188547699952916,
+              "support": 840.0
+            },
+            "weighted avg": {
+              "precision": 0.7196502876372814,
+              "recall": 0.719047619047619,
+              "f1-score": 0.7188547699952916,
+              "support": 840.0
+            }
+          },
+          "mean_fold_accuracy": 0.719047619047619,
+          "std_fold_accuracy": 0.043619216572764886,
+          "fold_accuracies": [
+            0.75,
+            0.7261904761904762,
+            0.6428571428571429,
+            0.7440476190476191,
+            0.7321428571428571
+          ],
+          "n_channels_per_fold": [
+            27,
+            27,
+            27,
+            27,
+            27
+          ]
+        },
+        "CSP_Ridge": {
+          "accuracy": 0.7178571428571429,
+          "precision_macro": 0.7184031507339779,
+          "recall_macro": 0.7178571428571429,
+          "f1_macro": 0.7176806932904494,
+          "per_class": {
+            "Left Hand": {
+              "precision": 0.7074829931972789,
+              "recall": 0.7428571428571429,
+              "f1_score": 0.7247386759581882,
+              "support": 420
+            },
+            "Right Hand": {
+              "precision": 0.7293233082706767,
+              "recall": 0.6928571428571428,
+              "f1_score": 0.7106227106227107,
+              "support": 420
+            }
+          },
+          "confusion_matrix": [
+            [
+              312,
+              108
+            ],
+            [
+              129,
+              291
+            ]
+          ],
+          "classification_report": {
+            "Left Hand": {
+              "precision": 0.7074829931972789,
+              "recall": 0.7428571428571429,
+              "f1-score": 0.7247386759581882,
+              "support": 420.0
+            },
+            "Right Hand": {
+              "precision": 0.7293233082706767,
+              "recall": 0.6928571428571428,
+              "f1-score": 0.7106227106227107,
+              "support": 420.0
+            },
+            "accuracy": 0.7178571428571429,
+            "macro avg": {
+              "precision": 0.7184031507339779,
+              "recall": 0.7178571428571429,
+              "f1-score": 0.7176806932904494,
+              "support": 840.0
+            },
+            "weighted avg": {
+              "precision": 0.7184031507339779,
+              "recall": 0.7178571428571429,
+              "f1-score": 0.7176806932904494,
+              "support": 840.0
+            }
+          },
+          "mean_fold_accuracy": 0.7178571428571429,
+          "std_fold_accuracy": 0.042840605274872795,
+          "fold_accuracies": [
+            0.75,
+            0.7261904761904762,
+            0.6428571428571429,
+            0.7380952380952381,
+            0.7321428571428571
+          ],
+          "n_channels_per_fold": [
+            27,
+            27,
+            27,
+            27,
+            27
+          ]
+        },
+        "CSP_LogReg": {
+          "accuracy": 0.7238095238095238,
+          "precision_macro": 0.7240584776736056,
+          "recall_macro": 0.7238095238095239,
+          "f1_macro": 0.7237327829158893,
+          "per_class": {
+            "Left Hand": {
+              "precision": 0.716589861751152,
+              "recall": 0.7404761904761905,
+              "f1_score": 0.7283372365339579,
+              "support": 420
+            },
+            "Right Hand": {
+              "precision": 0.7315270935960592,
+              "recall": 0.7071428571428572,
+              "f1_score": 0.7191283292978208,
+              "support": 420
+            }
+          },
+          "confusion_matrix": [
+            [
+              311,
+              109
+            ],
+            [
+              123,
+              297
+            ]
+          ],
+          "classification_report": {
+            "Left Hand": {
+              "precision": 0.716589861751152,
+              "recall": 0.7404761904761905,
+              "f1-score": 0.7283372365339579,
+              "support": 420.0
+            },
+            "Right Hand": {
+              "precision": 0.7315270935960592,
+              "recall": 0.7071428571428572,
+              "f1-score": 0.7191283292978208,
+              "support": 420.0
+            },
+            "accuracy": 0.7238095238095238,
+            "macro avg": {
+              "precision": 0.7240584776736056,
+              "recall": 0.7238095238095239,
+              "f1-score": 0.7237327829158893,
+              "support": 840.0
+            },
+            "weighted avg": {
+              "precision": 0.7240584776736055,
+              "recall": 0.7238095238095238,
+              "f1-score": 0.7237327829158893,
+              "support": 840.0
+            }
+          },
+          "mean_fold_accuracy": 0.7238095238095238,
+          "std_fold_accuracy": 0.033829219615197206,
+          "fold_accuracies": [
+            0.7559523809523809,
+            0.7321428571428571,
+            0.6666666666666666,
+            0.7380952380952381,
+            0.7261904761904762
+          ],
+          "n_channels_per_fold": [
+            27,
+            27,
+            27,
+            27,
+            27
+          ]
+        },
+        "CSP_SVM": {
+          "accuracy": 0.7214285714285714,
+          "precision_macro": 0.7230674342105263,
+          "recall_macro": 0.7214285714285714,
+          "f1_macro": 0.7209159681046822,
+          "per_class": {
+            "Left Hand": {
+              "precision": 0.7039473684210527,
+              "recall": 0.7642857142857142,
+              "f1_score": 0.7328767123287672,
+              "support": 420
+            },
+            "Right Hand": {
+              "precision": 0.7421875,
+              "recall": 0.6785714285714286,
+              "f1_score": 0.7089552238805971,
+              "support": 420
+            }
+          },
+          "confusion_matrix": [
+            [
+              321,
+              99
+            ],
+            [
+              135,
+              285
+            ]
+          ],
+          "classification_report": {
+            "Left Hand": {
+              "precision": 0.7039473684210527,
+              "recall": 0.7642857142857142,
+              "f1-score": 0.7328767123287672,
+              "support": 420.0
+            },
+            "Right Hand": {
+              "precision": 0.7421875,
+              "recall": 0.6785714285714286,
+              "f1-score": 0.7089552238805971,
+              "support": 420.0
+            },
+            "accuracy": 0.7214285714285714,
+            "macro avg": {
+              "precision": 0.7230674342105263,
+              "recall": 0.7214285714285714,
+              "f1-score": 0.7209159681046822,
+              "support": 840.0
+            },
+            "weighted avg": {
+              "precision": 0.7230674342105263,
+              "recall": 0.7214285714285714,
+              "f1-score": 0.7209159681046821,
+              "support": 840.0
+            }
+          },
+          "mean_fold_accuracy": 0.7214285714285714,
+          "std_fold_accuracy": 0.035315230890931734,
+          "fold_accuracies": [
+            0.7619047619047619,
+            0.7142857142857143,
+            0.6666666666666666,
+            0.7380952380952381,
+            0.7261904761904762
+          ],
+          "n_channels_per_fold": [
+            27,
+            27,
+            27,
+            27,
+            27
+          ]
+        },
+        "FBCSP_LDA": {
+          "accuracy": 0.7119047619047619,
+          "precision_macro": 0.7127199471899115,
+          "recall_macro": 0.7119047619047619,
+          "f1_macro": 0.7116284876100119,
+          "per_class": {
+            "Left Hand": {
+              "precision": 0.6995515695067265,
+              "recall": 0.7428571428571429,
+              "f1_score": 0.7205542725173211,
+              "support": 420
+            },
+            "Right Hand": {
+              "precision": 0.7258883248730964,
+              "recall": 0.680952380952381,
+              "f1_score": 0.7027027027027027,
+              "support": 420
+            }
+          },
+          "confusion_matrix": [
+            [
+              312,
+              108
+            ],
+            [
+              134,
+              286
+            ]
+          ],
+          "classification_report": {
+            "Left Hand": {
+              "precision": 0.6995515695067265,
+              "recall": 0.7428571428571429,
+              "f1-score": 0.7205542725173211,
+              "support": 420.0
+            },
+            "Right Hand": {
+              "precision": 0.7258883248730964,
+              "recall": 0.680952380952381,
+              "f1-score": 0.7027027027027027,
+              "support": 420.0
+            },
+            "accuracy": 0.7119047619047619,
+            "macro avg": {
+              "precision": 0.7127199471899115,
+              "recall": 0.7119047619047619,
+              "f1-score": 0.7116284876100119,
+              "support": 840.0
+            },
+            "weighted avg": {
+              "precision": 0.7127199471899115,
+              "recall": 0.7119047619047619,
+              "f1-score": 0.7116284876100119,
+              "support": 840.0
+            }
+          },
+          "mean_fold_accuracy": 0.7119047619047619,
+          "std_fold_accuracy": 0.029642618090449355,
+          "fold_accuracies": [
+            0.7321428571428571,
+            0.7142857142857143,
+            0.6607142857142857,
+            0.7321428571428571,
+            0.7202380952380952
+          ],
+          "n_channels_per_fold": [
+            27,
+            27,
+            27,
+            27,
+            27
+          ]
+        }
+      },
+      "loso_session_grouped": {
+        "CSP_LDA": {
+          "accuracy": 0.7071428571428572,
+          "precision_macro": 0.7073732718894009,
+          "recall_macro": 0.7071428571428571,
+          "f1_macro": 0.7070614853332275,
+          "per_class": {
+            "Left Hand": {
+              "precision": 0.7142857142857143,
+              "recall": 0.6904761904761905,
+              "f1_score": 0.7021791767554479,
+              "support": 420
+            },
+            "Right Hand": {
+              "precision": 0.7004608294930875,
+              "recall": 0.7238095238095238,
+              "f1_score": 0.711943793911007,
+              "support": 420
+            }
+          },
+          "confusion_matrix": [
+            [
+              290,
+              130
+            ],
+            [
+              116,
+              304
+            ]
+          ],
+          "classification_report": {
+            "Left Hand": {
+              "precision": 0.7142857142857143,
+              "recall": 0.6904761904761905,
+              "f1-score": 0.7021791767554479,
+              "support": 420.0
+            },
+            "Right Hand": {
+              "precision": 0.7004608294930875,
+              "recall": 0.7238095238095238,
+              "f1-score": 0.711943793911007,
+              "support": 420.0
+            },
+            "accuracy": 0.7071428571428572,
+            "macro avg": {
+              "precision": 0.7073732718894009,
+              "recall": 0.7071428571428571,
+              "f1-score": 0.7070614853332275,
+              "support": 840.0
+            },
+            "weighted avg": {
+              "precision": 0.707373271889401,
+              "recall": 0.7071428571428572,
+              "f1-score": 0.7070614853332274,
+              "support": 840.0
+            }
+          },
+          "mean_fold_accuracy": 0.7071428571428572,
+          "std_fold_accuracy": 0.12922745625344273,
+          "fold_accuracies": [
+            0.75,
+            0.65,
+            0.49166666666666664,
+            0.8916666666666667,
+            0.6416666666666667,
+            0.8083333333333333,
+            0.7166666666666667
+          ],
+          "per_session_accuracy": {
+            "A2_20190610": 0.75,
+            "A2_20190614": 0.65,
+            "A2_20190615": 0.49166666666666664,
+            "A2_20190616": 0.8916666666666667,
+            "A2_20190621": 0.6416666666666667,
+            "A2_20190624": 0.8083333333333333,
+            "A2_20190625": 0.7166666666666667
+          },
+          "n_channels_per_fold": [
+            27,
+            27,
+            27,
+            27,
+            27,
+            27,
+            27
+          ]
+        },
+        "CSP_Ridge": {
+          "accuracy": 0.7047619047619048,
+          "precision_macro": 0.7050594967753656,
+          "recall_macro": 0.7047619047619047,
+          "f1_macro": 0.704654750022684,
+          "per_class": {
+            "Left Hand": {
+              "precision": 0.7128712871287128,
+              "recall": 0.6857142857142857,
+              "f1_score": 0.6990291262135923,
+              "support": 420
+            },
+            "Right Hand": {
+              "precision": 0.6972477064220184,
+              "recall": 0.7238095238095238,
+              "f1_score": 0.7102803738317757,
+              "support": 420
+            }
+          },
+          "confusion_matrix": [
+            [
+              288,
+              132
+            ],
+            [
+              116,
+              304
+            ]
+          ],
+          "classification_report": {
+            "Left Hand": {
+              "precision": 0.7128712871287128,
+              "recall": 0.6857142857142857,
+              "f1-score": 0.6990291262135923,
+              "support": 420.0
+            },
+            "Right Hand": {
+              "precision": 0.6972477064220184,
+              "recall": 0.7238095238095238,
+              "f1-score": 0.7102803738317757,
+              "support": 420.0
+            },
+            "accuracy": 0.7047619047619048,
+            "macro avg": {
+              "precision": 0.7050594967753656,
+              "recall": 0.7047619047619047,
+              "f1-score": 0.704654750022684,
+              "support": 840.0
+            },
+            "weighted avg": {
+              "precision": 0.7050594967753656,
+              "recall": 0.7047619047619048,
+              "f1-score": 0.7046547500226839,
+              "support": 840.0
+            }
+          },
+          "mean_fold_accuracy": 0.7047619047619048,
+          "std_fold_accuracy": 0.13218753713397105,
+          "fold_accuracies": [
+            0.75,
+            0.6416666666666667,
+            0.48333333333333334,
+            0.8916666666666667,
+            0.6416666666666667,
+            0.8083333333333333,
+            0.7166666666666667
+          ],
+          "per_session_accuracy": {
+            "A2_20190610": 0.75,
+            "A2_20190614": 0.6416666666666667,
+            "A2_20190615": 0.48333333333333334,
+            "A2_20190616": 0.8916666666666667,
+            "A2_20190621": 0.6416666666666667,
+            "A2_20190624": 0.8083333333333333,
+            "A2_20190625": 0.7166666666666667
+          },
+          "n_channels_per_fold": [
+            27,
+            27,
+            27,
+            27,
+            27,
+            27,
+            27
+          ]
+        },
+        "CSP_LogReg": {
+          "accuracy": 0.7095238095238096,
+          "precision_macro": 0.7104591836734694,
+          "recall_macro": 0.7095238095238096,
+          "f1_macro": 0.7092006991895757,
+          "per_class": {
+            "Left Hand": {
+              "precision": 0.7244897959183674,
+              "recall": 0.6761904761904762,
+              "f1_score": 0.6995073891625616,
+              "support": 420
+            },
+            "Right Hand": {
+              "precision": 0.6964285714285714,
+              "recall": 0.7428571428571429,
+              "f1_score": 0.7188940092165899,
+              "support": 420
+            }
+          },
+          "confusion_matrix": [
+            [
+              284,
+              136
+            ],
+            [
+              108,
+              312
+            ]
+          ],
+          "classification_report": {
+            "Left Hand": {
+              "precision": 0.7244897959183674,
+              "recall": 0.6761904761904762,
+              "f1-score": 0.6995073891625616,
+              "support": 420.0
+            },
+            "Right Hand": {
+              "precision": 0.6964285714285714,
+              "recall": 0.7428571428571429,
+              "f1-score": 0.7188940092165899,
+              "support": 420.0
+            },
+            "accuracy": 0.7095238095238096,
+            "macro avg": {
+              "precision": 0.7104591836734694,
+              "recall": 0.7095238095238096,
+              "f1-score": 0.7092006991895757,
+              "support": 840.0
+            },
+            "weighted avg": {
+              "precision": 0.7104591836734693,
+              "recall": 0.7095238095238096,
+              "f1-score": 0.7092006991895757,
+              "support": 840.0
+            }
+          },
+          "mean_fold_accuracy": 0.7095238095238096,
+          "std_fold_accuracy": 0.12742359470197226,
+          "fold_accuracies": [
+            0.7416666666666667,
+            0.6333333333333333,
+            0.5083333333333333,
+            0.8916666666666667,
+            0.65,
+            0.825,
+            0.7166666666666667
+          ],
+          "per_session_accuracy": {
+            "A2_20190610": 0.7416666666666667,
+            "A2_20190614": 0.6333333333333333,
+            "A2_20190615": 0.5083333333333333,
+            "A2_20190616": 0.8916666666666667,
+            "A2_20190621": 0.65,
+            "A2_20190624": 0.825,
+            "A2_20190625": 0.7166666666666667
+          },
+          "n_channels_per_fold": [
+            27,
+            27,
+            27,
+            27,
+            27,
+            27,
+            27
+          ]
+        },
+        "CSP_SVM": {
+          "accuracy": 0.7142857142857143,
+          "precision_macro": 0.7142905734823919,
+          "recall_macro": 0.7142857142857143,
+          "f1_macro": 0.7142840945810351,
+          "per_class": {
+            "Left Hand": {
+              "precision": 0.7132701421800948,
+              "recall": 0.7166666666666667,
+              "f1_score": 0.7149643705463183,
+              "support": 420
+            },
+            "Right Hand": {
+              "precision": 0.715311004784689,
+              "recall": 0.7119047619047619,
+              "f1_score": 0.7136038186157518,
+              "support": 420
+            }
+          },
+          "confusion_matrix": [
+            [
+              301,
+              119
+            ],
+            [
+              121,
+              299
+            ]
+          ],
+          "classification_report": {
+            "Left Hand": {
+              "precision": 0.7132701421800948,
+              "recall": 0.7166666666666667,
+              "f1-score": 0.7149643705463183,
+              "support": 420.0
+            },
+            "Right Hand": {
+              "precision": 0.715311004784689,
+              "recall": 0.7119047619047619,
+              "f1-score": 0.7136038186157518,
+              "support": 420.0
+            },
+            "accuracy": 0.7142857142857143,
+            "macro avg": {
+              "precision": 0.7142905734823919,
+              "recall": 0.7142857142857143,
+              "f1-score": 0.7142840945810351,
+              "support": 840.0
+            },
+            "weighted avg": {
+              "precision": 0.7142905734823919,
+              "recall": 0.7142857142857143,
+              "f1-score": 0.7142840945810351,
+              "support": 840.0
+            }
+          },
+          "mean_fold_accuracy": 0.7142857142857143,
+          "std_fold_accuracy": 0.12862469502126012,
+          "fold_accuracies": [
+            0.7666666666666667,
+            0.65,
+            0.5,
+            0.9,
+            0.6583333333333333,
+            0.8083333333333333,
+            0.7166666666666667
+          ],
+          "per_session_accuracy": {
+            "A2_20190610": 0.7666666666666667,
+            "A2_20190614": 0.65,
+            "A2_20190615": 0.5,
+            "A2_20190616": 0.9,
+            "A2_20190621": 0.6583333333333333,
+            "A2_20190624": 0.8083333333333333,
+            "A2_20190625": 0.7166666666666667
+          },
+          "n_channels_per_fold": [
+            27,
+            27,
+            27,
+            27,
+            27,
+            27,
+            27
+          ]
+        },
+        "FBCSP_LDA": {
+          "accuracy": 0.6892857142857143,
+          "precision_macro": 0.689467233347141,
+          "recall_macro": 0.6892857142857143,
+          "f1_macro": 0.6892112765103886,
+          "per_class": {
+            "Left Hand": {
+              "precision": 0.6836027713625866,
+              "recall": 0.7047619047619048,
+              "f1_score": 0.694021101992966,
+              "support": 420
+            },
+            "Right Hand": {
+              "precision": 0.6953316953316954,
+              "recall": 0.6738095238095239,
+              "f1_score": 0.6844014510278114,
+              "support": 420
+            }
+          },
+          "confusion_matrix": [
+            [
+              296,
+              124
+            ],
+            [
+              137,
+              283
+            ]
+          ],
+          "classification_report": {
+            "Left Hand": {
+              "precision": 0.6836027713625866,
+              "recall": 0.7047619047619048,
+              "f1-score": 0.694021101992966,
+              "support": 420.0
+            },
+            "Right Hand": {
+              "precision": 0.6953316953316954,
+              "recall": 0.6738095238095239,
+              "f1-score": 0.6844014510278114,
+              "support": 420.0
+            },
+            "accuracy": 0.6892857142857143,
+            "macro avg": {
+              "precision": 0.689467233347141,
+              "recall": 0.6892857142857143,
+              "f1-score": 0.6892112765103886,
+              "support": 840.0
+            },
+            "weighted avg": {
+              "precision": 0.689467233347141,
+              "recall": 0.6892857142857143,
+              "f1-score": 0.6892112765103886,
+              "support": 840.0
+            }
+          },
+          "mean_fold_accuracy": 0.6892857142857143,
+          "std_fold_accuracy": 0.10191616536106898,
+          "fold_accuracies": [
+            0.7166666666666667,
+            0.625,
+            0.55,
+            0.8416666666666667,
+            0.675,
+            0.7916666666666666,
+            0.625
+          ],
+          "per_session_accuracy": {
+            "A2_20190610": 0.7166666666666667,
+            "A2_20190614": 0.625,
+            "A2_20190615": 0.55,
+            "A2_20190616": 0.8416666666666667,
+            "A2_20190621": 0.675,
+            "A2_20190624": 0.7916666666666666,
+            "A2_20190625": 0.625
+          },
+          "n_channels_per_fold": [
+            27,
+            27,
+            27,
+            27,
+            27,
+            27,
+            27
+          ]
+        }
+      },
+      "cross_session": {
+        "CSP_LDA": {
+          "accuracy": 0.7583333333333333,
+          "precision_macro": 0.7584051125312586,
+          "recall_macro": 0.7583333333333333,
+          "f1_macro": 0.7583165497604001,
+          "per_class": {
+            "Left Hand": {
+              "precision": 0.7627118644067796,
+              "recall": 0.75,
+              "f1_score": 0.7563025210084033,
+              "support": 120
+            },
+            "Right Hand": {
+              "precision": 0.7540983606557377,
+              "recall": 0.7666666666666667,
+              "f1_score": 0.7603305785123967,
+              "support": 120
+            }
+          },
+          "confusion_matrix": [
+            [
+              90,
+              30
+            ],
+            [
+              28,
+              92
+            ]
+          ],
+          "classification_report": {
+            "Left Hand": {
+              "precision": 0.7627118644067796,
+              "recall": 0.75,
+              "f1-score": 0.7563025210084033,
+              "support": 120.0
+            },
+            "Right Hand": {
+              "precision": 0.7540983606557377,
+              "recall": 0.7666666666666667,
+              "f1-score": 0.7603305785123967,
+              "support": 120.0
+            },
+            "accuracy": 0.7583333333333333,
+            "macro avg": {
+              "precision": 0.7584051125312586,
+              "recall": 0.7583333333333333,
+              "f1-score": 0.7583165497604001,
+              "support": 240.0
+            },
+            "weighted avg": {
+              "precision": 0.7584051125312586,
+              "recall": 0.7583333333333333,
+              "f1-score": 0.7583165497604,
+              "support": 240.0
+            }
+          },
+          "train_sessions": [
+            "A2_20190610",
+            "A2_20190614",
+            "A2_20190615",
+            "A2_20190616",
+            "A2_20190621"
+          ],
+          "test_sessions": [
+            "A2_20190624",
+            "A2_20190625"
+          ],
+          "train_trials": 600,
+          "test_trials": 240,
+          "n_good_channels": 27,
+          "good_channels": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            23,
+            24,
+            25,
+            26,
+            27
+          ],
+          "bad_channels": [
+            22,
+            28
+          ]
+        },
+        "CSP_Ridge": {
+          "accuracy": 0.7583333333333333,
+          "precision_macro": 0.7584051125312586,
+          "recall_macro": 0.7583333333333333,
+          "f1_macro": 0.7583165497604001,
+          "per_class": {
+            "Left Hand": {
+              "precision": 0.7627118644067796,
+              "recall": 0.75,
+              "f1_score": 0.7563025210084033,
+              "support": 120
+            },
+            "Right Hand": {
+              "precision": 0.7540983606557377,
+              "recall": 0.7666666666666667,
+              "f1_score": 0.7603305785123967,
+              "support": 120
+            }
+          },
+          "confusion_matrix": [
+            [
+              90,
+              30
+            ],
+            [
+              28,
+              92
+            ]
+          ],
+          "classification_report": {
+            "Left Hand": {
+              "precision": 0.7627118644067796,
+              "recall": 0.75,
+              "f1-score": 0.7563025210084033,
+              "support": 120.0
+            },
+            "Right Hand": {
+              "precision": 0.7540983606557377,
+              "recall": 0.7666666666666667,
+              "f1-score": 0.7603305785123967,
+              "support": 120.0
+            },
+            "accuracy": 0.7583333333333333,
+            "macro avg": {
+              "precision": 0.7584051125312586,
+              "recall": 0.7583333333333333,
+              "f1-score": 0.7583165497604001,
+              "support": 240.0
+            },
+            "weighted avg": {
+              "precision": 0.7584051125312586,
+              "recall": 0.7583333333333333,
+              "f1-score": 0.7583165497604,
+              "support": 240.0
+            }
+          },
+          "train_sessions": [
+            "A2_20190610",
+            "A2_20190614",
+            "A2_20190615",
+            "A2_20190616",
+            "A2_20190621"
+          ],
+          "test_sessions": [
+            "A2_20190624",
+            "A2_20190625"
+          ],
+          "train_trials": 600,
+          "test_trials": 240,
+          "n_good_channels": 27,
+          "good_channels": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            23,
+            24,
+            25,
+            26,
+            27
+          ],
+          "bad_channels": [
+            22,
+            28
+          ]
+        },
+        "CSP_LogReg": {
+          "accuracy": 0.7666666666666667,
+          "precision_macro": 0.7673350041771094,
+          "recall_macro": 0.7666666666666666,
+          "f1_macro": 0.7665207421304983,
+          "per_class": {
+            "Left Hand": {
+              "precision": 0.7807017543859649,
+              "recall": 0.7416666666666667,
+              "f1_score": 0.7606837606837606,
+              "support": 120
+            },
+            "Right Hand": {
+              "precision": 0.753968253968254,
+              "recall": 0.7916666666666666,
+              "f1_score": 0.7723577235772358,
+              "support": 120
+            }
+          },
+          "confusion_matrix": [
+            [
+              89,
+              31
+            ],
+            [
+              25,
+              95
+            ]
+          ],
+          "classification_report": {
+            "Left Hand": {
+              "precision": 0.7807017543859649,
+              "recall": 0.7416666666666667,
+              "f1-score": 0.7606837606837606,
+              "support": 120.0
+            },
+            "Right Hand": {
+              "precision": 0.753968253968254,
+              "recall": 0.7916666666666666,
+              "f1-score": 0.7723577235772358,
+              "support": 120.0
+            },
+            "accuracy": 0.7666666666666667,
+            "macro avg": {
+              "precision": 0.7673350041771094,
+              "recall": 0.7666666666666666,
+              "f1-score": 0.7665207421304983,
+              "support": 240.0
+            },
+            "weighted avg": {
+              "precision": 0.7673350041771094,
+              "recall": 0.7666666666666667,
+              "f1-score": 0.7665207421304981,
+              "support": 240.0
+            }
+          },
+          "train_sessions": [
+            "A2_20190610",
+            "A2_20190614",
+            "A2_20190615",
+            "A2_20190616",
+            "A2_20190621"
+          ],
+          "test_sessions": [
+            "A2_20190624",
+            "A2_20190625"
+          ],
+          "train_trials": 600,
+          "test_trials": 240,
+          "n_good_channels": 27,
+          "good_channels": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            23,
+            24,
+            25,
+            26,
+            27
+          ],
+          "bad_channels": [
+            22,
+            28
+          ]
+        },
+        "CSP_SVM": {
+          "accuracy": 0.7708333333333334,
+          "precision_macro": 0.771304347826087,
+          "recall_macro": 0.7708333333333333,
+          "f1_macro": 0.7707338254450716,
+          "per_class": {
+            "Left Hand": {
+              "precision": 0.76,
+              "recall": 0.7916666666666666,
+              "f1_score": 0.7755102040816326,
+              "support": 120
+            },
+            "Right Hand": {
+              "precision": 0.782608695652174,
+              "recall": 0.75,
+              "f1_score": 0.7659574468085106,
+              "support": 120
+            }
+          },
+          "confusion_matrix": [
+            [
+              95,
+              25
+            ],
+            [
+              30,
+              90
+            ]
+          ],
+          "classification_report": {
+            "Left Hand": {
+              "precision": 0.76,
+              "recall": 0.7916666666666666,
+              "f1-score": 0.7755102040816326,
+              "support": 120.0
+            },
+            "Right Hand": {
+              "precision": 0.782608695652174,
+              "recall": 0.75,
+              "f1-score": 0.7659574468085106,
+              "support": 120.0
+            },
+            "accuracy": 0.7708333333333334,
+            "macro avg": {
+              "precision": 0.771304347826087,
+              "recall": 0.7708333333333333,
+              "f1-score": 0.7707338254450716,
+              "support": 240.0
+            },
+            "weighted avg": {
+              "precision": 0.7713043478260869,
+              "recall": 0.7708333333333334,
+              "f1-score": 0.7707338254450716,
+              "support": 240.0
+            }
+          },
+          "train_sessions": [
+            "A2_20190610",
+            "A2_20190614",
+            "A2_20190615",
+            "A2_20190616",
+            "A2_20190621"
+          ],
+          "test_sessions": [
+            "A2_20190624",
+            "A2_20190625"
+          ],
+          "train_trials": 600,
+          "test_trials": 240,
+          "n_good_channels": 27,
+          "good_channels": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            23,
+            24,
+            25,
+            26,
+            27
+          ],
+          "bad_channels": [
+            22,
+            28
+          ]
+        },
+        "FBCSP_LDA": {
+          "accuracy": 0.7291666666666666,
+          "precision_macro": 0.7395644283121597,
+          "recall_macro": 0.7291666666666667,
+          "f1_macro": 0.7261956998683634,
+          "per_class": {
+            "Left Hand": {
+              "precision": 0.7894736842105263,
+              "recall": 0.625,
+              "f1_score": 0.6976744186046512,
+              "support": 120
+            },
+            "Right Hand": {
+              "precision": 0.6896551724137931,
+              "recall": 0.8333333333333334,
+              "f1_score": 0.7547169811320755,
+              "support": 120
+            }
+          },
+          "confusion_matrix": [
+            [
+              75,
+              45
+            ],
+            [
+              20,
+              100
+            ]
+          ],
+          "classification_report": {
+            "Left Hand": {
+              "precision": 0.7894736842105263,
+              "recall": 0.625,
+              "f1-score": 0.6976744186046512,
+              "support": 120.0
+            },
+            "Right Hand": {
+              "precision": 0.6896551724137931,
+              "recall": 0.8333333333333334,
+              "f1-score": 0.7547169811320755,
+              "support": 120.0
+            },
+            "accuracy": 0.7291666666666666,
+            "macro avg": {
+              "precision": 0.7395644283121597,
+              "recall": 0.7291666666666667,
+              "f1-score": 0.7261956998683634,
+              "support": 240.0
+            },
+            "weighted avg": {
+              "precision": 0.7395644283121598,
+              "recall": 0.7291666666666666,
+              "f1-score": 0.7261956998683634,
+              "support": 240.0
+            }
+          },
+          "train_sessions": [
+            "A2_20190610",
+            "A2_20190614",
+            "A2_20190615",
+            "A2_20190616",
+            "A2_20190621"
+          ],
+          "test_sessions": [
+            "A2_20190624",
+            "A2_20190625"
+          ],
+          "train_trials": 600,
+          "test_trials": 240,
+          "n_good_channels": 27,
+          "good_channels": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            23,
+            24,
+            25,
+            26,
+            27
+          ],
+          "bad_channels": [
+            22,
+            28
+          ]
+        }
+      },
+      "saved_models": {
+        "csp_lda_cross_session": "A2_csp_lda_cross_session.joblib",
+        "csp_lda_full": "A2_csp_lda_full.joblib",
+        "fbcsp_lda_full": "A2_fbcsp_lda_full.joblib"
+      }
+    },
+    "A3": {
+      "n_trials": 820,
+      "n_left": 410,
+      "n_right": 410,
+      "n_sessions": 7,
+      "n_runs": 41,
+      "session_names": [
+        "A3_20190614",
+        "A3_20190615",
+        "A3_20190616",
+        "A3_20190617",
+        "A3_20190619",
+        "A3_20190620",
+        "A3_20190621"
+      ],
+      "aux_median_uv": [
+        1953.1
+      ],
+      "channel_quality": {
+        "n_good_channels": 25,
+        "good_channels": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          23,
+          24,
+          25,
+          26
+        ],
+        "bad_channels": [
+          15,
+          22,
+          27,
+          28
+        ],
+        "bad_channel_reasons": {
+          "15": "flat/dead (med_raw=0.59 uV, med_mu=0.16 uV)",
+          "22": "flat/dead (med_raw=0.58 uV, med_mu=0.16 uV)",
+          "27": "extreme_noise (med_raw=100.14 uV, med_mu=5.10 uV, med_beta=2.92 uV)",
+          "28": "auxiliary sync channel (non-EEG, always excluded)"
+        },
+        "slow_drift_recovered_by_bandpass": [],
+        "channel_medians": {
+          "0": {
+            "cont_raw_std_uv": 14.42,
+            "trial_raw_std_uv": 10.77,
+            "trial_mu_std_uv": 2.61,
+            "trial_beta_std_uv": 2.36
+          },
+          "1": {
+            "cont_raw_std_uv": 14.09,
+            "trial_raw_std_uv": 9.74,
+            "trial_mu_std_uv": 2.46,
+            "trial_beta_std_uv": 2.12
+          },
+          "2": {
+            "cont_raw_std_uv": 12.48,
+            "trial_raw_std_uv": 9.08,
+            "trial_mu_std_uv": 2.45,
+            "trial_beta_std_uv": 2.09
+          },
+          "3": {
+            "cont_raw_std_uv": 15.7,
+            "trial_raw_std_uv": 9.86,
+            "trial_mu_std_uv": 2.48,
+            "trial_beta_std_uv": 2.15
+          },
+          "4": {
+            "cont_raw_std_uv": 17.95,
+            "trial_raw_std_uv": 10.78,
+            "trial_mu_std_uv": 2.45,
+            "trial_beta_std_uv": 2.17
+          },
+          "5": {
+            "cont_raw_std_uv": 16.86,
+            "trial_raw_std_uv": 10.51,
+            "trial_mu_std_uv": 2.65,
+            "trial_beta_std_uv": 2.27
+          },
+          "6": {
+            "cont_raw_std_uv": 14.14,
+            "trial_raw_std_uv": 7.99,
+            "trial_mu_std_uv": 2.09,
+            "trial_beta_std_uv": 1.84
+          },
+          "7": {
+            "cont_raw_std_uv": 12.08,
+            "trial_raw_std_uv": 6.58,
+            "trial_mu_std_uv": 1.76,
+            "trial_beta_std_uv": 1.55
+          },
+          "8": {
+            "cont_raw_std_uv": 8.26,
+            "trial_raw_std_uv": 6.03,
+            "trial_mu_std_uv": 1.68,
+            "trial_beta_std_uv": 1.56
+          },
+          "9": {
+            "cont_raw_std_uv": 10.03,
+            "trial_raw_std_uv": 6.54,
+            "trial_mu_std_uv": 1.76,
+            "trial_beta_std_uv": 1.58
+          },
+          "10": {
+            "cont_raw_std_uv": 15.85,
+            "trial_raw_std_uv": 8.02,
+            "trial_mu_std_uv": 2.05,
+            "trial_beta_std_uv": 1.78
+          },
+          "11": {
+            "cont_raw_std_uv": 22.14,
+            "trial_raw_std_uv": 10.75,
+            "trial_mu_std_uv": 2.49,
+            "trial_beta_std_uv": 2.22
+          },
+          "12": {
+            "cont_raw_std_uv": 14.96,
+            "trial_raw_std_uv": 9.27,
+            "trial_mu_std_uv": 2.67,
+            "trial_beta_std_uv": 2.23
+          },
+          "13": {
+            "cont_raw_std_uv": 12.94,
+            "trial_raw_std_uv": 6.89,
+            "trial_mu_std_uv": 2.02,
+            "trial_beta_std_uv": 1.7
+          },
+          "14": {
+            "cont_raw_std_uv": 7.53,
+            "trial_raw_std_uv": 4.3,
+            "trial_mu_std_uv": 1.31,
+            "trial_beta_std_uv": 1.15
+          },
+          "15": {
+            "cont_raw_std_uv": 0.9,
+            "trial_raw_std_uv": 0.59,
+            "trial_mu_std_uv": 0.16,
+            "trial_beta_std_uv": 0.2
+          },
+          "16": {
+            "cont_raw_std_uv": 7.96,
+            "trial_raw_std_uv": 4.4,
+            "trial_mu_std_uv": 1.28,
+            "trial_beta_std_uv": 1.2
+          },
+          "17": {
+            "cont_raw_std_uv": 13.59,
+            "trial_raw_std_uv": 6.5,
+            "trial_mu_std_uv": 1.84,
+            "trial_beta_std_uv": 1.65
+          },
+          "18": {
+            "cont_raw_std_uv": 16.88,
+            "trial_raw_std_uv": 8.62,
+            "trial_mu_std_uv": 2.28,
+            "trial_beta_std_uv": 2.14
+          },
+          "19": {
+            "cont_raw_std_uv": 15.98,
+            "trial_raw_std_uv": 8.88,
+            "trial_mu_std_uv": 2.74,
+            "trial_beta_std_uv": 2.41
+          },
+          "20": {
+            "cont_raw_std_uv": 15.53,
+            "trial_raw_std_uv": 7.24,
+            "trial_mu_std_uv": 1.99,
+            "trial_beta_std_uv": 1.71
+          },
+          "21": {
+            "cont_raw_std_uv": 7.9,
+            "trial_raw_std_uv": 4.14,
+            "trial_mu_std_uv": 1.2,
+            "trial_beta_std_uv": 1.15
+          },
+          "22": {
+            "cont_raw_std_uv": 0.98,
+            "trial_raw_std_uv": 0.58,
+            "trial_mu_std_uv": 0.16,
+            "trial_beta_std_uv": 0.2
+          },
+          "23": {
+            "cont_raw_std_uv": 9.85,
+            "trial_raw_std_uv": 4.57,
+            "trial_mu_std_uv": 1.25,
+            "trial_beta_std_uv": 1.24
+          },
+          "24": {
+            "cont_raw_std_uv": 15.17,
+            "trial_raw_std_uv": 6.36,
+            "trial_mu_std_uv": 1.81,
+            "trial_beta_std_uv": 1.81
+          },
+          "25": {
+            "cont_raw_std_uv": 18.3,
+            "trial_raw_std_uv": 8.25,
+            "trial_mu_std_uv": 2.35,
+            "trial_beta_std_uv": 2.41
+          },
+          "26": {
+            "cont_raw_std_uv": 86.7,
+            "trial_raw_std_uv": 83.49,
+            "trial_mu_std_uv": 3.07,
+            "trial_beta_std_uv": 2.6
+          },
+          "27": {
+            "cont_raw_std_uv": 117.08,
+            "trial_raw_std_uv": 100.14,
+            "trial_mu_std_uv": 5.1,
+            "trial_beta_std_uv": 2.92
+          }
+        }
+      },
+      "cv_5fold": {
+        "CSP_LDA": {
+          "accuracy": 0.9060975609756098,
+          "precision_macro": 0.9065062436357789,
+          "recall_macro": 0.9060975609756098,
+          "f1_macro": 0.9060739537450668,
+          "per_class": {
+            "Left Hand": {
+              "precision": 0.9193954659949622,
+              "recall": 0.8902439024390244,
+              "f1_score": 0.9045848822800495,
+              "support": 410
+            },
+            "Right Hand": {
+              "precision": 0.8936170212765957,
+              "recall": 0.9219512195121952,
+              "f1_score": 0.907563025210084,
+              "support": 410
+            }
+          },
+          "confusion_matrix": [
+            [
+              365,
+              45
+            ],
+            [
+              32,
+              378
+            ]
+          ],
+          "classification_report": {
+            "Left Hand": {
+              "precision": 0.9193954659949622,
+              "recall": 0.8902439024390244,
+              "f1-score": 0.9045848822800495,
+              "support": 410.0
+            },
+            "Right Hand": {
+              "precision": 0.8936170212765957,
+              "recall": 0.9219512195121952,
+              "f1-score": 0.907563025210084,
+              "support": 410.0
+            },
+            "accuracy": 0.9060975609756098,
+            "macro avg": {
+              "precision": 0.9065062436357789,
+              "recall": 0.9060975609756098,
+              "f1-score": 0.9060739537450668,
+              "support": 820.0
+            },
+            "weighted avg": {
+              "precision": 0.906506243635779,
+              "recall": 0.9060975609756098,
+              "f1-score": 0.9060739537450668,
+              "support": 820.0
+            }
+          },
+          "mean_fold_accuracy": 0.9060975609756097,
+          "std_fold_accuracy": 0.026084450775862755,
+          "fold_accuracies": [
+            0.8780487804878049,
+            0.8780487804878049,
+            0.9329268292682927,
+            0.9207317073170732,
+            0.9207317073170732
+          ],
+          "n_channels_per_fold": [
+            26,
+            25,
+            26,
+            25,
+            25
+          ]
+        },
+        "CSP_Ridge": {
+          "accuracy": 0.9073170731707317,
+          "precision_macro": 0.9077925481227368,
+          "recall_macro": 0.9073170731707317,
+          "f1_macro": 0.9072900488542168,
+          "per_class": {
+            "Left Hand": {
+              "precision": 0.9217171717171717,
+              "recall": 0.8902439024390244,
+              "f1_score": 0.9057071960297767,
+              "support": 410
+            },
+            "Right Hand": {
+              "precision": 0.8938679245283019,
+              "recall": 0.9243902439024391,
+              "f1_score": 0.9088729016786571,
+              "support": 410
+            }
+          },
+          "confusion_matrix": [
+            [
+              365,
+              45
+            ],
+            [
+              31,
+              379
+            ]
+          ],
+          "classification_report": {
+            "Left Hand": {
+              "precision": 0.9217171717171717,
+              "recall": 0.8902439024390244,
+              "f1-score": 0.9057071960297767,
+              "support": 410.0
+            },
+            "Right Hand": {
+              "precision": 0.8938679245283019,
+              "recall": 0.9243902439024391,
+              "f1-score": 0.9088729016786571,
+              "support": 410.0
+            },
+            "accuracy": 0.9073170731707317,
+            "macro avg": {
+              "precision": 0.9077925481227368,
+              "recall": 0.9073170731707317,
+              "f1-score": 0.9072900488542168,
+              "support": 820.0
+            },
+            "weighted avg": {
+              "precision": 0.9077925481227368,
+              "recall": 0.9073170731707317,
+              "f1-score": 0.9072900488542168,
+              "support": 820.0
+            }
+          },
+          "mean_fold_accuracy": 0.9073170731707316,
+          "std_fold_accuracy": 0.027405128114932016,
+          "fold_accuracies": [
+            0.8719512195121951,
+            0.8841463414634146,
+            0.9329268292682927,
+            0.926829268292683,
+            0.9207317073170732
+          ],
+          "n_channels_per_fold": [
+            26,
+            25,
+            26,
+            25,
+            25
+          ]
+        },
+        "CSP_LogReg": {
+          "accuracy": 0.9097560975609756,
+          "precision_macro": 0.9098438690022849,
+          "recall_macro": 0.9097560975609756,
+          "f1_macro": 0.909751265683469,
+          "per_class": {
+            "Left Hand": {
+              "precision": 0.9158415841584159,
+              "recall": 0.9024390243902439,
+              "f1_score": 0.9090909090909091,
+              "support": 410
+            },
+            "Right Hand": {
+              "precision": 0.9038461538461539,
+              "recall": 0.9170731707317074,
+              "f1_score": 0.910411622276029,
+              "support": 410
+            }
+          },
+          "confusion_matrix": [
+            [
+              370,
+              40
+            ],
+            [
+              34,
+              376
+            ]
+          ],
+          "classification_report": {
+            "Left Hand": {
+              "precision": 0.9158415841584159,
+              "recall": 0.9024390243902439,
+              "f1-score": 0.9090909090909091,
+              "support": 410.0
+            },
+            "Right Hand": {
+              "precision": 0.9038461538461539,
+              "recall": 0.9170731707317074,
+              "f1-score": 0.910411622276029,
+              "support": 410.0
+            },
+            "accuracy": 0.9097560975609756,
+            "macro avg": {
+              "precision": 0.9098438690022849,
+              "recall": 0.9097560975609756,
+              "f1-score": 0.909751265683469,
+              "support": 820.0
+            },
+            "weighted avg": {
+              "precision": 0.9098438690022848,
+              "recall": 0.9097560975609756,
+              "f1-score": 0.9097512656834691,
+              "support": 820.0
+            }
+          },
+          "mean_fold_accuracy": 0.9097560975609756,
+          "std_fold_accuracy": 0.022569214052831386,
+          "fold_accuracies": [
+            0.8902439024390244,
+            0.8841463414634146,
+            0.9390243902439024,
+            0.9146341463414634,
+            0.9207317073170732
+          ],
+          "n_channels_per_fold": [
+            26,
+            25,
+            26,
+            25,
+            25
+          ]
+        },
+        "CSP_SVM": {
+          "accuracy": 0.9048780487804878,
+          "precision_macro": 0.9052251780228155,
+          "recall_macro": 0.9048780487804878,
+          "f1_macro": 0.9048576732673268,
+          "per_class": {
+            "Left Hand": {
+              "precision": 0.9170854271356784,
+              "recall": 0.8902439024390244,
+              "f1_score": 0.9034653465346535,
+              "support": 410
+            },
+            "Right Hand": {
+              "precision": 0.8933649289099526,
+              "recall": 0.9195121951219513,
+              "f1_score": 0.90625,
+              "support": 410
+            }
+          },
+          "confusion_matrix": [
+            [
+              365,
+              45
+            ],
+            [
+              33,
+              377
+            ]
+          ],
+          "classification_report": {
+            "Left Hand": {
+              "precision": 0.9170854271356784,
+              "recall": 0.8902439024390244,
+              "f1-score": 0.9034653465346535,
+              "support": 410.0
+            },
+            "Right Hand": {
+              "precision": 0.8933649289099526,
+              "recall": 0.9195121951219513,
+              "f1-score": 0.90625,
+              "support": 410.0
+            },
+            "accuracy": 0.9048780487804878,
+            "macro avg": {
+              "precision": 0.9052251780228155,
+              "recall": 0.9048780487804878,
+              "f1-score": 0.9048576732673268,
+              "support": 820.0
+            },
+            "weighted avg": {
+              "precision": 0.9052251780228154,
+              "recall": 0.9048780487804878,
+              "f1-score": 0.9048576732673268,
+              "support": 820.0
+            }
+          },
+          "mean_fold_accuracy": 0.9048780487804878,
+          "std_fold_accuracy": 0.025361749198884682,
+          "fold_accuracies": [
+            0.8780487804878049,
+            0.8780487804878049,
+            0.9329268292682927,
+            0.9146341463414634,
+            0.9207317073170732
+          ],
+          "n_channels_per_fold": [
+            26,
+            25,
+            26,
+            25,
+            25
+          ]
+        },
+        "FBCSP_LDA": {
+          "accuracy": 0.9085365853658537,
+          "precision_macro": 0.9086557057083862,
+          "recall_macro": 0.9085365853658537,
+          "f1_macro": 0.9085299196401879,
+          "per_class": {
+            "Left Hand": {
+              "precision": 0.9156327543424317,
+              "recall": 0.9,
+              "f1_score": 0.9077490774907749,
+              "support": 410
+            },
+            "Right Hand": {
+              "precision": 0.9016786570743405,
+              "recall": 0.9170731707317074,
+              "f1_score": 0.909310761789601,
+              "support": 410
+            }
+          },
+          "confusion_matrix": [
+            [
+              369,
+              41
+            ],
+            [
+              34,
+              376
+            ]
+          ],
+          "classification_report": {
+            "Left Hand": {
+              "precision": 0.9156327543424317,
+              "recall": 0.9,
+              "f1-score": 0.9077490774907749,
+              "support": 410.0
+            },
+            "Right Hand": {
+              "precision": 0.9016786570743405,
+              "recall": 0.9170731707317074,
+              "f1-score": 0.909310761789601,
+              "support": 410.0
+            },
+            "accuracy": 0.9085365853658537,
+            "macro avg": {
+              "precision": 0.9086557057083862,
+              "recall": 0.9085365853658537,
+              "f1-score": 0.9085299196401879,
+              "support": 820.0
+            },
+            "weighted avg": {
+              "precision": 0.9086557057083862,
+              "recall": 0.9085365853658537,
+              "f1-score": 0.9085299196401879,
+              "support": 820.0
+            }
+          },
+          "mean_fold_accuracy": 0.9085365853658537,
+          "std_fold_accuracy": 0.02550792763823403,
+          "fold_accuracies": [
+            0.8841463414634146,
+            0.8780487804878049,
+            0.9329268292682927,
+            0.9207317073170732,
+            0.926829268292683
+          ],
+          "n_channels_per_fold": [
+            26,
+            25,
+            26,
+            25,
+            25
+          ]
+        }
+      },
+      "loso_session_grouped": {
+        "CSP_LDA": {
+          "accuracy": 0.8317073170731707,
+          "precision_macro": 0.8332616127566999,
+          "recall_macro": 0.8317073170731708,
+          "f1_macro": 0.831510863350486,
+          "per_class": {
+            "Left Hand": {
+              "precision": 0.8105022831050228,
+              "recall": 0.8658536585365854,
+              "f1_score": 0.8372641509433962,
+              "support": 410
+            },
+            "Right Hand": {
+              "precision": 0.856020942408377,
+              "recall": 0.7975609756097561,
+              "f1_score": 0.8257575757575758,
+              "support": 410
+            }
+          },
+          "confusion_matrix": [
+            [
+              355,
+              55
+            ],
+            [
+              83,
+              327
+            ]
+          ],
+          "classification_report": {
+            "Left Hand": {
+              "precision": 0.8105022831050228,
+              "recall": 0.8658536585365854,
+              "f1-score": 0.8372641509433962,
+              "support": 410.0
+            },
+            "Right Hand": {
+              "precision": 0.856020942408377,
+              "recall": 0.7975609756097561,
+              "f1-score": 0.8257575757575758,
+              "support": 410.0
+            },
+            "accuracy": 0.8317073170731707,
+            "macro avg": {
+              "precision": 0.8332616127566999,
+              "recall": 0.8317073170731708,
+              "f1-score": 0.831510863350486,
+              "support": 820.0
+            },
+            "weighted avg": {
+              "precision": 0.8332616127567,
+              "recall": 0.8317073170731707,
+              "f1-score": 0.831510863350486,
+              "support": 820.0
+            }
+          },
+          "mean_fold_accuracy": 0.8288095238095238,
+          "std_fold_accuracy": 0.12999185973699892,
+          "fold_accuracies": [
+            0.85,
+            0.7833333333333333,
+            0.71,
+            0.625,
+            0.975,
+            0.9583333333333334,
+            0.9
+          ],
+          "per_session_accuracy": {
+            "A3_20190614": 0.85,
+            "A3_20190615": 0.7833333333333333,
+            "A3_20190616": 0.71,
+            "A3_20190617": 0.625,
+            "A3_20190619": 0.975,
+            "A3_20190620": 0.9583333333333334,
+            "A3_20190621": 0.9
+          },
+          "n_channels_per_fold": [
+            25,
+            26,
+            26,
+            26,
+            25,
+            26,
+            25
+          ]
+        },
+        "CSP_Ridge": {
+          "accuracy": 0.8304878048780487,
+          "precision_macro": 0.8326427600577208,
+          "recall_macro": 0.8304878048780489,
+          "f1_macro": 0.8302128223729389,
+          "per_class": {
+            "Left Hand": {
+              "precision": 0.8058690744920993,
+              "recall": 0.8707317073170732,
+              "f1_score": 0.8370457209847597,
+              "support": 410
+            },
+            "Right Hand": {
+              "precision": 0.8594164456233422,
+              "recall": 0.7902439024390244,
+              "f1_score": 0.8233799237611181,
+              "support": 410
+            }
+          },
+          "confusion_matrix": [
+            [
+              357,
+              53
+            ],
+            [
+              86,
+              324
+            ]
+          ],
+          "classification_report": {
+            "Left Hand": {
+              "precision": 0.8058690744920993,
+              "recall": 0.8707317073170732,
+              "f1-score": 0.8370457209847597,
+              "support": 410.0
+            },
+            "Right Hand": {
+              "precision": 0.8594164456233422,
+              "recall": 0.7902439024390244,
+              "f1-score": 0.8233799237611181,
+              "support": 410.0
+            },
+            "accuracy": 0.8304878048780487,
+            "macro avg": {
+              "precision": 0.8326427600577208,
+              "recall": 0.8304878048780489,
+              "f1-score": 0.8302128223729389,
+              "support": 820.0
+            },
+            "weighted avg": {
+              "precision": 0.8326427600577209,
+              "recall": 0.8304878048780487,
+              "f1-score": 0.8302128223729388,
+              "support": 820.0
+            }
+          },
+          "mean_fold_accuracy": 0.8276190476190477,
+          "std_fold_accuracy": 0.13581665590480435,
+          "fold_accuracies": [
+            0.85,
+            0.7833333333333333,
+            0.71,
+            0.6083333333333333,
+            0.975,
+            0.9666666666666667,
+            0.9
+          ],
+          "per_session_accuracy": {
+            "A3_20190614": 0.85,
+            "A3_20190615": 0.7833333333333333,
+            "A3_20190616": 0.71,
+            "A3_20190617": 0.6083333333333333,
+            "A3_20190619": 0.975,
+            "A3_20190620": 0.9666666666666667,
+            "A3_20190621": 0.9
+          },
+          "n_channels_per_fold": [
+            25,
+            26,
+            26,
+            26,
+            25,
+            26,
+            25
+          ]
+        },
+        "CSP_LogReg": {
+          "accuracy": 0.8256097560975609,
+          "precision_macro": 0.8292311023693091,
+          "recall_macro": 0.825609756097561,
+          "f1_macro": 0.8251288865425598,
+          "per_class": {
+            "Left Hand": {
+              "precision": 0.7947019867549668,
+              "recall": 0.8780487804878049,
+              "f1_score": 0.8342989571263036,
+              "support": 410
+            },
+            "Right Hand": {
+              "precision": 0.8637602179836512,
+              "recall": 0.7731707317073171,
+              "f1_score": 0.8159588159588159,
+              "support": 410
+            }
+          },
+          "confusion_matrix": [
+            [
+              360,
+              50
+            ],
+            [
+              93,
+              317
+            ]
+          ],
+          "classification_report": {
+            "Left Hand": {
+              "precision": 0.7947019867549668,
+              "recall": 0.8780487804878049,
+              "f1-score": 0.8342989571263036,
+              "support": 410.0
+            },
+            "Right Hand": {
+              "precision": 0.8637602179836512,
+              "recall": 0.7731707317073171,
+              "f1-score": 0.8159588159588159,
+              "support": 410.0
+            },
+            "accuracy": 0.8256097560975609,
+            "macro avg": {
+              "precision": 0.8292311023693091,
+              "recall": 0.825609756097561,
+              "f1-score": 0.8251288865425598,
+              "support": 820.0
+            },
+            "weighted avg": {
+              "precision": 0.829231102369309,
+              "recall": 0.8256097560975609,
+              "f1-score": 0.8251288865425597,
+              "support": 820.0
+            }
+          },
+          "mean_fold_accuracy": 0.8226190476190476,
+          "std_fold_accuracy": 0.13605846082439993,
+          "fold_accuracies": [
+            0.85,
+            0.7833333333333333,
+            0.7,
+            0.6,
+            0.9583333333333334,
+            0.9583333333333334,
+            0.9083333333333333
+          ],
+          "per_session_accuracy": {
+            "A3_20190614": 0.85,
+            "A3_20190615": 0.7833333333333333,
+            "A3_20190616": 0.7,
+            "A3_20190617": 0.6,
+            "A3_20190619": 0.9583333333333334,
+            "A3_20190620": 0.9583333333333334,
+            "A3_20190621": 0.9083333333333333
+          },
+          "n_channels_per_fold": [
+            25,
+            26,
+            26,
+            26,
+            25,
+            26,
+            25
+          ]
+        },
+        "CSP_SVM": {
+          "accuracy": 0.8207317073170731,
+          "precision_macro": 0.8233651810401186,
+          "recall_macro": 0.8207317073170732,
+          "f1_macro": 0.8203659741502256,
+          "per_class": {
+            "Left Hand": {
+              "precision": 0.7941834451901566,
+              "recall": 0.8658536585365854,
+              "f1_score": 0.8284714119019837,
+              "support": 410
+            },
+            "Right Hand": {
+              "precision": 0.8525469168900804,
+              "recall": 0.775609756097561,
+              "f1_score": 0.8122605363984674,
+              "support": 410
+            }
+          },
+          "confusion_matrix": [
+            [
+              355,
+              55
+            ],
+            [
+              92,
+              318
+            ]
+          ],
+          "classification_report": {
+            "Left Hand": {
+              "precision": 0.7941834451901566,
+              "recall": 0.8658536585365854,
+              "f1-score": 0.8284714119019837,
+              "support": 410.0
+            },
+            "Right Hand": {
+              "precision": 0.8525469168900804,
+              "recall": 0.775609756097561,
+              "f1-score": 0.8122605363984674,
+              "support": 410.0
+            },
+            "accuracy": 0.8207317073170731,
+            "macro avg": {
+              "precision": 0.8233651810401186,
+              "recall": 0.8207317073170732,
+              "f1-score": 0.8203659741502256,
+              "support": 820.0
+            },
+            "weighted avg": {
+              "precision": 0.8233651810401186,
+              "recall": 0.8207317073170731,
+              "f1-score": 0.8203659741502256,
+              "support": 820.0
+            }
+          },
+          "mean_fold_accuracy": 0.8180952380952382,
+          "std_fold_accuracy": 0.1270040410972283,
+          "fold_accuracies": [
+            0.8333333333333334,
+            0.7666666666666667,
+            0.71,
+            0.6166666666666667,
+            0.9583333333333334,
+            0.9416666666666667,
+            0.9
+          ],
+          "per_session_accuracy": {
+            "A3_20190614": 0.8333333333333334,
+            "A3_20190615": 0.7666666666666667,
+            "A3_20190616": 0.71,
+            "A3_20190617": 0.6166666666666667,
+            "A3_20190619": 0.9583333333333334,
+            "A3_20190620": 0.9416666666666667,
+            "A3_20190621": 0.9
+          },
+          "n_channels_per_fold": [
+            25,
+            26,
+            26,
+            26,
+            25,
+            26,
+            25
+          ]
+        },
+        "FBCSP_LDA": {
+          "accuracy": 0.8170731707317073,
+          "precision_macro": 0.8190164954870838,
+          "recall_macro": 0.8170731707317074,
+          "f1_macro": 0.8167941660112963,
+          "per_class": {
+            "Left Hand": {
+              "precision": 0.7941176470588235,
+              "recall": 0.8560975609756097,
+              "f1_score": 0.823943661971831,
+              "support": 410
+            },
+            "Right Hand": {
+              "precision": 0.843915343915344,
+              "recall": 0.7780487804878049,
+              "f1_score": 0.8096446700507615,
+              "support": 410
+            }
+          },
+          "confusion_matrix": [
+            [
+              351,
+              59
+            ],
+            [
+              91,
+              319
+            ]
+          ],
+          "classification_report": {
+            "Left Hand": {
+              "precision": 0.7941176470588235,
+              "recall": 0.8560975609756097,
+              "f1-score": 0.823943661971831,
+              "support": 410.0
+            },
+            "Right Hand": {
+              "precision": 0.843915343915344,
+              "recall": 0.7780487804878049,
+              "f1-score": 0.8096446700507615,
+              "support": 410.0
+            },
+            "accuracy": 0.8170731707317073,
+            "macro avg": {
+              "precision": 0.8190164954870838,
+              "recall": 0.8170731707317074,
+              "f1-score": 0.8167941660112963,
+              "support": 820.0
+            },
+            "weighted avg": {
+              "precision": 0.8190164954870838,
+              "recall": 0.8170731707317073,
+              "f1-score": 0.8167941660112963,
+              "support": 820.0
+            }
+          },
+          "mean_fold_accuracy": 0.8140476190476191,
+          "std_fold_accuracy": 0.13841649823676,
+          "fold_accuracies": [
+            0.8166666666666667,
+            0.7666666666666667,
+            0.69,
+            0.6,
+            0.9666666666666667,
+            0.9583333333333334,
+            0.9
+          ],
+          "per_session_accuracy": {
+            "A3_20190614": 0.8166666666666667,
+            "A3_20190615": 0.7666666666666667,
+            "A3_20190616": 0.69,
+            "A3_20190617": 0.6,
+            "A3_20190619": 0.9666666666666667,
+            "A3_20190620": 0.9583333333333334,
+            "A3_20190621": 0.9
+          },
+          "n_channels_per_fold": [
+            25,
+            26,
+            26,
+            26,
+            25,
+            26,
+            25
+          ]
+        }
+      },
+      "cross_session": {
+        "CSP_LDA": {
+          "accuracy": 0.9375,
+          "precision_macro": 0.9377736085053159,
+          "recall_macro": 0.9375,
+          "f1_macro": 0.9374902328488826,
+          "per_class": {
+            "Left Hand": {
+              "precision": 0.9487179487179487,
+              "recall": 0.925,
+              "f1_score": 0.9367088607594937,
+              "support": 120
+            },
+            "Right Hand": {
+              "precision": 0.926829268292683,
+              "recall": 0.95,
+              "f1_score": 0.9382716049382716,
+              "support": 120
+            }
+          },
+          "confusion_matrix": [
+            [
+              111,
+              9
+            ],
+            [
+              6,
+              114
+            ]
+          ],
+          "classification_report": {
+            "Left Hand": {
+              "precision": 0.9487179487179487,
+              "recall": 0.925,
+              "f1-score": 0.9367088607594937,
+              "support": 120.0
+            },
+            "Right Hand": {
+              "precision": 0.926829268292683,
+              "recall": 0.95,
+              "f1-score": 0.9382716049382716,
+              "support": 120.0
+            },
+            "accuracy": 0.9375,
+            "macro avg": {
+              "precision": 0.9377736085053159,
+              "recall": 0.9375,
+              "f1-score": 0.9374902328488826,
+              "support": 240.0
+            },
+            "weighted avg": {
+              "precision": 0.9377736085053158,
+              "recall": 0.9375,
+              "f1-score": 0.9374902328488826,
+              "support": 240.0
+            }
+          },
+          "train_sessions": [
+            "A3_20190614",
+            "A3_20190615",
+            "A3_20190616",
+            "A3_20190617",
+            "A3_20190619"
+          ],
+          "test_sessions": [
+            "A3_20190620",
+            "A3_20190621"
+          ],
+          "train_trials": 580,
+          "test_trials": 240,
+          "n_good_channels": 25,
+          "good_channels": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            23,
+            24,
+            25,
+            26
+          ],
+          "bad_channels": [
+            15,
+            22,
+            27,
+            28
+          ]
+        },
+        "CSP_Ridge": {
+          "accuracy": 0.9375,
+          "precision_macro": 0.9382608695652175,
+          "recall_macro": 0.9375,
+          "f1_macro": 0.9374728614850196,
+          "per_class": {
+            "Left Hand": {
+              "precision": 0.9565217391304348,
+              "recall": 0.9166666666666666,
+              "f1_score": 0.9361702127659575,
+              "support": 120
+            },
+            "Right Hand": {
+              "precision": 0.92,
+              "recall": 0.9583333333333334,
+              "f1_score": 0.9387755102040817,
+              "support": 120
+            }
+          },
+          "confusion_matrix": [
+            [
+              110,
+              10
+            ],
+            [
+              5,
+              115
+            ]
+          ],
+          "classification_report": {
+            "Left Hand": {
+              "precision": 0.9565217391304348,
+              "recall": 0.9166666666666666,
+              "f1-score": 0.9361702127659575,
+              "support": 120.0
+            },
+            "Right Hand": {
+              "precision": 0.92,
+              "recall": 0.9583333333333334,
+              "f1-score": 0.9387755102040817,
+              "support": 120.0
+            },
+            "accuracy": 0.9375,
+            "macro avg": {
+              "precision": 0.9382608695652175,
+              "recall": 0.9375,
+              "f1-score": 0.9374728614850196,
+              "support": 240.0
+            },
+            "weighted avg": {
+              "precision": 0.9382608695652174,
+              "recall": 0.9375,
+              "f1-score": 0.9374728614850196,
+              "support": 240.0
+            }
+          },
+          "train_sessions": [
+            "A3_20190614",
+            "A3_20190615",
+            "A3_20190616",
+            "A3_20190617",
+            "A3_20190619"
+          ],
+          "test_sessions": [
+            "A3_20190620",
+            "A3_20190621"
+          ],
+          "train_trials": 580,
+          "test_trials": 240,
+          "n_good_channels": 25,
+          "good_channels": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            23,
+            24,
+            25,
+            26
+          ],
+          "bad_channels": [
+            15,
+            22,
+            27,
+            28
+          ]
+        },
+        "CSP_LogReg": {
+          "accuracy": 0.9375,
+          "precision_macro": 0.9375303840544482,
+          "recall_macro": 0.9375,
+          "f1_macro": 0.9374989149117172,
+          "per_class": {
+            "Left Hand": {
+              "precision": 0.9411764705882353,
+              "recall": 0.9333333333333333,
+              "f1_score": 0.9372384937238494,
+              "support": 120
+            },
+            "Right Hand": {
+              "precision": 0.9338842975206612,
+              "recall": 0.9416666666666667,
+              "f1_score": 0.9377593360995851,
+              "support": 120
+            }
+          },
+          "confusion_matrix": [
+            [
+              112,
+              8
+            ],
+            [
+              7,
+              113
+            ]
+          ],
+          "classification_report": {
+            "Left Hand": {
+              "precision": 0.9411764705882353,
+              "recall": 0.9333333333333333,
+              "f1-score": 0.9372384937238494,
+              "support": 120.0
+            },
+            "Right Hand": {
+              "precision": 0.9338842975206612,
+              "recall": 0.9416666666666667,
+              "f1-score": 0.9377593360995851,
+              "support": 120.0
+            },
+            "accuracy": 0.9375,
+            "macro avg": {
+              "precision": 0.9375303840544482,
+              "recall": 0.9375,
+              "f1-score": 0.9374989149117172,
+              "support": 240.0
+            },
+            "weighted avg": {
+              "precision": 0.9375303840544482,
+              "recall": 0.9375,
+              "f1-score": 0.9374989149117172,
+              "support": 240.0
+            }
+          },
+          "train_sessions": [
+            "A3_20190614",
+            "A3_20190615",
+            "A3_20190616",
+            "A3_20190617",
+            "A3_20190619"
+          ],
+          "test_sessions": [
+            "A3_20190620",
+            "A3_20190621"
+          ],
+          "train_trials": 580,
+          "test_trials": 240,
+          "n_good_channels": 25,
+          "good_channels": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            23,
+            24,
+            25,
+            26
+          ],
+          "bad_channels": [
+            15,
+            22,
+            27,
+            28
+          ]
+        },
+        "CSP_SVM": {
+          "accuracy": 0.9375,
+          "precision_macro": 0.9375303840544482,
+          "recall_macro": 0.9375,
+          "f1_macro": 0.9374989149117172,
+          "per_class": {
+            "Left Hand": {
+              "precision": 0.9411764705882353,
+              "recall": 0.9333333333333333,
+              "f1_score": 0.9372384937238494,
+              "support": 120
+            },
+            "Right Hand": {
+              "precision": 0.9338842975206612,
+              "recall": 0.9416666666666667,
+              "f1_score": 0.9377593360995851,
+              "support": 120
+            }
+          },
+          "confusion_matrix": [
+            [
+              112,
+              8
+            ],
+            [
+              7,
+              113
+            ]
+          ],
+          "classification_report": {
+            "Left Hand": {
+              "precision": 0.9411764705882353,
+              "recall": 0.9333333333333333,
+              "f1-score": 0.9372384937238494,
+              "support": 120.0
+            },
+            "Right Hand": {
+              "precision": 0.9338842975206612,
+              "recall": 0.9416666666666667,
+              "f1-score": 0.9377593360995851,
+              "support": 120.0
+            },
+            "accuracy": 0.9375,
+            "macro avg": {
+              "precision": 0.9375303840544482,
+              "recall": 0.9375,
+              "f1-score": 0.9374989149117172,
+              "support": 240.0
+            },
+            "weighted avg": {
+              "precision": 0.9375303840544482,
+              "recall": 0.9375,
+              "f1-score": 0.9374989149117172,
+              "support": 240.0
+            }
+          },
+          "train_sessions": [
+            "A3_20190614",
+            "A3_20190615",
+            "A3_20190616",
+            "A3_20190617",
+            "A3_20190619"
+          ],
+          "test_sessions": [
+            "A3_20190620",
+            "A3_20190621"
+          ],
+          "train_trials": 580,
+          "test_trials": 240,
+          "n_good_channels": 25,
+          "good_channels": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            23,
+            24,
+            25,
+            26
+          ],
+          "bad_channels": [
+            15,
+            22,
+            27,
+            28
+          ]
+        },
+        "FBCSP_LDA": {
+          "accuracy": 0.9291666666666667,
+          "precision_macro": 0.9315943850827573,
+          "recall_macro": 0.9291666666666667,
+          "f1_macro": 0.9290669170187242,
+          "per_class": {
+            "Left Hand": {
+              "precision": 0.963963963963964,
+              "recall": 0.8916666666666667,
+              "f1_score": 0.9264069264069265,
+              "support": 120
+            },
+            "Right Hand": {
+              "precision": 0.8992248062015504,
+              "recall": 0.9666666666666667,
+              "f1_score": 0.9317269076305221,
+              "support": 120
+            }
+          },
+          "confusion_matrix": [
+            [
+              107,
+              13
+            ],
+            [
+              4,
+              116
+            ]
+          ],
+          "classification_report": {
+            "Left Hand": {
+              "precision": 0.963963963963964,
+              "recall": 0.8916666666666667,
+              "f1-score": 0.9264069264069265,
+              "support": 120.0
+            },
+            "Right Hand": {
+              "precision": 0.8992248062015504,
+              "recall": 0.9666666666666667,
+              "f1-score": 0.9317269076305221,
+              "support": 120.0
+            },
+            "accuracy": 0.9291666666666667,
+            "macro avg": {
+              "precision": 0.9315943850827573,
+              "recall": 0.9291666666666667,
+              "f1-score": 0.9290669170187242,
+              "support": 240.0
+            },
+            "weighted avg": {
+              "precision": 0.9315943850827573,
+              "recall": 0.9291666666666667,
+              "f1-score": 0.9290669170187243,
+              "support": 240.0
+            }
+          },
+          "train_sessions": [
+            "A3_20190614",
+            "A3_20190615",
+            "A3_20190616",
+            "A3_20190617",
+            "A3_20190619"
+          ],
+          "test_sessions": [
+            "A3_20190620",
+            "A3_20190621"
+          ],
+          "train_trials": 580,
+          "test_trials": 240,
+          "n_good_channels": 25,
+          "good_channels": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            23,
+            24,
+            25,
+            26
+          ],
+          "bad_channels": [
+            15,
+            22,
+            27,
+            28
+          ]
+        }
+      },
+      "saved_models": {
+        "csp_lda_cross_session": "A3_csp_lda_cross_session.joblib",
+        "csp_lda_full": "A3_csp_lda_full.joblib",
+        "fbcsp_lda_full": "A3_fbcsp_lda_full.joblib"
+      }
+    },
+    "A4": {
+      "n_trials": 840,
+      "n_left": 420,
+      "n_right": 420,
+      "n_sessions": 7,
+      "n_runs": 42,
+      "session_names": [
+        "A4_20190605",
+        "A4_20190606",
+        "A4_20190610",
+        "A4_20190611",
+        "A4_20190612",
+        "A4_20190613",
+        "A4_20190614"
+      ],
+      "aux_median_uv": [
+        1953.1
+      ],
+      "channel_quality": {
+        "n_good_channels": 27,
+        "good_channels": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          23,
+          24,
+          25,
+          26,
+          27
+        ],
+        "bad_channels": [
+          22,
+          28
+        ],
+        "bad_channel_reasons": {
+          "22": "flat/dead (med_raw=0.45 uV, med_mu=0.16 uV)",
+          "28": "auxiliary sync channel (non-EEG, always excluded)"
+        },
+        "slow_drift_recovered_by_bandpass": [
+          27
+        ],
+        "channel_medians": {
+          "0": {
+            "cont_raw_std_uv": 8.88,
+            "trial_raw_std_uv": 7.45,
+            "trial_mu_std_uv": 2.05,
+            "trial_beta_std_uv": 2.17
+          },
+          "1": {
+            "cont_raw_std_uv": 7.65,
+            "trial_raw_std_uv": 6.74,
+            "trial_mu_std_uv": 1.94,
+            "trial_beta_std_uv": 1.88
+          },
+          "2": {
+            "cont_raw_std_uv": 6.86,
+            "trial_raw_std_uv": 6.11,
+            "trial_mu_std_uv": 1.86,
+            "trial_beta_std_uv": 1.62
+          },
+          "3": {
+            "cont_raw_std_uv": 7.81,
+            "trial_raw_std_uv": 6.76,
+            "trial_mu_std_uv": 1.94,
+            "trial_beta_std_uv": 1.72
+          },
+          "4": {
+            "cont_raw_std_uv": 6.45,
+            "trial_raw_std_uv": 4.84,
+            "trial_mu_std_uv": 1.68,
+            "trial_beta_std_uv": 1.6
+          },
+          "5": {
+            "cont_raw_std_uv": 6.75,
+            "trial_raw_std_uv": 5.84,
+            "trial_mu_std_uv": 1.9,
+            "trial_beta_std_uv": 1.83
+          },
+          "6": {
+            "cont_raw_std_uv": 5.38,
+            "trial_raw_std_uv": 4.72,
+            "trial_mu_std_uv": 1.56,
+            "trial_beta_std_uv": 1.47
+          },
+          "7": {
+            "cont_raw_std_uv": 4.57,
+            "trial_raw_std_uv": 4.13,
+            "trial_mu_std_uv": 1.41,
+            "trial_beta_std_uv": 1.28
+          },
+          "8": {
+            "cont_raw_std_uv": 4.61,
+            "trial_raw_std_uv": 4.16,
+            "trial_mu_std_uv": 1.45,
+            "trial_beta_std_uv": 1.26
+          },
+          "9": {
+            "cont_raw_std_uv": 4.73,
+            "trial_raw_std_uv": 4.36,
+            "trial_mu_std_uv": 1.53,
+            "trial_beta_std_uv": 1.36
+          },
+          "10": {
+            "cont_raw_std_uv": 5.21,
+            "trial_raw_std_uv": 4.72,
+            "trial_mu_std_uv": 1.63,
+            "trial_beta_std_uv": 1.52
+          },
+          "11": {
+            "cont_raw_std_uv": 6.4,
+            "trial_raw_std_uv": 5.59,
+            "trial_mu_std_uv": 1.91,
+            "trial_beta_std_uv": 1.88
+          },
+          "12": {
+            "cont_raw_std_uv": 6.23,
+            "trial_raw_std_uv": 5.35,
+            "trial_mu_std_uv": 1.89,
+            "trial_beta_std_uv": 1.86
+          },
+          "13": {
+            "cont_raw_std_uv": 4.21,
+            "trial_raw_std_uv": 3.88,
+            "trial_mu_std_uv": 1.46,
+            "trial_beta_std_uv": 1.33
+          },
+          "14": {
+            "cont_raw_std_uv": 2.82,
+            "trial_raw_std_uv": 2.56,
+            "trial_mu_std_uv": 0.98,
+            "trial_beta_std_uv": 0.88
+          },
+          "15": {
+            "cont_raw_std_uv": 2.25,
+            "trial_raw_std_uv": 2.08,
+            "trial_mu_std_uv": 0.73,
+            "trial_beta_std_uv": 0.67
+          },
+          "16": {
+            "cont_raw_std_uv": 5.91,
+            "trial_raw_std_uv": 3.68,
+            "trial_mu_std_uv": 0.92,
+            "trial_beta_std_uv": 0.85
+          },
+          "17": {
+            "cont_raw_std_uv": 10.59,
+            "trial_raw_std_uv": 5.27,
+            "trial_mu_std_uv": 1.38,
+            "trial_beta_std_uv": 1.25
+          },
+          "18": {
+            "cont_raw_std_uv": 11.11,
+            "trial_raw_std_uv": 7.32,
+            "trial_mu_std_uv": 1.9,
+            "trial_beta_std_uv": 1.78
+          },
+          "19": {
+            "cont_raw_std_uv": 12.06,
+            "trial_raw_std_uv": 7.83,
+            "trial_mu_std_uv": 1.95,
+            "trial_beta_std_uv": 1.84
+          },
+          "20": {
+            "cont_raw_std_uv": 9.65,
+            "trial_raw_std_uv": 5.61,
+            "trial_mu_std_uv": 1.45,
+            "trial_beta_std_uv": 1.33
+          },
+          "21": {
+            "cont_raw_std_uv": 6.68,
+            "trial_raw_std_uv": 3.81,
+            "trial_mu_std_uv": 1.06,
+            "trial_beta_std_uv": 0.98
+          },
+          "22": {
+            "cont_raw_std_uv": 0.48,
+            "trial_raw_std_uv": 0.45,
+            "trial_mu_std_uv": 0.16,
+            "trial_beta_std_uv": 0.18
+          },
+          "23": {
+            "cont_raw_std_uv": 6.4,
+            "trial_raw_std_uv": 3.65,
+            "trial_mu_std_uv": 0.89,
+            "trial_beta_std_uv": 0.81
+          },
+          "24": {
+            "cont_raw_std_uv": 9.83,
+            "trial_raw_std_uv": 5.33,
+            "trial_mu_std_uv": 1.56,
+            "trial_beta_std_uv": 1.42
+          },
+          "25": {
+            "cont_raw_std_uv": 10.99,
+            "trial_raw_std_uv": 7.09,
+            "trial_mu_std_uv": 2.02,
+            "trial_beta_std_uv": 1.86
+          },
+          "26": {
+            "cont_raw_std_uv": 40.82,
+            "trial_raw_std_uv": 18.54,
+            "trial_mu_std_uv": 1.79,
+            "trial_beta_std_uv": 1.83
+          },
+          "27": {
+            "cont_raw_std_uv": 135.16,
+            "trial_raw_std_uv": 82.22,
+            "trial_mu_std_uv": 2.33,
+            "trial_beta_std_uv": 1.72
+          }
+        }
+      },
+      "cv_5fold": {
+        "CSP_LDA": {
+          "accuracy": 0.5071428571428571,
+          "precision_macro": 0.5071845634522397,
+          "recall_macro": 0.5071428571428571,
+          "f1_macro": 0.5064265600872013,
+          "per_class": {
+            "Left Hand": {
+              "precision": 0.5066371681415929,
+              "recall": 0.5452380952380952,
+              "f1_score": 0.5252293577981652,
+              "support": 420
+            },
+            "Right Hand": {
+              "precision": 0.5077319587628866,
+              "recall": 0.46904761904761905,
+              "f1_score": 0.4876237623762376,
+              "support": 420
+            }
+          },
+          "confusion_matrix": [
+            [
+              229,
+              191
+            ],
+            [
+              223,
+              197
+            ]
+          ],
+          "classification_report": {
+            "Left Hand": {
+              "precision": 0.5066371681415929,
+              "recall": 0.5452380952380952,
+              "f1-score": 0.5252293577981652,
+              "support": 420.0
+            },
+            "Right Hand": {
+              "precision": 0.5077319587628866,
+              "recall": 0.46904761904761905,
+              "f1-score": 0.4876237623762376,
+              "support": 420.0
+            },
+            "accuracy": 0.5071428571428571,
+            "macro avg": {
+              "precision": 0.5071845634522397,
+              "recall": 0.5071428571428571,
+              "f1-score": 0.5064265600872013,
+              "support": 840.0
+            },
+            "weighted avg": {
+              "precision": 0.5071845634522397,
+              "recall": 0.5071428571428571,
+              "f1-score": 0.5064265600872014,
+              "support": 840.0
+            }
+          },
+          "mean_fold_accuracy": 0.5071428571428571,
+          "std_fold_accuracy": 0.042383293140280706,
+          "fold_accuracies": [
+            0.5595238095238095,
+            0.47023809523809523,
+            0.4642857142857143,
+            0.5,
+            0.5416666666666666
+          ],
+          "n_channels_per_fold": [
+            27,
+            27,
+            27,
+            27,
+            27
+          ]
+        },
+        "CSP_Ridge": {
+          "accuracy": 0.5059523809523809,
+          "precision_macro": 0.5059702850384658,
+          "recall_macro": 0.5059523809523809,
+          "f1_macro": 0.505581707374151,
+          "per_class": {
+            "Left Hand": {
+              "precision": 0.5056433408577878,
+              "recall": 0.5333333333333333,
+              "f1_score": 0.5191193511008111,
+              "support": 420
+            },
+            "Right Hand": {
+              "precision": 0.5062972292191436,
+              "recall": 0.4785714285714286,
+              "f1_score": 0.4920440636474908,
+              "support": 420
+            }
+          },
+          "confusion_matrix": [
+            [
+              224,
+              196
+            ],
+            [
+              219,
+              201
+            ]
+          ],
+          "classification_report": {
+            "Left Hand": {
+              "precision": 0.5056433408577878,
+              "recall": 0.5333333333333333,
+              "f1-score": 0.5191193511008111,
+              "support": 420.0
+            },
+            "Right Hand": {
+              "precision": 0.5062972292191436,
+              "recall": 0.4785714285714286,
+              "f1-score": 0.4920440636474908,
+              "support": 420.0
+            },
+            "accuracy": 0.5059523809523809,
+            "macro avg": {
+              "precision": 0.5059702850384658,
+              "recall": 0.5059523809523809,
+              "f1-score": 0.505581707374151,
+              "support": 840.0
+            },
+            "weighted avg": {
+              "precision": 0.5059702850384658,
+              "recall": 0.5059523809523809,
+              "f1-score": 0.505581707374151,
+              "support": 840.0
+            }
+          },
+          "mean_fold_accuracy": 0.5059523809523809,
+          "std_fold_accuracy": 0.04271636932859324,
+          "fold_accuracies": [
+            0.5535714285714286,
+            0.4583333333333333,
+            0.4642857142857143,
+            0.5178571428571429,
+            0.5357142857142857
+          ],
+          "n_channels_per_fold": [
+            27,
+            27,
+            27,
+            27,
+            27
+          ]
+        },
+        "CSP_LogReg": {
+          "accuracy": 0.5059523809523809,
+          "precision_macro": 0.5059702850384658,
+          "recall_macro": 0.5059523809523809,
+          "f1_macro": 0.505581707374151,
+          "per_class": {
+            "Left Hand": {
+              "precision": 0.5056433408577878,
+              "recall": 0.5333333333333333,
+              "f1_score": 0.5191193511008111,
+              "support": 420
+            },
+            "Right Hand": {
+              "precision": 0.5062972292191436,
+              "recall": 0.4785714285714286,
+              "f1_score": 0.4920440636474908,
+              "support": 420
+            }
+          },
+          "confusion_matrix": [
+            [
+              224,
+              196
+            ],
+            [
+              219,
+              201
+            ]
+          ],
+          "classification_report": {
+            "Left Hand": {
+              "precision": 0.5056433408577878,
+              "recall": 0.5333333333333333,
+              "f1-score": 0.5191193511008111,
+              "support": 420.0
+            },
+            "Right Hand": {
+              "precision": 0.5062972292191436,
+              "recall": 0.4785714285714286,
+              "f1-score": 0.4920440636474908,
+              "support": 420.0
+            },
+            "accuracy": 0.5059523809523809,
+            "macro avg": {
+              "precision": 0.5059702850384658,
+              "recall": 0.5059523809523809,
+              "f1-score": 0.505581707374151,
+              "support": 840.0
+            },
+            "weighted avg": {
+              "precision": 0.5059702850384658,
+              "recall": 0.5059523809523809,
+              "f1-score": 0.505581707374151,
+              "support": 840.0
+            }
+          },
+          "mean_fold_accuracy": 0.5059523809523809,
+          "std_fold_accuracy": 0.04229961429628541,
+          "fold_accuracies": [
+            0.5476190476190477,
+            0.4583333333333333,
+            0.4642857142857143,
+            0.5178571428571429,
+            0.5416666666666666
+          ],
+          "n_channels_per_fold": [
+            27,
+            27,
+            27,
+            27,
+            27
+          ]
+        },
+        "CSP_SVM": {
+          "accuracy": 0.5035714285714286,
+          "precision_macro": 0.504085629608493,
+          "recall_macro": 0.5035714285714286,
+          "f1_macro": 0.48744437729642565,
+          "per_class": {
+            "Left Hand": {
+              "precision": 0.5026362038664324,
+              "recall": 0.680952380952381,
+              "f1_score": 0.5783619817997978,
+              "support": 420
+            },
+            "Right Hand": {
+              "precision": 0.5055350553505535,
+              "recall": 0.3261904761904762,
+              "f1_score": 0.39652677279305354,
+              "support": 420
+            }
+          },
+          "confusion_matrix": [
+            [
+              286,
+              134
+            ],
+            [
+              283,
+              137
+            ]
+          ],
+          "classification_report": {
+            "Left Hand": {
+              "precision": 0.5026362038664324,
+              "recall": 0.680952380952381,
+              "f1-score": 0.5783619817997978,
+              "support": 420.0
+            },
+            "Right Hand": {
+              "precision": 0.5055350553505535,
+              "recall": 0.3261904761904762,
+              "f1-score": 0.39652677279305354,
+              "support": 420.0
+            },
+            "accuracy": 0.5035714285714286,
+            "macro avg": {
+              "precision": 0.504085629608493,
+              "recall": 0.5035714285714286,
+              "f1-score": 0.48744437729642565,
+              "support": 840.0
+            },
+            "weighted avg": {
+              "precision": 0.504085629608493,
+              "recall": 0.5035714285714286,
+              "f1-score": 0.48744437729642565,
+              "support": 840.0
+            }
+          },
+          "mean_fold_accuracy": 0.5035714285714287,
+          "std_fold_accuracy": 0.03536535899407846,
+          "fold_accuracies": [
+            0.5238095238095238,
+            0.48214285714285715,
+            0.4642857142857143,
+            0.49404761904761907,
+            0.5535714285714286
+          ],
+          "n_channels_per_fold": [
+            27,
+            27,
+            27,
+            27,
+            27
+          ]
+        },
+        "FBCSP_LDA": {
+          "accuracy": 0.5071428571428571,
+          "precision_macro": 0.5071590909090908,
+          "recall_macro": 0.5071428571428571,
+          "f1_macro": 0.5068633011911514,
+          "per_class": {
+            "Left Hand": {
+              "precision": 0.5068181818181818,
+              "recall": 0.530952380952381,
+              "f1_score": 0.5186046511627908,
+              "support": 420
+            },
+            "Right Hand": {
+              "precision": 0.5075,
+              "recall": 0.48333333333333334,
+              "f1_score": 0.4951219512195122,
+              "support": 420
+            }
+          },
+          "confusion_matrix": [
+            [
+              223,
+              197
+            ],
+            [
+              217,
+              203
+            ]
+          ],
+          "classification_report": {
+            "Left Hand": {
+              "precision": 0.5068181818181818,
+              "recall": 0.530952380952381,
+              "f1-score": 0.5186046511627908,
+              "support": 420.0
+            },
+            "Right Hand": {
+              "precision": 0.5075,
+              "recall": 0.48333333333333334,
+              "f1-score": 0.4951219512195122,
+              "support": 420.0
+            },
+            "accuracy": 0.5071428571428571,
+            "macro avg": {
+              "precision": 0.5071590909090908,
+              "recall": 0.5071428571428571,
+              "f1-score": 0.5068633011911514,
+              "support": 840.0
+            },
+            "weighted avg": {
+              "precision": 0.507159090909091,
+              "recall": 0.5071428571428571,
+              "f1-score": 0.5068633011911514,
+              "support": 840.0
+            }
+          },
+          "mean_fold_accuracy": 0.5071428571428571,
+          "std_fold_accuracy": 0.03979646345344472,
+          "fold_accuracies": [
+            0.5535714285714286,
+            0.4523809523809524,
+            0.5238095238095238,
+            0.48214285714285715,
+            0.5238095238095238
+          ],
+          "n_channels_per_fold": [
+            27,
+            27,
+            27,
+            27,
+            27
+          ]
+        }
+      },
+      "loso_session_grouped": {
+        "CSP_LDA": {
+          "accuracy": 0.4880952380952381,
+          "precision_macro": 0.48809280805606586,
+          "recall_macro": 0.48809523809523814,
+          "f1_macro": 0.48806911917274687,
+          "per_class": {
+            "Left Hand": {
+              "precision": 0.48792270531400966,
+              "recall": 0.48095238095238096,
+              "f1_score": 0.4844124700239808,
+              "support": 420
+            },
+            "Right Hand": {
+              "precision": 0.48826291079812206,
+              "recall": 0.49523809523809526,
+              "f1_score": 0.491725768321513,
+              "support": 420
+            }
+          },
+          "confusion_matrix": [
+            [
+              202,
+              218
+            ],
+            [
+              212,
+              208
+            ]
+          ],
+          "classification_report": {
+            "Left Hand": {
+              "precision": 0.48792270531400966,
+              "recall": 0.48095238095238096,
+              "f1-score": 0.4844124700239808,
+              "support": 420.0
+            },
+            "Right Hand": {
+              "precision": 0.48826291079812206,
+              "recall": 0.49523809523809526,
+              "f1-score": 0.491725768321513,
+              "support": 420.0
+            },
+            "accuracy": 0.4880952380952381,
+            "macro avg": {
+              "precision": 0.48809280805606586,
+              "recall": 0.48809523809523814,
+              "f1-score": 0.48806911917274687,
+              "support": 840.0
+            },
+            "weighted avg": {
+              "precision": 0.48809280805606586,
+              "recall": 0.4880952380952381,
+              "f1-score": 0.48806911917274687,
+              "support": 840.0
+            }
+          },
+          "mean_fold_accuracy": 0.4880952380952381,
+          "std_fold_accuracy": 0.019158901118370323,
+          "fold_accuracies": [
+            0.48333333333333334,
+            0.49166666666666664,
+            0.48333333333333334,
+            0.45,
+            0.5,
+            0.5,
+            0.5083333333333333
+          ],
+          "per_session_accuracy": {
+            "A4_20190605": 0.48333333333333334,
+            "A4_20190606": 0.49166666666666664,
+            "A4_20190610": 0.48333333333333334,
+            "A4_20190611": 0.45,
+            "A4_20190612": 0.5,
+            "A4_20190613": 0.5,
+            "A4_20190614": 0.5083333333333333
+          },
+          "n_channels_per_fold": [
+            27,
+            27,
+            27,
+            27,
+            27,
+            27,
+            27
+          ]
+        },
+        "CSP_Ridge": {
+          "accuracy": 0.49523809523809526,
+          "precision_macro": 0.49523809523809526,
+          "recall_macro": 0.49523809523809526,
+          "f1_macro": 0.49523809523809526,
+          "per_class": {
+            "Left Hand": {
+              "precision": 0.49523809523809526,
+              "recall": 0.49523809523809526,
+              "f1_score": 0.49523809523809526,
+              "support": 420
+            },
+            "Right Hand": {
+              "precision": 0.49523809523809526,
+              "recall": 0.49523809523809526,
+              "f1_score": 0.49523809523809526,
+              "support": 420
+            }
+          },
+          "confusion_matrix": [
+            [
+              208,
+              212
+            ],
+            [
+              212,
+              208
+            ]
+          ],
+          "classification_report": {
+            "Left Hand": {
+              "precision": 0.49523809523809526,
+              "recall": 0.49523809523809526,
+              "f1-score": 0.49523809523809526,
+              "support": 420.0
+            },
+            "Right Hand": {
+              "precision": 0.49523809523809526,
+              "recall": 0.49523809523809526,
+              "f1-score": 0.49523809523809526,
+              "support": 420.0
+            },
+            "accuracy": 0.49523809523809526,
+            "macro avg": {
+              "precision": 0.49523809523809526,
+              "recall": 0.49523809523809526,
+              "f1-score": 0.49523809523809526,
+              "support": 840.0
+            },
+            "weighted avg": {
+              "precision": 0.49523809523809526,
+              "recall": 0.49523809523809526,
+              "f1-score": 0.49523809523809526,
+              "support": 840.0
+            }
+          },
+          "mean_fold_accuracy": 0.49523809523809526,
+          "std_fold_accuracy": 0.026726124191242456,
+          "fold_accuracies": [
+            0.525,
+            0.49166666666666664,
+            0.49166666666666664,
+            0.44166666666666665,
+            0.5,
+            0.5,
+            0.5166666666666667
+          ],
+          "per_session_accuracy": {
+            "A4_20190605": 0.525,
+            "A4_20190606": 0.49166666666666664,
+            "A4_20190610": 0.49166666666666664,
+            "A4_20190611": 0.44166666666666665,
+            "A4_20190612": 0.5,
+            "A4_20190613": 0.5,
+            "A4_20190614": 0.5166666666666667
+          },
+          "n_channels_per_fold": [
+            27,
+            27,
+            27,
+            27,
+            27,
+            27,
+            27
+          ]
+        },
+        "CSP_LogReg": {
+          "accuracy": 0.48928571428571427,
+          "precision_macro": 0.4892827372682888,
+          "recall_macro": 0.4892857142857143,
+          "f1_macro": 0.4892502455527665,
+          "per_class": {
+            "Left Hand": {
+              "precision": 0.4891041162227603,
+              "recall": 0.48095238095238096,
+              "f1_score": 0.4849939975990396,
+              "support": 420
+            },
+            "Right Hand": {
+              "precision": 0.4894613583138173,
+              "recall": 0.4976190476190476,
+              "f1_score": 0.4935064935064935,
+              "support": 420
+            }
+          },
+          "confusion_matrix": [
+            [
+              202,
+              218
+            ],
+            [
+              211,
+              209
+            ]
+          ],
+          "classification_report": {
+            "Left Hand": {
+              "precision": 0.4891041162227603,
+              "recall": 0.48095238095238096,
+              "f1-score": 0.4849939975990396,
+              "support": 420.0
+            },
+            "Right Hand": {
+              "precision": 0.4894613583138173,
+              "recall": 0.4976190476190476,
+              "f1-score": 0.4935064935064935,
+              "support": 420.0
+            },
+            "accuracy": 0.48928571428571427,
+            "macro avg": {
+              "precision": 0.4892827372682888,
+              "recall": 0.4892857142857143,
+              "f1-score": 0.4892502455527665,
+              "support": 840.0
+            },
+            "weighted avg": {
+              "precision": 0.48928273726828875,
+              "recall": 0.48928571428571427,
+              "f1-score": 0.4892502455527665,
+              "support": 840.0
+            }
+          },
+          "mean_fold_accuracy": 0.48928571428571427,
+          "std_fold_accuracy": 0.023429507014484954,
+          "fold_accuracies": [
+            0.49166666666666664,
+            0.49166666666666664,
+            0.48333333333333334,
+            0.44166666666666665,
+            0.5,
+            0.5,
+            0.5166666666666667
+          ],
+          "per_session_accuracy": {
+            "A4_20190605": 0.49166666666666664,
+            "A4_20190606": 0.49166666666666664,
+            "A4_20190610": 0.48333333333333334,
+            "A4_20190611": 0.44166666666666665,
+            "A4_20190612": 0.5,
+            "A4_20190613": 0.5,
+            "A4_20190614": 0.5166666666666667
+          },
+          "n_channels_per_fold": [
+            27,
+            27,
+            27,
+            27,
+            27,
+            27,
+            27
+          ]
+        },
+        "CSP_SVM": {
+          "accuracy": 0.49166666666666664,
+          "precision_macro": 0.4915864903072934,
+          "recall_macro": 0.49166666666666664,
+          "f1_macro": 0.4904527367495408,
+          "per_class": {
+            "Left Hand": {
+              "precision": 0.4924078091106291,
+              "recall": 0.5404761904761904,
+              "f1_score": 0.5153234960272418,
+              "support": 420
+            },
+            "Right Hand": {
+              "precision": 0.49076517150395776,
+              "recall": 0.44285714285714284,
+              "f1_score": 0.4655819774718398,
+              "support": 420
+            }
+          },
+          "confusion_matrix": [
+            [
+              227,
+              193
+            ],
+            [
+              234,
+              186
+            ]
+          ],
+          "classification_report": {
+            "Left Hand": {
+              "precision": 0.4924078091106291,
+              "recall": 0.5404761904761904,
+              "f1-score": 0.5153234960272418,
+              "support": 420.0
+            },
+            "Right Hand": {
+              "precision": 0.49076517150395776,
+              "recall": 0.44285714285714284,
+              "f1-score": 0.4655819774718398,
+              "support": 420.0
+            },
+            "accuracy": 0.49166666666666664,
+            "macro avg": {
+              "precision": 0.4915864903072934,
+              "recall": 0.49166666666666664,
+              "f1-score": 0.4904527367495408,
+              "support": 840.0
+            },
+            "weighted avg": {
+              "precision": 0.4915864903072934,
+              "recall": 0.49166666666666664,
+              "f1-score": 0.4904527367495408,
+              "support": 840.0
+            }
+          },
+          "mean_fold_accuracy": 0.49166666666666664,
+          "std_fold_accuracy": 0.04564354645876385,
+          "fold_accuracies": [
+            0.525,
+            0.5166666666666667,
+            0.49166666666666664,
+            0.39166666666666666,
+            0.5,
+            0.5,
+            0.5166666666666667
+          ],
+          "per_session_accuracy": {
+            "A4_20190605": 0.525,
+            "A4_20190606": 0.5166666666666667,
+            "A4_20190610": 0.49166666666666664,
+            "A4_20190611": 0.39166666666666666,
+            "A4_20190612": 0.5,
+            "A4_20190613": 0.5,
+            "A4_20190614": 0.5166666666666667
+          },
+          "n_channels_per_fold": [
+            27,
+            27,
+            27,
+            27,
+            27,
+            27,
+            27
+          ]
+        },
+        "FBCSP_LDA": {
+          "accuracy": 0.5202380952380953,
+          "precision_macro": 0.5202473925101663,
+          "recall_macro": 0.5202380952380952,
+          "f1_macro": 0.5201830142065629,
+          "per_class": {
+            "Left Hand": {
+              "precision": 0.5198135198135199,
+              "recall": 0.530952380952381,
+              "f1_score": 0.525323910482921,
+              "support": 420
+            },
+            "Right Hand": {
+              "precision": 0.5206812652068127,
+              "recall": 0.5095238095238095,
+              "f1_score": 0.5150421179302046,
+              "support": 420
+            }
+          },
+          "confusion_matrix": [
+            [
+              223,
+              197
+            ],
+            [
+              206,
+              214
+            ]
+          ],
+          "classification_report": {
+            "Left Hand": {
+              "precision": 0.5198135198135199,
+              "recall": 0.530952380952381,
+              "f1-score": 0.525323910482921,
+              "support": 420.0
+            },
+            "Right Hand": {
+              "precision": 0.5206812652068127,
+              "recall": 0.5095238095238095,
+              "f1-score": 0.5150421179302046,
+              "support": 420.0
+            },
+            "accuracy": 0.5202380952380953,
+            "macro avg": {
+              "precision": 0.5202473925101663,
+              "recall": 0.5202380952380952,
+              "f1-score": 0.5201830142065629,
+              "support": 840.0
+            },
+            "weighted avg": {
+              "precision": 0.5202473925101663,
+              "recall": 0.5202380952380953,
+              "f1-score": 0.5201830142065628,
+              "support": 840.0
+            }
+          },
+          "mean_fold_accuracy": 0.5202380952380953,
+          "std_fold_accuracy": 0.03933978962347215,
+          "fold_accuracies": [
+            0.5583333333333333,
+            0.5166666666666667,
+            0.5333333333333333,
+            0.4583333333333333,
+            0.5,
+            0.5,
+            0.575
+          ],
+          "per_session_accuracy": {
+            "A4_20190605": 0.5583333333333333,
+            "A4_20190606": 0.5166666666666667,
+            "A4_20190610": 0.5333333333333333,
+            "A4_20190611": 0.4583333333333333,
+            "A4_20190612": 0.5,
+            "A4_20190613": 0.5,
+            "A4_20190614": 0.575
+          },
+          "n_channels_per_fold": [
+            27,
+            27,
+            27,
+            27,
+            27,
+            27,
+            27
+          ]
+        }
+      },
+      "cross_session": {
+        "CSP_LDA": {
+          "accuracy": 0.49583333333333335,
+          "precision_macro": 0.47113997113997114,
+          "recall_macro": 0.49583333333333335,
+          "f1_macro": 0.35864307957331215,
+          "per_class": {
+            "Left Hand": {
+              "precision": 0.4444444444444444,
+              "recall": 0.03333333333333333,
+              "f1_score": 0.06201550387596899,
+              "support": 120
+            },
+            "Right Hand": {
+              "precision": 0.49783549783549785,
+              "recall": 0.9583333333333334,
+              "f1_score": 0.6552706552706553,
+              "support": 120
+            }
+          },
+          "confusion_matrix": [
+            [
+              4,
+              116
+            ],
+            [
+              5,
+              115
+            ]
+          ],
+          "classification_report": {
+            "Left Hand": {
+              "precision": 0.4444444444444444,
+              "recall": 0.03333333333333333,
+              "f1-score": 0.06201550387596899,
+              "support": 120.0
+            },
+            "Right Hand": {
+              "precision": 0.49783549783549785,
+              "recall": 0.9583333333333334,
+              "f1-score": 0.6552706552706553,
+              "support": 120.0
+            },
+            "accuracy": 0.49583333333333335,
+            "macro avg": {
+              "precision": 0.47113997113997114,
+              "recall": 0.49583333333333335,
+              "f1-score": 0.35864307957331215,
+              "support": 240.0
+            },
+            "weighted avg": {
+              "precision": 0.47113997113997114,
+              "recall": 0.49583333333333335,
+              "f1-score": 0.35864307957331215,
+              "support": 240.0
+            }
+          },
+          "train_sessions": [
+            "A4_20190605",
+            "A4_20190606",
+            "A4_20190610",
+            "A4_20190611",
+            "A4_20190612"
+          ],
+          "test_sessions": [
+            "A4_20190613",
+            "A4_20190614"
+          ],
+          "train_trials": 600,
+          "test_trials": 240,
+          "n_good_channels": 27,
+          "good_channels": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            23,
+            24,
+            25,
+            26,
+            27
+          ],
+          "bad_channels": [
+            22,
+            28
+          ]
+        },
+        "CSP_Ridge": {
+          "accuracy": 0.49583333333333335,
+          "precision_macro": 0.47113997113997114,
+          "recall_macro": 0.49583333333333335,
+          "f1_macro": 0.35864307957331215,
+          "per_class": {
+            "Left Hand": {
+              "precision": 0.4444444444444444,
+              "recall": 0.03333333333333333,
+              "f1_score": 0.06201550387596899,
+              "support": 120
+            },
+            "Right Hand": {
+              "precision": 0.49783549783549785,
+              "recall": 0.9583333333333334,
+              "f1_score": 0.6552706552706553,
+              "support": 120
+            }
+          },
+          "confusion_matrix": [
+            [
+              4,
+              116
+            ],
+            [
+              5,
+              115
+            ]
+          ],
+          "classification_report": {
+            "Left Hand": {
+              "precision": 0.4444444444444444,
+              "recall": 0.03333333333333333,
+              "f1-score": 0.06201550387596899,
+              "support": 120.0
+            },
+            "Right Hand": {
+              "precision": 0.49783549783549785,
+              "recall": 0.9583333333333334,
+              "f1-score": 0.6552706552706553,
+              "support": 120.0
+            },
+            "accuracy": 0.49583333333333335,
+            "macro avg": {
+              "precision": 0.47113997113997114,
+              "recall": 0.49583333333333335,
+              "f1-score": 0.35864307957331215,
+              "support": 240.0
+            },
+            "weighted avg": {
+              "precision": 0.47113997113997114,
+              "recall": 0.49583333333333335,
+              "f1-score": 0.35864307957331215,
+              "support": 240.0
+            }
+          },
+          "train_sessions": [
+            "A4_20190605",
+            "A4_20190606",
+            "A4_20190610",
+            "A4_20190611",
+            "A4_20190612"
+          ],
+          "test_sessions": [
+            "A4_20190613",
+            "A4_20190614"
+          ],
+          "train_trials": 600,
+          "test_trials": 240,
+          "n_good_channels": 27,
+          "good_channels": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            23,
+            24,
+            25,
+            26,
+            27
+          ],
+          "bad_channels": [
+            22,
+            28
+          ]
+        },
+        "CSP_LogReg": {
+          "accuracy": 0.49583333333333335,
+          "precision_macro": 0.47113997113997114,
+          "recall_macro": 0.49583333333333335,
+          "f1_macro": 0.35864307957331215,
+          "per_class": {
+            "Left Hand": {
+              "precision": 0.4444444444444444,
+              "recall": 0.03333333333333333,
+              "f1_score": 0.06201550387596899,
+              "support": 120
+            },
+            "Right Hand": {
+              "precision": 0.49783549783549785,
+              "recall": 0.9583333333333334,
+              "f1_score": 0.6552706552706553,
+              "support": 120
+            }
+          },
+          "confusion_matrix": [
+            [
+              4,
+              116
+            ],
+            [
+              5,
+              115
+            ]
+          ],
+          "classification_report": {
+            "Left Hand": {
+              "precision": 0.4444444444444444,
+              "recall": 0.03333333333333333,
+              "f1-score": 0.06201550387596899,
+              "support": 120.0
+            },
+            "Right Hand": {
+              "precision": 0.49783549783549785,
+              "recall": 0.9583333333333334,
+              "f1-score": 0.6552706552706553,
+              "support": 120.0
+            },
+            "accuracy": 0.49583333333333335,
+            "macro avg": {
+              "precision": 0.47113997113997114,
+              "recall": 0.49583333333333335,
+              "f1-score": 0.35864307957331215,
+              "support": 240.0
+            },
+            "weighted avg": {
+              "precision": 0.47113997113997114,
+              "recall": 0.49583333333333335,
+              "f1-score": 0.35864307957331215,
+              "support": 240.0
+            }
+          },
+          "train_sessions": [
+            "A4_20190605",
+            "A4_20190606",
+            "A4_20190610",
+            "A4_20190611",
+            "A4_20190612"
+          ],
+          "test_sessions": [
+            "A4_20190613",
+            "A4_20190614"
+          ],
+          "train_trials": 600,
+          "test_trials": 240,
+          "n_good_channels": 27,
+          "good_channels": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            23,
+            24,
+            25,
+            26,
+            27
+          ],
+          "bad_channels": [
+            22,
+            28
+          ]
+        },
+        "CSP_SVM": {
+          "accuracy": 0.5,
+          "precision_macro": 0.5,
+          "recall_macro": 0.5,
+          "f1_macro": 0.34758970641536785,
+          "per_class": {
+            "Left Hand": {
+              "precision": 0.5,
+              "recall": 0.016666666666666666,
+              "f1_score": 0.03225806451612903,
+              "support": 120
+            },
+            "Right Hand": {
+              "precision": 0.5,
+              "recall": 0.9833333333333333,
+              "f1_score": 0.6629213483146067,
+              "support": 120
+            }
+          },
+          "confusion_matrix": [
+            [
+              2,
+              118
+            ],
+            [
+              2,
+              118
+            ]
+          ],
+          "classification_report": {
+            "Left Hand": {
+              "precision": 0.5,
+              "recall": 0.016666666666666666,
+              "f1-score": 0.03225806451612903,
+              "support": 120.0
+            },
+            "Right Hand": {
+              "precision": 0.5,
+              "recall": 0.9833333333333333,
+              "f1-score": 0.6629213483146067,
+              "support": 120.0
+            },
+            "accuracy": 0.5,
+            "macro avg": {
+              "precision": 0.5,
+              "recall": 0.5,
+              "f1-score": 0.34758970641536785,
+              "support": 240.0
+            },
+            "weighted avg": {
+              "precision": 0.5,
+              "recall": 0.5,
+              "f1-score": 0.3475897064153679,
+              "support": 240.0
+            }
+          },
+          "train_sessions": [
+            "A4_20190605",
+            "A4_20190606",
+            "A4_20190610",
+            "A4_20190611",
+            "A4_20190612"
+          ],
+          "test_sessions": [
+            "A4_20190613",
+            "A4_20190614"
+          ],
+          "train_trials": 600,
+          "test_trials": 240,
+          "n_good_channels": 27,
+          "good_channels": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            23,
+            24,
+            25,
+            26,
+            27
+          ],
+          "bad_channels": [
+            22,
+            28
+          ]
+        },
+        "FBCSP_LDA": {
+          "accuracy": 0.5041666666666667,
+          "precision_macro": 0.5367872470876762,
+          "recall_macro": 0.5041666666666667,
+          "f1_macro": 0.3629408221989249,
+          "per_class": {
+            "Left Hand": {
+              "precision": 0.5714285714285714,
+              "recall": 0.03333333333333333,
+              "f1_score": 0.06299212598425197,
+              "support": 120
+            },
+            "Right Hand": {
+              "precision": 0.5021459227467812,
+              "recall": 0.975,
+              "f1_score": 0.6628895184135978,
+              "support": 120
+            }
+          },
+          "confusion_matrix": [
+            [
+              4,
+              116
+            ],
+            [
+              3,
+              117
+            ]
+          ],
+          "classification_report": {
+            "Left Hand": {
+              "precision": 0.5714285714285714,
+              "recall": 0.03333333333333333,
+              "f1-score": 0.06299212598425197,
+              "support": 120.0
+            },
+            "Right Hand": {
+              "precision": 0.5021459227467812,
+              "recall": 0.975,
+              "f1-score": 0.6628895184135978,
+              "support": 120.0
+            },
+            "accuracy": 0.5041666666666667,
+            "macro avg": {
+              "precision": 0.5367872470876762,
+              "recall": 0.5041666666666667,
+              "f1-score": 0.3629408221989249,
+              "support": 240.0
+            },
+            "weighted avg": {
+              "precision": 0.5367872470876763,
+              "recall": 0.5041666666666667,
+              "f1-score": 0.3629408221989249,
+              "support": 240.0
+            }
+          },
+          "train_sessions": [
+            "A4_20190605",
+            "A4_20190606",
+            "A4_20190610",
+            "A4_20190611",
+            "A4_20190612"
+          ],
+          "test_sessions": [
+            "A4_20190613",
+            "A4_20190614"
+          ],
+          "train_trials": 600,
+          "test_trials": 240,
+          "n_good_channels": 27,
+          "good_channels": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            23,
+            24,
+            25,
+            26,
+            27
+          ],
+          "bad_channels": [
+            22,
+            28
+          ]
+        }
+      },
+      "saved_models": {
+        "csp_lda_cross_session": "A4_csp_lda_cross_session.joblib",
+        "csp_lda_full": "A4_csp_lda_full.joblib",
+        "fbcsp_lda_full": "A4_fbcsp_lda_full.joblib"
+      }
+    }
+  },
+  "cross_subject_summary": {
+    "cv_5fold": {
+      "CSP_LDA": {
+        "mean_accuracy": 0.6711970092915215,
+        "std_accuracy_sample": 0.18117274895109367,
+        "std_accuracy_pop": 0.15690020306510763,
+        "mean_precision": 0.6714931684181671,
+        "mean_recall": 0.6711970092915215,
+        "mean_f1": 0.6708938553533877,
+        "best_subject": "A3",
+        "best_accuracy": 0.9060975609756098,
+        "worst_subject": "A4",
+        "worst_accuracy": 0.5071428571428571,
+        "per_subject_accuracy": {
+          "A1": 0.5525,
+          "A2": 0.719047619047619,
+          "A3": 0.9060975609756098,
+          "A4": 0.5071428571428571
+        }
+      },
+      "CSP_Ridge": {
+        "mean_accuracy": 0.6702816492450638,
+        "std_accuracy_sample": 0.18250205784298726,
+        "std_accuracy_pop": 0.158051418334964,
+        "mean_precision": 0.6705728242945971,
+        "mean_recall": 0.6702816492450638,
+        "mean_f1": 0.6700677559069088,
+        "best_subject": "A3",
+        "best_accuracy": 0.9073170731707317,
+        "worst_subject": "A4",
+        "worst_accuracy": 0.5059523809523809,
+        "per_subject_accuracy": {
+          "A1": 0.55,
+          "A2": 0.7178571428571429,
+          "A3": 0.9073170731707317,
+          "A4": 0.5059523809523809
+        }
+      },
+      "CSP_LogReg": {
+        "mean_accuracy": 0.6720670005807201,
+        "std_accuracy_sample": 0.18436787954148065,
+        "std_accuracy_pop": 0.15966726732479153,
+        "mean_precision": 0.6721893425687535,
+        "mean_recall": 0.6720670005807201,
+        "mean_f1": 0.6718761505289823,
+        "best_subject": "A3",
+        "best_accuracy": 0.9097560975609756,
+        "worst_subject": "A4",
+        "worst_accuracy": 0.5059523809523809,
+        "per_subject_accuracy": {
+          "A1": 0.54875,
+          "A2": 0.7238095238095238,
+          "A3": 0.9097560975609756,
+          "A4": 0.5059523809523809
+        }
+      },
+      "CSP_SVM": {
+        "mean_accuracy": 0.6693445121951219,
+        "std_accuracy_sample": 0.18304425374648123,
+        "std_accuracy_pop": 0.15852097376121765,
+        "mean_precision": 0.67004604999347,
+        "mean_recall": 0.6693445121951219,
+        "mean_f1": 0.6649982146030061,
+        "best_subject": "A3",
+        "best_accuracy": 0.9048780487804878,
+        "worst_subject": "A4",
+        "worst_accuracy": 0.5035714285714286,
+        "per_subject_accuracy": {
+          "A1": 0.5475,
+          "A2": 0.7214285714285714,
+          "A3": 0.9048780487804878,
+          "A4": 0.5035714285714286
+        }
+      },
+      "FBCSP_LDA": {
+        "mean_accuracy": 0.6700210511033682,
+        "std_accuracy_sample": 0.18164471625978373,
+        "std_accuracy_pop": 0.157308938744189,
+        "mean_precision": 0.6703061066664195,
+        "mean_recall": 0.6700210511033682,
+        "mean_f1": 0.6697796489099574,
+        "best_subject": "A3",
+        "best_accuracy": 0.9085365853658537,
+        "worst_subject": "A4",
+        "worst_accuracy": 0.5071428571428571,
+        "per_subject_accuracy": {
+          "A1": 0.5525,
+          "A2": 0.7119047619047619,
+          "A3": 0.9085365853658537,
+          "A4": 0.5071428571428571
+        }
+      }
+    },
+    "loso_session_grouped": {
+      "CSP_LDA": {
+        "mean_accuracy": 0.6451738530778165,
+        "std_accuracy_sample": 0.1545605629425549,
+        "std_accuracy_pop": 0.13385337393147625,
+        "mean_precision": 0.6462866656491855,
+        "mean_recall": 0.6451738530778165,
+        "mean_f1": 0.6437626753582324,
+        "best_subject": "A3",
+        "best_accuracy": 0.8317073170731707,
+        "worst_subject": "A4",
+        "worst_accuracy": 0.4880952380952381,
+        "per_subject_accuracy": {
+          "A1": 0.55375,
+          "A2": 0.7071428571428572,
+          "A3": 0.8317073170731707,
+          "A4": 0.4880952380952381
+        }
+      },
+      "CSP_Ridge": {
+        "mean_accuracy": 0.6494969512195122,
+        "std_accuracy_sample": 0.14869566106209375,
+        "std_accuracy_pop": 0.1287742199122938,
+        "mean_precision": 0.6508503702537619,
+        "mean_recall": 0.6494969512195122,
+        "mean_f1": 0.6482533669270628,
+        "best_subject": "A3",
+        "best_accuracy": 0.8304878048780487,
+        "worst_subject": "A4",
+        "worst_accuracy": 0.49523809523809526,
+        "per_subject_accuracy": {
+          "A1": 0.5675,
+          "A2": 0.7047619047619048,
+          "A3": 0.8304878048780487,
+          "A4": 0.49523809523809526
+        }
+      },
+      "CSP_LogReg": {
+        "mean_accuracy": 0.6473548199767712,
+        "std_accuracy_sample": 0.14989770296227972,
+        "std_accuracy_pop": 0.12981521873426813,
+        "mean_precision": 0.6490691210655293,
+        "mean_recall": 0.6473548199767712,
+        "mean_f1": 0.6462064354012698,
+        "best_subject": "A3",
+        "best_accuracy": 0.8256097560975609,
+        "worst_subject": "A4",
+        "worst_accuracy": 0.48928571428571427,
+        "per_subject_accuracy": {
+          "A1": 0.565,
+          "A2": 0.7095238095238096,
+          "A3": 0.8256097560975609,
+          "A4": 0.48928571428571427
+        }
+      },
+      "CSP_SVM": {
+        "mean_accuracy": 0.6463585220673636,
+        "std_accuracy_sample": 0.14902453315135303,
+        "std_accuracy_pop": 0.12905903149618797,
+        "mean_precision": 0.6477273727484105,
+        "mean_recall": 0.6463585220673636,
+        "mean_f1": 0.6446429698943557,
+        "best_subject": "A3",
+        "best_accuracy": 0.8207317073170731,
+        "worst_subject": "A4",
+        "worst_accuracy": 0.49166666666666664,
+        "per_subject_accuracy": {
+          "A1": 0.55875,
+          "A2": 0.7142857142857143,
+          "A3": 0.8207317073170731,
+          "A4": 0.49166666666666664
+        }
+      },
+      "FBCSP_LDA": {
+        "mean_accuracy": 0.6463367450638792,
+        "std_accuracy_sample": 0.13486764920446337,
+        "std_accuracy_pop": 0.11679881035975341,
+        "mean_precision": 0.6470112434132247,
+        "mean_recall": 0.6463367450638792,
+        "mean_f1": 0.6459718250965948,
+        "best_subject": "A3",
+        "best_accuracy": 0.8170731707317073,
+        "worst_subject": "A4",
+        "worst_accuracy": 0.5202380952380953,
+        "per_subject_accuracy": {
+          "A1": 0.55875,
+          "A2": 0.6892857142857143,
+          "A3": 0.8170731707317073,
+          "A4": 0.5202380952380953
+        }
+      }
+    },
+    "cross_session": {
+      "CSP_LDA": {
+        "mean_accuracy": 0.6822916666666667,
+        "std_accuracy_sample": 0.20546286386090779,
+        "std_accuracy_pop": 0.1779360596378498,
+        "mean_precision": 0.6840512574298999,
+        "mean_recall": 0.6822916666666667,
+        "mean_f1": 0.6331240155368318,
+        "best_subject": "A3",
+        "best_accuracy": 0.9375,
+        "worst_subject": "A4",
+        "worst_accuracy": 0.49583333333333335,
+        "per_subject_accuracy": {
+          "A1": 0.5375,
+          "A2": 0.7583333333333333,
+          "A3": 0.9375,
+          "A4": 0.49583333333333335
+        }
+      },
+      "CSP_Ridge": {
+        "mean_accuracy": 0.6822916666666667,
+        "std_accuracy_sample": 0.20546286386090779,
+        "std_accuracy_pop": 0.1779360596378498,
+        "mean_precision": 0.6849251269724057,
+        "mean_recall": 0.6822916666666667,
+        "mean_f1": 0.6322756701795897,
+        "best_subject": "A3",
+        "best_accuracy": 0.9375,
+        "worst_subject": "A4",
+        "worst_accuracy": 0.49583333333333335,
+        "per_subject_accuracy": {
+          "A1": 0.5375,
+          "A2": 0.7583333333333333,
+          "A3": 0.9375,
+          "A4": 0.49583333333333335
+        }
+      },
+      "CSP_LogReg": {
+        "mean_accuracy": 0.6833333333333333,
+        "std_accuracy_sample": 0.20752621431913038,
+        "std_accuracy_pop": 0.17972297355158082,
+        "mean_precision": 0.6846344821044767,
+        "mean_recall": 0.6833333333333333,
+        "mean_f1": 0.6335798283476078,
+        "best_subject": "A3",
+        "best_accuracy": 0.9375,
+        "worst_subject": "A4",
+        "worst_accuracy": 0.49583333333333335,
+        "per_subject_accuracy": {
+          "A1": 0.5333333333333333,
+          "A2": 0.7666666666666667,
+          "A3": 0.9375,
+          "A4": 0.49583333333333335
+        }
+      },
+      "CSP_SVM": {
+        "mean_accuracy": 0.6885416666666666,
+        "std_accuracy_sample": 0.20385108830640003,
+        "std_accuracy_pop": 0.17654022106244735,
+        "mean_precision": 0.6938568516715766,
+        "mean_recall": 0.6885416666666666,
+        "mean_f1": 0.6408172787676564,
+        "best_subject": "A3",
+        "best_accuracy": 0.9375,
+        "worst_subject": "A4",
+        "worst_accuracy": 0.5,
+        "per_subject_accuracy": {
+          "A1": 0.5458333333333333,
+          "A2": 0.7708333333333334,
+          "A3": 0.9375,
+          "A4": 0.5
+        }
+      },
+      "FBCSP_LDA": {
+        "mean_accuracy": 0.6739583333333332,
+        "std_accuracy_sample": 0.1973016760924471,
+        "std_accuracy_pop": 0.170868263705308,
+        "mean_precision": 0.6904333999256684,
+        "mean_recall": 0.6739583333333334,
+        "mean_f1": 0.6256275231127663,
+        "best_subject": "A3",
+        "best_accuracy": 0.9291666666666667,
+        "worst_subject": "A4",
+        "worst_accuracy": 0.5041666666666667,
+        "per_subject_accuracy": {
+          "A1": 0.5333333333333333,
+          "A2": 0.7291666666666666,
+          "A3": 0.9291666666666667,
+          "A4": 0.5041666666666667
+        }
+      }
+    }
+  },
+  "processing_time_seconds": 1737.24
+}

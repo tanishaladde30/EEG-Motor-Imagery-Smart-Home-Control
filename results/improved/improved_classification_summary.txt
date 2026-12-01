@@ -1,0 +1,29 @@
+================================================================================
+IMPROVED EEG MOTOR IMAGERY PIPELINE: SYSTEMATIC COMPARISON REPORT
+Recording: NSsignal_2019_06_13_19_16_33.npz | Task: 2-Class Left vs Right Hand
+================================================================================
+
+Experiment                             | 5-Fold Acc   | 5-Fold Std | 50-Fold Repeated  
+------------------------------------------------------------------------------------
+1. Baseline Pipeline                   | 55.0%        | +/-33.2%   | 48.5% +/-22.6%    
+2. Mu Band Tuning (8-14 Hz)            | 40.0%        | +/-12.2%   | 51.5% +/-24.2%    
+3. CSP Model Parsimony (n_comp=2)      | 80.0%        | +/-10.0%   | 56.5% +/-23.4%    
+4. Dead Channel Pruning (Excl Ch 22)   | 85.0%        | +/-12.2%   | 59.5% +/-23.9%    
+5. Regularized Classifier: Ridge       | 85.0%        | +/-12.2%   | 60.0% +/-24.0%    
+6. Regularized Classifier: Logistic Reg | 75.0%        | +/-15.8%   | 53.5% +/-22.9%    
+7. Regularized Classifier: Linear SVM  | 50.0%        | +/-0.0%    | 50.5% +/-17.7%    
+
+================================================================================
+BEST OVERALL CONFIGURATION: Experiment 4 (Dead Channel Pruning + Mu Band Tuning)
+================================================================================
+Description: 27 ch (no Ch 22), Mu 8-14 Hz, n_comp=2, LDA
+5-Fold Overall Accuracy: 85.00%
+Fold Accuracies: [1.0, 0.75, 0.75, 0.75, 1.0]
+Confusion Matrix:
+[[9 1]
+ [2 8]]
+
+Classification Report:
+  Left Hand  -> Precision: 0.82, Recall: 0.90, F1: 0.86
+  Right Hand -> Precision: 0.89, Recall: 0.80, F1: 0.84
+  Accuracy   -> 0.85

@@ -1,0 +1,552 @@
+{
+  "audit_date": "2026-11-20",
+  "data_directory": "C:\\Users\\pshar\\Downloads\\TANISHA MITSar itie\\EEG_Motor_Imagery_Model\\data",
+  "archives_found": [
+    {
+      "name": "A1_A4.zip",
+      "size_mb": 2288.01
+    },
+    {
+      "name": "A5_A8.zip",
+      "size_mb": 2209.46
+    }
+  ],
+  "loose_files_found": [
+    {
+      "name": "NSsignal_2019_06_13_19_16_33.npz",
+      "size_mb": 55.3
+    },
+    {
+      "name": "NSsignal_2019_06_13_19_23_35.npz",
+      "size_mb": 55.3
+    },
+    {
+      "name": "NSsignal_2019_06_13_19_31_30.npz",
+      "size_mb": 55.3
+    },
+    {
+      "name": "NSsignal_2019_06_13_19_39_06.npz",
+      "size_mb": 55.27
+    }
+  ],
+  "nested_zips_found": [
+    {
+      "outer_archive": "A1_A4.zip",
+      "nested_path": "A1/A1_20190613.zip",
+      "size_mb": 72.264,
+      "contained_files": [
+        "A1_20190613/NSsignal_2019_06_13_19_16_33.npz",
+        "A1_20190613/NSsignal_2019_06_13_19_23_35.npz",
+        "A1_20190613/NSsignal_2019_06_13_19_31_30.npz",
+        "A1_20190613/NSsignal_2019_06_13_19_39_06.npz",
+        "A1_20190613/NSsignal_2019_06_13_19_46_21.npz",
+        "A1_20190613/NSsignal_2019_06_13_19_53_30.npz"
+      ],
+      "contained_md5s": {
+        "A1_20190613/NSsignal_2019_06_13_19_16_33.npz": "215dd08d7e800df388e5d823e1285ad2",
+        "A1_20190613/NSsignal_2019_06_13_19_23_35.npz": "b87c893cd4476e18d98177488cdc428b",
+        "A1_20190613/NSsignal_2019_06_13_19_31_30.npz": "8d60a89d9f1d616f14d844f1fcf3aa37",
+        "A1_20190613/NSsignal_2019_06_13_19_39_06.npz": "ada19e9a456c04955ba06882a03552c1",
+        "A1_20190613/NSsignal_2019_06_13_19_46_21.npz": "91a93c513ec1178dec325dfa15eb9414",
+        "A1_20190613/NSsignal_2019_06_13_19_53_30.npz": "2d1feebedbdebd3b43c065c7372820e2"
+      },
+      "matched_existing_recordings": [
+        {
+          "nested_file": "A1_20190613/NSsignal_2019_06_13_19_16_33.npz",
+          "matches": "Archive (A1_A4.zip)::A1/A1_20190613/NSsignal_2019_06_13_19_16_33.npz",
+          "md5": "215dd08d7e800df388e5d823e1285ad2"
+        },
+        {
+          "nested_file": "A1_20190613/NSsignal_2019_06_13_19_23_35.npz",
+          "matches": "Archive (A1_A4.zip)::A1/A1_20190613/NSsignal_2019_06_13_19_23_35.npz",
+          "md5": "b87c893cd4476e18d98177488cdc428b"
+        },
+        {
+          "nested_file": "A1_20190613/NSsignal_2019_06_13_19_31_30.npz",
+          "matches": "Archive (A1_A4.zip)::A1/A1_20190613/NSsignal_2019_06_13_19_31_30.npz",
+          "md5": "8d60a89d9f1d616f14d844f1fcf3aa37"
+        },
+        {
+          "nested_file": "A1_20190613/NSsignal_2019_06_13_19_39_06.npz",
+          "matches": "Archive (A1_A4.zip)::A1/A1_20190613/NSsignal_2019_06_13_19_39_06.npz",
+          "md5": "ada19e9a456c04955ba06882a03552c1"
+        },
+        {
+          "nested_file": "A1_20190613/NSsignal_2019_06_13_19_46_21.npz",
+          "matches": "Archive (A1_A4.zip)::A1/A1_20190613/NSsignal_2019_06_13_19_46_21.npz",
+          "md5": "91a93c513ec1178dec325dfa15eb9414"
+        },
+        {
+          "nested_file": "A1_20190613/NSsignal_2019_06_13_19_53_30.npz",
+          "matches": "Archive (A1_A4.zip)::A1/A1_20190613/NSsignal_2019_06_13_19_53_30.npz",
+          "md5": "2d1feebedbdebd3b43c065c7372820e2"
+        }
+      ],
+      "unique_unmatched_recordings": []
+    },
+    {
+      "outer_archive": "A1_A4.zip",
+      "nested_path": "A1/A1_20190613/NSsignal_2019_06_13_19_16_33.zip",
+      "size_mb": 12.038,
+      "contained_files": [
+        "NSsignal_2019_06_13_19_16_33.npz"
+      ],
+      "contained_md5s": {
+        "NSsignal_2019_06_13_19_16_33.npz": "215dd08d7e800df388e5d823e1285ad2"
+      },
+      "matched_existing_recordings": [
+        {
+          "nested_file": "NSsignal_2019_06_13_19_16_33.npz",
+          "matches": "Archive (A1_A4.zip)::A1/A1_20190613/NSsignal_2019_06_13_19_16_33.npz",
+          "md5": "215dd08d7e800df388e5d823e1285ad2"
+        }
+      ],
+      "unique_unmatched_recordings": []
+    }
+  ],
+  "overall_statistics": {
+    "n_participants": 8,
+    "n_participant_day_groups_found": 55,
+    "n_participant_day_groups_expected": 56,
+    "total_unique_archive_recordings": 327,
+    "total_loose_duplicate_recordings": 4,
+    "total_unique_mi_trials": 13336,
+    "total_left_769": 3336,
+    "total_right_770": 3331,
+    "total_feet_771": 3336,
+    "total_rest_780": 3333,
+    "total_recording_hours": 34.96,
+    "corrupted_files_count": 0,
+    "md5_duplicates_count": 4
+  },
+  "duplicate_pairs": [
+    {
+      "duplicate_location": "Loose in data/::NSsignal_2019_06_13_19_16_33.npz",
+      "original_location": "Archive (A1_A4.zip)::A1/A1_20190613/NSsignal_2019_06_13_19_16_33.npz",
+      "md5": "215dd08d7e800df388e5d823e1285ad2",
+      "filename": "NSsignal_2019_06_13_19_16_33.npz"
+    },
+    {
+      "duplicate_location": "Loose in data/::NSsignal_2019_06_13_19_23_35.npz",
+      "original_location": "Archive (A1_A4.zip)::A1/A1_20190613/NSsignal_2019_06_13_19_23_35.npz",
+      "md5": "b87c893cd4476e18d98177488cdc428b",
+      "filename": "NSsignal_2019_06_13_19_23_35.npz"
+    },
+    {
+      "duplicate_location": "Loose in data/::NSsignal_2019_06_13_19_31_30.npz",
+      "original_location": "Archive (A1_A4.zip)::A1/A1_20190613/NSsignal_2019_06_13_19_31_30.npz",
+      "md5": "8d60a89d9f1d616f14d844f1fcf3aa37",
+      "filename": "NSsignal_2019_06_13_19_31_30.npz"
+    },
+    {
+      "duplicate_location": "Loose in data/::NSsignal_2019_06_13_19_39_06.npz",
+      "original_location": "Archive (A1_A4.zip)::A1/A1_20190613/NSsignal_2019_06_13_19_39_06.npz",
+      "md5": "ada19e9a456c04955ba06882a03552c1",
+      "filename": "NSsignal_2019_06_13_19_39_06.npz"
+    }
+  ],
+  "participant_summary": [
+    {
+      "participant": "A1",
+      "archive": "Archive (A1_A4.zip)",
+      "n_days": 7,
+      "first_date": "2019-06-13",
+      "last_date": "2019-06-20",
+      "calendar_span_days": 8,
+      "strictly_consecutive_calendar_days": false,
+      "inter_day_gaps": "2,1,1,1,1,1",
+      "total_runs": 40,
+      "min_runs_per_day": 5,
+      "max_runs_per_day": 6,
+      "trials_left_769": 400,
+      "trials_right_770": 400,
+      "trials_feet_771": 400,
+      "trials_rest_780": 400,
+      "total_mi_trials": 1600,
+      "total_duration_min": 252.09,
+      "total_duration_hr": 4.2,
+      "sampling_rate_hz": "500",
+      "n_channels": "29",
+      "aux_ch28_values_uv": "1953.1",
+      "consistent_flat_channels": "22",
+      "consistent_high_drift_channels": "27",
+      "consistent_high_smr_noise_channels": "None",
+      "corrupted_files": 0
+    },
+    {
+      "participant": "A2",
+      "archive": "Archive (A1_A4.zip)",
+      "n_days": 7,
+      "first_date": "2019-06-10",
+      "last_date": "2019-06-25",
+      "calendar_span_days": 16,
+      "strictly_consecutive_calendar_days": false,
+      "inter_day_gaps": "4,1,1,5,3,1",
+      "total_runs": 42,
+      "min_runs_per_day": 6,
+      "max_runs_per_day": 6,
+      "trials_left_769": 420,
+      "trials_right_770": 420,
+      "trials_feet_771": 420,
+      "trials_rest_780": 420,
+      "total_mi_trials": 1680,
+      "total_duration_min": 265.04,
+      "total_duration_hr": 4.42,
+      "sampling_rate_hz": "500",
+      "n_channels": "29",
+      "aux_ch28_values_uv": "1953.1",
+      "consistent_flat_channels": "22",
+      "consistent_high_drift_channels": "27",
+      "consistent_high_smr_noise_channels": "None",
+      "corrupted_files": 0
+    },
+    {
+      "participant": "A3",
+      "archive": "Archive (A1_A4.zip)",
+      "n_days": 7,
+      "first_date": "2019-06-14",
+      "last_date": "2019-06-21",
+      "calendar_span_days": 8,
+      "strictly_consecutive_calendar_days": false,
+      "inter_day_gaps": "1,1,1,2,1,1",
+      "total_runs": 41,
+      "min_runs_per_day": 5,
+      "max_runs_per_day": 6,
+      "trials_left_769": 410,
+      "trials_right_770": 410,
+      "trials_feet_771": 410,
+      "trials_rest_780": 410,
+      "total_mi_trials": 1640,
+      "total_duration_min": 258.87,
+      "total_duration_hr": 4.31,
+      "sampling_rate_hz": "500",
+      "n_channels": "29",
+      "aux_ch28_values_uv": "1953.1",
+      "consistent_flat_channels": "15,22",
+      "consistent_high_drift_channels": "27",
+      "consistent_high_smr_noise_channels": "None",
+      "corrupted_files": 0
+    },
+    {
+      "participant": "A4",
+      "archive": "Archive (A1_A4.zip)",
+      "n_days": 7,
+      "first_date": "2019-06-05",
+      "last_date": "2019-06-14",
+      "calendar_span_days": 10,
+      "strictly_consecutive_calendar_days": false,
+      "inter_day_gaps": "1,4,1,1,1,1",
+      "total_runs": 42,
+      "min_runs_per_day": 6,
+      "max_runs_per_day": 6,
+      "trials_left_769": 420,
+      "trials_right_770": 420,
+      "trials_feet_771": 420,
+      "trials_rest_780": 420,
+      "total_mi_trials": 1680,
+      "total_duration_min": 263.6,
+      "total_duration_hr": 4.39,
+      "sampling_rate_hz": "500",
+      "n_channels": "29",
+      "aux_ch28_values_uv": "1953.1",
+      "consistent_flat_channels": "22",
+      "consistent_high_drift_channels": "27",
+      "consistent_high_smr_noise_channels": "None",
+      "corrupted_files": 0
+    },
+    {
+      "participant": "A5",
+      "archive": "Archive (A5_A8.zip)",
+      "n_days": 7,
+      "first_date": "2019-06-04",
+      "last_date": "2019-06-14",
+      "calendar_span_days": 11,
+      "strictly_consecutive_calendar_days": false,
+      "inter_day_gaps": "1,1,5,1,1,1",
+      "total_runs": 40,
+      "min_runs_per_day": 4,
+      "max_runs_per_day": 6,
+      "trials_left_769": 436,
+      "trials_right_770": 431,
+      "trials_feet_771": 436,
+      "trials_rest_780": 433,
+      "total_mi_trials": 1736,
+      "total_duration_min": 270.35,
+      "total_duration_hr": 4.51,
+      "sampling_rate_hz": "500",
+      "n_channels": "29",
+      "aux_ch28_values_uv": "1953.1",
+      "consistent_flat_channels": "15,22",
+      "consistent_high_drift_channels": "None",
+      "consistent_high_smr_noise_channels": "None",
+      "corrupted_files": 0
+    },
+    {
+      "participant": "A6",
+      "archive": "Archive (A5_A8.zip)",
+      "n_days": 7,
+      "first_date": "2019-06-15",
+      "last_date": "2019-06-23",
+      "calendar_span_days": 9,
+      "strictly_consecutive_calendar_days": false,
+      "inter_day_gaps": "1,1,2,1,1,2",
+      "total_runs": 42,
+      "min_runs_per_day": 6,
+      "max_runs_per_day": 6,
+      "trials_left_769": 420,
+      "trials_right_770": 420,
+      "trials_feet_771": 420,
+      "trials_rest_780": 420,
+      "total_mi_trials": 1680,
+      "total_duration_min": 265.15,
+      "total_duration_hr": 4.42,
+      "sampling_rate_hz": "500",
+      "n_channels": "29",
+      "aux_ch28_values_uv": "1953.1",
+      "consistent_flat_channels": "22",
+      "consistent_high_drift_channels": "27",
+      "consistent_high_smr_noise_channels": "None",
+      "corrupted_files": 0
+    },
+    {
+      "participant": "A7",
+      "archive": "Archive (A5_A8.zip)",
+      "n_days": 7,
+      "first_date": "2019-06-17",
+      "last_date": "2019-06-26",
+      "calendar_span_days": 10,
+      "strictly_consecutive_calendar_days": false,
+      "inter_day_gaps": "2,1,1,3,1,1",
+      "total_runs": 42,
+      "min_runs_per_day": 6,
+      "max_runs_per_day": 6,
+      "trials_left_769": 420,
+      "trials_right_770": 420,
+      "trials_feet_771": 420,
+      "trials_rest_780": 420,
+      "total_mi_trials": 1680,
+      "total_duration_min": 266.62,
+      "total_duration_hr": 4.44,
+      "sampling_rate_hz": "500",
+      "n_channels": "29",
+      "aux_ch28_values_uv": "1953.1",
+      "consistent_flat_channels": "15,22",
+      "consistent_high_drift_channels": "None",
+      "consistent_high_smr_noise_channels": "None",
+      "corrupted_files": 0
+    },
+    {
+      "participant": "A8",
+      "archive": "Archive (A5_A8.zip)",
+      "n_days": 6,
+      "first_date": "2019-06-04",
+      "last_date": "2019-06-13",
+      "calendar_span_days": 10,
+      "strictly_consecutive_calendar_days": false,
+      "inter_day_gaps": "1,1,4,1,2",
+      "total_runs": 38,
+      "min_runs_per_day": 3,
+      "max_runs_per_day": 9,
+      "trials_left_769": 410,
+      "trials_right_770": 410,
+      "trials_feet_771": 410,
+      "trials_rest_780": 410,
+      "total_mi_trials": 1640,
+      "total_duration_min": 255.87,
+      "total_duration_hr": 4.26,
+      "sampling_rate_hz": "500",
+      "n_channels": "29",
+      "aux_ch28_values_uv": "1953.1",
+      "consistent_flat_channels": "22",
+      "consistent_high_drift_channels": "None",
+      "consistent_high_smr_noise_channels": "None",
+      "corrupted_files": 0
+    }
+  ],
+  "compatibility_assessment": {
+    "unique_array_key_schemas": [
+      "MarkOnSignal|SampleRate|firstsignal|mark|signal|timestamp"
+    ],
+    "unique_signal_dtypes": [
+      "float64"
+    ],
+    "unique_sampling_rates_hz": [
+      500
+    ],
+    "unique_channel_counts": [
+      29
+    ],
+    "fix_to_cue_sec_min_max": [
+      0.96,
+      1.0
+    ],
+    "cue_to_end_sec_min_max": [
+      4.96,
+      5.0
+    ],
+    "unexpected_event_codes_found": [],
+    "per_participant_unusable_channels": {
+      "A1": [
+        22,
+        28
+      ],
+      "A2": [
+        22,
+        28
+      ],
+      "A3": [
+        15,
+        22,
+        28
+      ],
+      "A4": [
+        22,
+        28
+      ],
+      "A5": [
+        15,
+        22,
+        28
+      ],
+      "A6": [
+        22,
+        28
+      ],
+      "A7": [
+        15,
+        22,
+        28
+      ],
+      "A8": [
+        22,
+        28
+      ]
+    },
+    "common_healthy_channels_all8": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      23,
+      24,
+      25,
+      26,
+      27
+    ],
+    "n_common_healthy_all8": 26,
+    "spatial_corr_within_A1_A4_mean": 0.9309,
+    "spatial_corr_within_A5_A8_mean": 0.8868,
+    "spatial_corr_cross_A1A4_vs_A5A8_mean": 0.9157,
+    "spatial_corr_matrix_8x8": [
+      [
+        1.0,
+        0.9097,
+        0.9761,
+        0.942,
+        0.9229,
+        0.8978,
+        0.8634,
+        0.9462
+      ],
+      [
+        0.9097,
+        1.0,
+        0.8935,
+        0.9484,
+        0.9749,
+        0.9678,
+        0.8119,
+        0.9643
+      ],
+      [
+        0.9761,
+        0.8935,
+        1.0,
+        0.9156,
+        0.8909,
+        0.873,
+        0.8782,
+        0.9311
+      ],
+      [
+        0.942,
+        0.9484,
+        0.9156,
+        1.0,
+        0.9388,
+        0.9624,
+        0.8629,
+        0.964
+      ],
+      [
+        0.9229,
+        0.9749,
+        0.8909,
+        0.9388,
+        1.0,
+        0.9554,
+        0.7623,
+        0.9594
+      ],
+      [
+        0.8978,
+        0.9678,
+        0.873,
+        0.9624,
+        0.9554,
+        1.0,
+        0.8298,
+        0.9589
+      ],
+      [
+        0.8634,
+        0.8119,
+        0.8782,
+        0.8629,
+        0.7623,
+        0.8298,
+        1.0,
+        0.8552
+      ],
+      [
+        0.9462,
+        0.9643,
+        0.9311,
+        0.964,
+        0.9594,
+        0.9589,
+        0.8552,
+        1.0
+      ]
+    ]
+  },
+  "issues_detected": [
+    "A1 Day 3 (2019-06-16): 5 runs (200 trials) instead of modal 6 runs.",
+    "A1 Day 5 (2019-06-18): 5 runs (200 trials) instead of modal 6 runs.",
+    "A3 Day 3 (2019-06-16): 5 runs (200 trials) instead of modal 6 runs.",
+    "A5 Day 1 (2019-06-04): 4 runs (296 trials) instead of modal 6 runs.",
+    "A5 Day 1 (2019-06-04): Class imbalance (L=76, R=71, F=76, Rest=73).",
+    "A8: Expected 7 recording days, found 6 (['A8_20190604', 'A8_20190605', 'A8_20190606', 'A8_20190610', 'A8_20190611', 'A8_20190613']).",
+    "A8 Day 1 (2019-06-04): 3 runs (240 trials) instead of modal 6 runs.",
+    "A8 Day 5 (2019-06-11): 9 runs (360 trials) instead of modal 6 runs.",
+    "A8 Day 6 (2019-06-13): 8 runs (320 trials) instead of modal 6 runs."
+  ],
+  "processing_time_seconds": 273.07
+}

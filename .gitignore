@@ -1,0 +1,19 @@
+
+# EEG datasets
+*.zip
+*.npz
+
+# Python cache
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Temporary files
+*.log
+*.tmp
+
+# Cache folders
+cache/
+.cache/
+
